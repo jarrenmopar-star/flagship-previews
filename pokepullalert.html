@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Track Pokémon card values and get free email alerts when prices drop below your target. 12-month trend charts, set guides, no account needed.">
+  <title>PokePullAlert — Pokémon TCG Price Alerts &amp; Trend Charts</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PokePullAlert">
+  <meta property="og:title" content="PokePullAlert — Pokémon TCG Price Alerts &amp; Trend Charts">
+  <meta property="og:description" content="Track Pokémon card values and get free email alerts when prices drop below your target. 12-month trend charts, set guides, no account needed.">
+  <meta property="og:url" content="https://pokepullalert.com/index.html">
+  <style>/* ==========================================================================
+   PokePullAlert — shared stylesheet
+   Hand-rolled CSS. Zero external requests. Mobile-first responsive.
+   ========================================================================== */
+
+:root {
+  --red: #d93a2b;
+  --red-dark: #a92418;
+  --navy: #1a2340;
+  --navy-soft: #2a3560;
+  --gold: #f2b705;
+  --bg: #f6f5f1;
+  --card: #ffffff;
+  --ink: #222a3d;
+  --muted: #5f6a82;
+  --line: #e6e3d8;
+  --green: #1e7e46;
+  --radius: 14px;
+  --shadow: 0 6px 24px rgba(26, 35, 64, 0.10);
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+img, svg, canvas { max-width: 100%; }
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+h1, h2, h3 { line-height: 1.25; color: var(--navy); margin-top: 0; }
+h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1em; }
+a { color: var(--red); }
+a:hover { color: var(--red-dark); }
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+}
+.logo { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; color: #fff; }
+.logo-mark { width: 38px; height: 38px; flex: none; }
+.logo-text { font-weight: 800; font-size: 1.35rem; letter-spacing: 0.2px; }
+.logo-text em { font-style: normal; color: var(--gold); }
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+}
+.main-nav a {
+  color: #dfe4f2;
+  text-decoration: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.98rem;
+  white-space: nowrap;
+}
+.main-nav a:hover { background: var(--navy-soft); color: #fff; }
+.main-nav a[aria-current="page"] { background: var(--red); color: #fff; }
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 2px solid #4a5688;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1;
+  padding: 0.35rem 0.6rem;
+  cursor: pointer;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #2c3a6e 60%, #3a2c6e 100%);
+  color: #fff;
+  padding: 4rem 0 3.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero h1 { color: #fff; margin-bottom: 0.5rem; }
+.hero h1 .accent { color: var(--gold); }
+.hero .lede { color: #cfd6ec; font-size: 1.15rem; max-width: 38rem; }
+.hero-ctas { display: flex; gap: 0.8rem; flex-wrap: wrap; margin: 1.5rem 0 1rem; }
+.hero-note { color: #9aa5c7; font-size: 0.9rem; }
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.08s ease, background 0.15s ease;
+}
+.btn-primary { background: var(--red); color: #fff; }
+.btn-primary:hover { background: var(--red-dark); color: #fff; }
+.btn-gold { background: var(--gold); color: var(--navy); }
+.btn-gold:hover { background: #d9a404; color: var(--navy); }
+.btn-ghost { background: transparent; color: #fff; border: 2px solid #7c88b8; }
+.btn-ghost:hover { border-color: #fff; color: #fff; }
+.btn:active { transform: translateY(1px); }
+
+/* ---------- Sections ---------- */
+.section { padding: 3.2rem 0; }
+.section.alt { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.section-head { max-width: 44rem; margin-bottom: 2rem; }
+.section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+.kicker {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--red);
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- Cards & grids ---------- */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.6rem;
+}
+.card h3 { margin-bottom: 0.5rem; }
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 0.8rem;
+}
+.stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
+.stat {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+}
+.stat strong { display: block; font-size: 1.6rem; color: var(--gold); }
+.stat span { color: #cfd6ec; font-size: 0.9rem; }
+
+/* ---------- Trend cards ---------- */
+.trend-card { margin-bottom: 2rem; }
+.trend-top { display: flex; gap: 1.2rem; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; }
+.medallion {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  flex: none;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+.trend-meta h3 { margin: 0 0 0.15rem; }
+.trend-meta .set { color: var(--muted); font-size: 0.95rem; }
+.price-line { display: flex; gap: 1.2rem; align-items: baseline; flex-wrap: wrap; margin: 0.4rem 0 0.8rem; }
+.price-now { font-size: 1.7rem; font-weight: 800; color: var(--navy); }
+.price-note { font-size: 0.85rem; color: var(--muted); }
+.delta { font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.9rem; }
+.delta.up { background: #e3f3e9; color: var(--green); }
+.delta.down { background: #fbe7e4; color: var(--red-dark); }
+.chart-wrap { position: relative; }
+canvas.trend-chart { width: 100%; height: 260px; display: block; background: #fbfaf7; border: 1px solid var(--line); border-radius: 10px; }
+.demo-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+/* ---------- Movers table ---------- */
+.movers { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+.movers th, .movers td { text-align: left; padding: 0.7rem 0.6rem; border-bottom: 1px solid var(--line); }
+.movers th { color: var(--muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.6px; }
+.movers tr:last-child td { border-bottom: none; }
+
+/* ---------- Forms ---------- */
+.form-card { max-width: 40rem; }
+.field { margin-bottom: 1.1rem; }
+.field label { display: block; font-weight: 700; margin-bottom: 0.3rem; color: var(--navy); }
+.field .hint { display: block; font-weight: 400; color: var(--muted); font-size: 0.88rem; margin-top: 0.15rem; }
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="number"],
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fff;
+  color: var(--ink);
+}
+.field textarea { min-height: 7rem; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none;
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(217, 58, 43, 0.15);
+}
+.field .error-msg { display: none; color: var(--red-dark); font-size: 0.88rem; font-weight: 600; margin-top: 0.25rem; }
+.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: var(--red); }
+.field.invalid .error-msg { display: block; }
+.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.success-panel {
+  display: none;
+  background: #e9f6ee;
+  border: 2px solid var(--green);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+}
+.success-panel.show { display: block; }
+.success-panel h3 { color: var(--green); margin-bottom: 0.4rem; }
+.check-list { list-style: none; padding: 0; margin: 0 0 1em; }
+.check-list li { padding-left: 1.8rem; position: relative; margin-bottom: 0.6rem; }
+.check-list li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 800; }
+
+/* ---------- FAQ ---------- */
+.faq-item { border: 1px solid var(--line); border-radius: 12px; margin-bottom: 0.9rem; background: #fff; overflow: hidden; }
+.faq-item summary { cursor: pointer; padding: 1rem 1.2rem; font-weight: 700; color: var(--navy); list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; float: right; color: var(--red); font-size: 1.3rem; line-height: 1; }
+.faq-item[open] summary::after { content: "–"; }
+.faq-item .faq-body { padding: 0 1.2rem 1.2rem; color: var(--ink); }
+.tips-list { counter-reset: tip; list-style: none; padding: 0; margin: 0; }
+.tips-list li {
+  counter-increment: tip;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.2rem 1.2rem 1.2rem 4rem;
+  margin-bottom: 1rem;
+  position: relative;
+  box-shadow: var(--shadow);
+}
+.tips-list li::before {
+  content: counter(tip);
+  position: absolute;
+  left: 1.2rem;
+  top: 1.1rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Set directory ---------- */
+.set-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+.set-card { text-align: left; }
+.set-year {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--red);
+  background: #fbe7e4;
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--navy); color: #c6cde4; padding: 2.6rem 0 1.4rem; margin-top: 2rem; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; margin-bottom: 1.6rem; }
+.site-footer h4 { color: #fff; margin: 0 0 0.7rem; font-size: 1rem; }
+.footer-nav { list-style: none; margin: 0; padding: 0; }
+.footer-nav li { margin-bottom: 0.4rem; }
+.footer-nav a { color: #c6cde4; text-decoration: none; }
+.footer-nav a:hover { color: #fff; text-decoration: underline; }
+.disclaimer {
+  background: rgba(242, 183, 5, 0.12);
+  border: 1px solid rgba(242, 183, 5, 0.45);
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.86rem;
+  color: #e8dfc2;
+  margin-bottom: 1.4rem;
+}
+.disclaimer strong { color: var(--gold); }
+.copyright { border-top: 1px solid #2c3a6e; padding-top: 1rem; font-size: 0.85rem; color: #8d97bb; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+
+/* ---------- Utility ---------- */
+.cta-band { background: var(--red); color: #fff; border-radius: 18px; padding: 2.4rem; text-align: center; box-shadow: var(--shadow); }
+.cta-band h2 { color: #fff; }
+.cta-band p { color: #ffe3df; max-width: 36rem; margin: 0 auto 1.4rem; }
+.breadcrumbs { font-size: 0.88rem; color: var(--muted); margin: 1.4rem 0 0; }
+.breadcrumbs a { color: var(--muted); }
+.page-intro { max-width: 46rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .set-grid { grid-template-columns: 1fr 1fr; }
+  .stat-row { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .nav-toggle { display: inline-block; }
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    border-top: 1px solid #2c3a6e;
+    padding: 0.6rem 4%;
+  }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; }
+  .main-nav a { display: block; }
+  .site-header { position: relative; }
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .form-row-2 { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .hero { padding: 2.6rem 0 2.2rem; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "PokePullAlert",
+    "url": "https://pokepullalert.com/",
+    "description": "Track Pokémon TCG card values and get free email alerts when prices drop below your target."
+  }
+  </script>
+<link rel="canonical" href="https://pokepullalert.com/index.html"></head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="PokePullAlert — home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" fill="#ffffff"/>
+          <path d="M3 24a21 21 0 0 1 42 0z" fill="#d93a2b"/>
+          <circle cx="24" cy="24" r="21" fill="none" stroke="#1a2340" stroke-width="3"/>
+          <rect x="3" y="21.6" width="42" height="4.8" fill="#1a2340"/>
+          <circle cx="24" cy="24" r="7" fill="#ffffff" stroke="#1a2340" stroke-width="3"/>
+          <circle cx="24" cy="24" r="3" fill="#d93a2b"/>
+        </svg>
+        <span class="logo-text">Poke<em>Pull</em>Alert</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="price-alerts.html">Price Alerts</a></li>
+          <li><a href="trends.html">Trends</a></li>
+          <li><a href="sets.html">Sets</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Never overpay for a <span class="accent">Pokémon card</span> again.</h1>
+        <p class="lede">Track your favorite Pokémon cards and get a free email alert the moment one drops below your target price. Twelve-month trend charts show you whether today is a good day to buy.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="price-alerts.html">Set a free price alert</a>
+          <a class="btn btn-ghost" href="trends.html">View trend charts</a>
+        </div>
+        <p class="hero-note">Free forever · No account needed · Sample price data shown on this demo</p>
+        <div class="stat-row">
+          <div class="stat"><strong>6</strong><span>cards tracked</span></div>
+          <div class="stat"><strong>8</strong><span>sets covered</span></div>
+          <div class="stat"><strong>12 mo</strong><span>trend history</span></div>
+          <div class="stat"><strong>$0</strong><span>alert cost</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">How it works</span>
+          <h2 id="how-heading">Three steps to smarter card buying</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Pick your cards</h3>
+            <p>Choose the cards you own, want, or are watching from our tracked list — from Base Set Charizard to modern alternate arts.</p>
+          </article>
+          <article class="card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Set a target price</h3>
+            <p>Tell us the price you would happily pay. Use the 12-month chart to pick a target the market actually reaches.</p>
+          </article>
+          <article class="card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Get the alert email</h3>
+            <p>When a tracked card dips to your target, we email you. Buy with confidence instead of refreshing listings all day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" aria-labelledby="movers-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">This week on the tracker</span>
+          <h2 id="movers-heading">Biggest 12-month movers <span class="demo-tag">Demo data</span></h2>
+          <p>Sample figures for illustration — the buyer of this site connects a real price feed. <a href="trends.html">See all six trend charts →</a></p>
+        </div>
+        <div class="card">
+          <table class="movers">
+            <thead>
+              <tr><th scope="col">Card</th><th scope="col">Set</th><th scope="col">Now</th><th scope="col">12-mo change</th></tr>
+            </thead>
+            <tbody id="movers-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Why track prices</span>
+          <h2 id="why-heading">Card prices move. Guessing costs money.</h2>
+          <p>A card that sells for $400 in March can sit at $300 by September — or climb past $600. Collectors who watch the market buy the dip instead of the peak. PokePullAlert puts the trend in front of you so timing stops being luck.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>📉 Buy the dip</h3>
+            <p>Set alerts below the current price and let the market come to you instead of panic-buying at a high.</p>
+          </article>
+          <article class="card">
+            <h3>📊 Know the real range</h3>
+            <p>Twelve months of history shows what a card actually trades for — not what one hopeful listing asks.</p>
+          </article>
+          <article class="card">
+            <h3>🎯 Sell with timing</h3>
+            <p>Watching the same charts tells you when your own cards are riding high, so you list at the right moment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" aria-labelledby="mini-heading">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <span class="kicker">Get started</span>
+            <h2 id="mini-heading">Watch one card free, right now</h2>
+            <p>Drop your email and pick a card. We will send one alert when it hits a price worth knowing about — no account, no spam, unsubscribe anytime.</p>
+            <ul class="check-list">
+              <li>Free price-drop alerts by email</li>
+              <li>One watchlist for all your cards</li>
+              <li>12-month charts on every tracked card</li>
+            </ul>
+          </div>
+          <div class="card form-card">
+            <form id="mini-alert-form" novalidate>
+              <div class="field" data-validate="email">
+                <label for="mini-email">Email address</label>
+                <input type="email" id="mini-email" name="email" autocomplete="email">
+                <span class="error-msg" role="alert"></span>
+              </div>
+              <div class="field" data-validate="required">
+                <label for="mini-card">Card to watch</label>
+                <select id="mini-card" name="card">
+                  <option value="">Choose a card…</option>
+                  <option>Charizard — Base Set Holo</option>
+                  <option>Umbreon VMAX — Evolving Skies Alt Art</option>
+                  <option>Rayquaza VMAX — Evolving Skies Alt Art</option>
+                  <option>Gengar VMAX — Fusion Strike Alt Art</option>
+                  <option>Lugia V — Silver Tempest Alt Art</option>
+                  <option>Pikachu VMAX — Vivid Voltage</option>
+                </select>
+                <span class="error-msg" role="alert"></span>
+              </div>
+              <button type="submit" class="btn btn-primary">Watch this card free</button>
+              <span class="hint">Prefer full control? <a href="price-alerts.html">Set a custom target price →</a></span>
+            </form>
+            <div class="success-panel" role="status">
+              <h3></h3>
+              <p></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-band">
+          <h2 id="cta-heading">Stop refreshing. Start alerting.</h2>
+          <p>Join collectors who let price-drop emails do the watching. Set your first alert in under a minute.</p>
+          <a class="btn btn-gold" href="price-alerts.html">Create my free alert</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="disclaimer" role="note">
+        <strong>Please note:</strong> Prices shown on this site are estimates and sample data for illustration only — not financial advice. Card values move with the market. Always check recent sold listings before buying or selling.
+      </div>
+      <div class="footer-grid">
+        <div>
+          <h4>PokePullAlert</h4>
+          <p>Pokémon TCG price alerts and trend charts for collectors who hate overpaying.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-nav">
+            <li><a href="price-alerts.html">Price Alerts</a></li>
+            <li><a href="trends.html">Trend Charts</a></li>
+            <li><a href="sets.html">Set Directory</a></li>
+            <li><a href="guides.html">Valuation Guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Site</h4>
+          <ul class="footer-nav">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <span>© <span id="year">2026</span> PokePullAlert. All rights reserved.</span>
+        <span>Not affiliated with Nintendo, Creatures Inc., or GAME FREAK inc.</span>
+      </div>
+    </div>
+  </footer>
+  <script>'use strict';
+
+/* ==========================================================================
+   PokePullAlert — shared site script (vanilla JS, zero external requests)
+   - Mobile navigation toggle
+   - Footer year
+   - Price-alert + contact forms: validation, inline errors, demo-mode success
+   - Hand-rolled canvas trend charts (trends.html)
+   - Top-movers table (index.html)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   FORM ENDPOINT — buyer setup
+   --------------------------------------------------------------------------
+   Replace YOUR-EMAIL-HERE below with the address that should receive form
+   submissions, using a FormSubmit ajax URL, for example:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   Then open your inbox and click the activation link in FormSubmit's first
+   confirmation email. Until you do this, forms run in demo mode: they
+   validate input and show a styled success panel without sending anything.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'YOUR-EMAIL-HERE';
+const DEMO_MODE = (FORM_ENDPOINT === 'YOUR-EMAIL-HERE');
+
+/* --------------------------------------------------------------------------
+   Demo price data — 12 monthly points per card (Nov 2025 → Oct 2026).
+   Figures are invented for illustration. The buyer replaces this array with
+   real market data or wires up a price feed.
+   -------------------------------------------------------------------------- */
+const MONTHS = ['Nov 25', 'Dec 25', 'Jan 26', 'Feb 26', 'Mar 26', 'Apr 26',
+                'May 26', 'Jun 26', 'Jul 26', 'Aug 26', 'Sep 26', 'Oct 26'];
+
+const CARD_DATA = [
+  {
+    id: 'charizard-base-set',
+    name: 'Charizard',
+    detail: 'Base Set 4/102 · Holo · Near Mint',
+    emoji: '🔥',
+    grad: ['#ff9a3c', '#d93a2b'],
+    prices: [410, 425, 398, 440, 455, 430, 445, 470, 448, 462, 435, 452]
+  },
+  {
+    id: 'umbreon-vmax',
+    name: 'Umbreon VMAX',
+    detail: 'Evolving Skies 215/203 · Alternate Art · Near Mint',
+    emoji: '🌙',
+    grad: ['#3b3b6d', '#14142b'],
+    prices: [610, 595, 625, 640, 605, 620, 648, 632, 615, 640, 628, 655]
+  },
+  {
+    id: 'rayquaza-vmax',
+    name: 'Rayquaza VMAX',
+    detail: 'Evolving Skies 217/203 · Alternate Art · Near Mint',
+    emoji: '🐉',
+    grad: ['#2e9e6b', '#0f5c3f'],
+    prices: [265, 280, 272, 290, 285, 298, 276, 288, 305, 295, 310, 302]
+  },
+  {
+    id: 'gengar-vmax',
+    name: 'Gengar VMAX',
+    detail: 'Fusion Strike 157/264 · Alternate Art · Near Mint',
+    emoji: '👻',
+    grad: ['#7b5fc9', '#3d2a7a'],
+    prices: [165, 172, 158, 180, 176, 188, 170, 182, 195, 188, 178, 190]
+  },
+  {
+    id: 'lugia-v',
+    name: 'Lugia V',
+    detail: 'Silver Tempest 186/195 · Alternate Art · Near Mint',
+    emoji: '🌊',
+    grad: ['#4a90d9', '#1d3f7a'],
+    prices: [210, 225, 218, 235, 228, 242, 230, 238, 250, 244, 236, 248]
+  },
+  {
+    id: 'pikachu-vmax',
+    name: 'Pikachu VMAX',
+    detail: 'Vivid Voltage 044/185 · Near Mint',
+    emoji: '⚡',
+    grad: ['#f2b705', '#b97f04'],
+    prices: [28, 32, 30, 35, 33, 38, 34, 36, 40, 37, 42, 39]
+  }
+];
+
+function fmtUSD(n) {
+  return '$' + n.toLocaleString('en-US');
+}
+
+function pctChange(prices) {
+  var first = prices[0], last = prices[prices.length - 1];
+  return ((last - first) / first) * 100;
+}
+
+/* ---------- Mobile nav ---------- */
+(function initNav() {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  if (!toggle || !nav) return;
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+})();
+
+/* ---------- Footer year ---------- */
+(function initYear() {
+  var el = document.getElementById('year');
+  if (el) el.textContent = new Date().getFullYear();
+})();
+
+/* ---------- Form validation + submit ---------- */
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function setFieldState(field, valid, message) {
+  var msg = field.querySelector('.error-msg');
+  if (valid) {
+    field.classList.remove('invalid');
+    if (msg) msg.textContent = '';
+  } else {
+    field.classList.add('invalid');
+    if (msg) msg.textContent = message || 'This field needs attention.';
+  }
+  return valid;
+}
+
+function validateForm(form) {
+  var ok = true;
+  var fields = form.querySelectorAll('.field[data-validate]');
+  fields.forEach(function (field) {
+    var input = field.querySelector('input, select, textarea');
+    if (!input) return;
+    var rule = field.getAttribute('data-validate');
+    var val = (input.value || '').trim();
+    if (rule === 'required') {
+      ok = setFieldState(field, val.length > 0, 'Please fill in this field.') && ok;
+    } else if (rule === 'email') {
+      ok = setFieldState(field, EMAIL_RE.test(val), 'Enter a valid email address.') && ok;
+    } else if (rule === 'price') {
+      var n = parseFloat(val);
+      ok = setFieldState(field, !isNaN(n) && n > 0, 'Enter a target price above $0.') && ok;
+    } else if (rule === 'message') {
+      ok = setFieldState(field, val.length >= 10, 'Tell us a little more (10+ characters).') && ok;
+    }
+  });
+  return ok;
+}
+
+function showSuccess(form, title, body) {
+  var panel = form.parentElement.querySelector('.success-panel');
+  if (!panel) return;
+  panel.querySelector('h3').textContent = title;
+  panel.querySelector('p').textContent = body;
+  form.style.display = 'none';
+  panel.classList.add('show');
+  panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function handleFormSubmit(form, successTitle, successBody) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validateForm(form)) {
+      var firstBad = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+    var data = {};
+    form.querySelectorAll('input, select, textarea').forEach(function (el) {
+      if (el.name) data[el.name] = el.value;
+    });
+    if (DEMO_MODE) {
+      showSuccess(form, successTitle,
+        successBody + ' Demo mode is on — no email was sent. The site owner activates real delivery by adding an email address in script.js.');
+      return;
+    }
+    fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function () {
+      showSuccess(form, successTitle, successBody);
+    }).catch(function () {
+      showSuccess(form, 'Something hiccuped on our end.',
+        'Your details looked good, but the message did not go through. Please try again in a minute.');
+    });
+  });
+  // Clear a field's error as soon as the visitor fixes it.
+  form.querySelectorAll('input, select, textarea').forEach(function (el) {
+    el.addEventListener('input', function () {
+      var field = el.closest('.field');
+      if (field && field.classList.contains('invalid')) validateForm(form);
+    });
+  });
+}
+
+(function initForms() {
+  var alertForm = document.getElementById('alert-form');
+  if (alertForm) {
+    handleFormSubmit(alertForm, 'Alert set — nice pick.',
+      'We will email you the moment this card dips to your target price.');
+  }
+  var miniForm = document.getElementById('mini-alert-form');
+  if (miniForm) {
+    handleFormSubmit(miniForm, 'You are on the watchlist.',
+      'We will email you when this card hits a price worth knowing about.');
+  }
+  var contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    handleFormSubmit(contactForm, 'Message received.',
+      'Thanks for writing in — we read everything and reply by email.');
+  }
+})();
+
+/* ---------- Hand-rolled canvas trend charts ---------- */
+function drawTrendChart(canvas, card) {
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext('2d');
+  var dpr = window.devicePixelRatio || 1;
+  var W = canvas.clientWidth, H = canvas.clientHeight;
+  if (!W || !H) return;
+  canvas.width = W * dpr;
+  canvas.height = H * dpr;
+  ctx.scale(dpr, dpr);
+  ctx.clearRect(0, 0, W, H);
+
+  var prices = card.prices;
+  var min = Math.min.apply(null, prices);
+  var max = Math.max.apply(null, prices);
+  var pad = (max - min) * 0.25 || 10;
+  min -= pad; max += pad;
+
+  var padL = 52, padR = 58, padT = 18, padB = 34;
+  var iw = W - padL - padR, ih = H - padT - padB;
+  var x = function (i) { return padL + (i / (prices.length - 1)) * iw; };
+  var y = function (v) { return padT + ih - ((v - min) / (max - min)) * ih; };
+
+  // Gridlines + y labels
+  ctx.font = '11px system-ui, sans-serif';
+  ctx.fillStyle = '#8a93a8';
+  ctx.strokeStyle = '#e6e3d8';
+  ctx.lineWidth = 1;
+  for (var g = 0; g <= 4; g++) {
+    var gv = min + ((max - min) * g) / 4;
+    var gy = y(gv);
+    ctx.beginPath();
+    ctx.moveTo(padL, gy);
+    ctx.lineTo(W - padR, gy);
+    ctx.stroke();
+    ctx.fillText('$' + Math.round(gv), 8, gy + 4);
+  }
+  // X labels (every 3rd month)
+  ctx.fillStyle = '#8a93a8';
+  for (var m = 0; m < prices.length; m += 3) {
+    ctx.fillText(MONTHS[m], x(m) - 14, H - 12);
+  }
+  // Area fill
+  var gradFill = ctx.createLinearGradient(0, padT, 0, padT + ih);
+  gradFill.addColorStop(0, 'rgba(217, 58, 43, 0.22)');
+  gradFill.addColorStop(1, 'rgba(217, 58, 43, 0.02)');
+  ctx.beginPath();
+  ctx.moveTo(x(0), y(prices[0]));
+  for (var i = 1; i < prices.length; i++) ctx.lineTo(x(i), y(prices[i]));
+  ctx.lineTo(x(prices.length - 1), padT + ih);
+  ctx.lineTo(x(0), padT + ih);
+  ctx.closePath();
+  ctx.fillStyle = gradFill;
+  ctx.fill();
+  // Line
+  ctx.beginPath();
+  ctx.moveTo(x(0), y(prices[0]));
+  for (var j = 1; j < prices.length; j++) ctx.lineTo(x(j), y(prices[j]));
+  ctx.strokeStyle = '#d93a2b';
+  ctx.lineWidth = 2.5;
+  ctx.lineJoin = 'round';
+  ctx.stroke();
+  // Last-point dot + price label
+  var lx = x(prices.length - 1), ly = y(prices[prices.length - 1]);
+  ctx.beginPath();
+  ctx.arc(lx, ly, 5, 0, Math.PI * 2);
+  ctx.fillStyle = '#d93a2b';
+  ctx.fill();
+  ctx.beginPath();
+  ctx.arc(lx, ly, 8.5, 0, Math.PI * 2);
+  ctx.strokeStyle = 'rgba(217, 58, 43, 0.35)';
+  ctx.lineWidth = 2;
+  ctx.stroke();
+  ctx.fillStyle = '#1a2340';
+  ctx.font = 'bold 13px system-ui, sans-serif';
+  ctx.fillText(fmtUSD(prices[prices.length - 1]), Math.min(lx + 10, W - padR - 34), ly - 8);
+}
+
+function renderTrendCards() {
+  var host = document.getElementById('trend-list');
+  if (!host) return;
+  CARD_DATA.forEach(function (card) {
+    var change = pctChange(card.prices);
+    var dir = change >= 0 ? 'up' : 'down';
+    var arrow = change >= 0 ? '▲' : '▼';
+    var article = document.createElement('article');
+    article.className = 'card trend-card';
+    article.id = card.id;
+    article.innerHTML =
+      '<div class="trend-top">' +
+        '<span class="medallion" style="background:linear-gradient(135deg,' + card.grad[0] + ',' + card.grad[1] + ')" aria-hidden="true">' + card.emoji + '</span>' +
+        '<div class="trend-meta"><h3>' + card.name + '<span class="demo-tag">Demo data</span></h3>' +
+        '<div class="set">' + card.detail + '</div></div>' +
+      '</div>' +
+      '<div class="price-line">' +
+        '<span class="price-now">' + fmtUSD(card.prices[card.prices.length - 1]) + '</span>' +
+        '<span class="delta ' + dir + '">' + arrow + ' ' + Math.abs(change).toFixed(1) + '% / 12 mo</span>' +
+        '<span class="price-note">Sample trend · Nov 2025 – Oct 2026</span>' +
+      '</div>' +
+      '<div class="chart-wrap"><canvas class="trend-chart" role="img" aria-label="Twelve-month sample price trend for ' + card.name + '"></canvas></div>';
+    host.appendChild(article);
+    drawTrendChart(article.querySelector('canvas'), card);
+  });
+  var redraw = null;
+  window.addEventListener('resize', function () {
+    if (redraw) clearTimeout(redraw);
+    redraw = setTimeout(function () {
+      var canvases = host.querySelectorAll('canvas.trend-chart');
+      CARD_DATA.forEach(function (card, i) { drawTrendChart(canvases[i], card); });
+    }, 200);
+  });
+}
+
+/* ---------- Top movers table (homepage) ---------- */
+function renderMovers() {
+  var body = document.getElementById('movers-body');
+  if (!body) return;
+  var ranked = CARD_DATA.slice().sort(function (a, b) {
+    return pctChange(b.prices) - pctChange(a.prices);
+  }).slice(0, 4);
+  ranked.forEach(function (card) {
+    var change = pctChange(card.prices);
+    var dir = change >= 0 ? 'up' : 'down';
+    var arrow = change >= 0 ? '▲' : '▼';
+    var tr = document.createElement('tr');
+    tr.innerHTML =
+      '<td><a href="trends.html#' + card.id + '">' + card.name + '</a></td>' +
+      '<td>' + card.detail.split('·')[0].trim() + '</td>' +
+      '<td>' + fmtUSD(card.prices[card.prices.length - 1]) + '</td>' +
+      '<td><span class="delta ' + dir + '">' + arrow + ' ' + Math.abs(change).toFixed(1) + '%</span></td>';
+    body.appendChild(tr);
+  });
+}
+
+renderTrendCards();
+renderMovers();
+</script>
+</body>
+</html>
