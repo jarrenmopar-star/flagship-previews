@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indianapolis Disability Lawyers | Circle City Disability Law</title>
+  <meta name="description" content="Circle City Disability Law helps Indianapolis residents with SSDI/SSI applications and denied claim appeals. Free case review.">
+  <meta property="og:title" content="Indianapolis Disability Lawyers | Circle City Disability Law">
+  <meta property="og:description" content="Circle City Disability Law helps Indianapolis residents with SSDI/SSI applications and denied claim appeals. Free case review.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://circlecitydisability.example.com/">
+  <meta property="og:image" content="https://circlecitydisability.example.com/favicon.svg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>/* Circle City Disability Law — shared stylesheet. Mobile-first, hand-rolled, zero external requests. */
+:root{--accent:#2a5d8f;--accent-d:#1b3f64;--ink:#1c2433;--muted:#5b6474;
+--bg:#ffffff;--soft:#f6f4ee;--line:#e4e0d4;--navy:#16233c;--radius:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+color:var(--ink);line-height:1.65;background:var(--bg);font-size:17px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--accent-d)}
+img,svg{max-width:100%;height:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:50}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand-name{font-weight:700;font-size:1.12rem;line-height:1.25;display:block}
+.brand-tag{display:block;font-size:.72rem;font-weight:400;color:#d8d2bd;letter-spacing:.04em}
+.nav-toggle{display:none;background:transparent;border:1px solid #5a6a8c;color:#fff;
+padding:8px 14px;border-radius:8px;font-size:1rem;cursor:pointer}
+.main-nav{display:flex;gap:6px;align-items:center}
+.main-nav a{color:#e9e4d4;text-decoration:none;padding:9px 13px;border-radius:8px;font-size:.95rem}
+.main-nav a:hover{background:#22334f;color:#fff}
+.main-nav a[aria-current="page"]{background:#22334f;color:#fff}
+.nav-cta{background:var(--accent)!important;color:#16233c!important;font-weight:700}
+.nav-cta:hover{filter:brightness(1.07)}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#243a5e 70%,#2c4a75 100%);color:#fff;padding:64px 0}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:2.35rem;line-height:1.18;margin-bottom:16px;color:#fff}
+.lead{font-size:1.13rem;color:#dfe3ec;margin-bottom:26px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:var(--radius);font-weight:700;
+text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;text-align:center}
+.btn-gold{background:var(--accent);color:#16233c}
+.btn-gold:hover{filter:brightness(1.08)}
+.btn-outline{border-color:#8fa0bd;color:#fff;background:transparent}
+.btn-outline:hover{background:#ffffff14}
+.hero-art svg{display:block;width:100%}
+/* sections */
+.section{padding:60px 0}
+.section.alt{background:var(--soft)}
+.section-head{max-width:720px;margin-bottom:34px}
+.section-head h2{font-size:1.8rem;margin-bottom:10px;color:var(--navy)}
+.section-head p{color:var(--muted)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+padding:18px 14px;text-align:center;font-size:.92rem;font-weight:600;color:var(--navy)}
+.trust-item svg{display:block;margin:0 auto 8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.card h3{color:var(--navy);margin-bottom:8px;font-size:1.12rem}
+.card p{color:var(--muted);font-size:.96rem;flex-grow:1;margin-bottom:14px}
+.card-link{font-weight:700;text-decoration:none}
+.card-link:hover{text-decoration:underline}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+.step::before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;
+width:38px;height:38px;border-radius:50%;background:var(--accent);color:#16233c;font-weight:800;margin-bottom:12px}
+.step h3{color:var(--navy);margin-bottom:8px}
+.step p{color:var(--muted);font-size:.96rem}
+.testimonial{background:var(--navy);color:#fff;border-radius:14px;padding:38px;max-width:800px;margin:0 auto}
+.testimonial blockquote{font-size:1.2rem;font-style:italic;margin-bottom:14px;color:#f2efe4}
+.testimonial cite{color:#c9bfa4;font-style:normal;font-weight:600}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;padding:18px 20px}
+.faq summary{font-weight:700;color:var(--navy);cursor:pointer;font-size:1.02rem}
+.faq summary:hover{color:var(--accent-d)}
+.faq details p{margin-top:10px;color:var(--muted)}
+.cta-band{background:var(--accent);color:#16233c;padding:52px 0;text-align:center}
+.cta-band h2{margin-bottom:10px;font-size:1.7rem}
+.cta-band p{margin-bottom:22px;font-weight:500}
+.cta-band .btn-gold{background:#16233c;color:#fff}
+/* detail pages */
+.prose{max-width:760px}
+.prose h2{color:var(--navy);margin:34px 0 12px;font-size:1.45rem}
+.prose p{margin-bottom:14px;color:#3c4454}
+.prose ul{margin:0 0 16px 22px;color:#3c4454}
+.prose li{margin-bottom:8px}
+.page-hero{background:var(--navy);color:#fff;padding:52px 0}
+.page-hero h1{font-size:2rem;margin-bottom:12px;color:#fff}
+.page-hero p{color:#dfe3ec;max-width:700px;font-size:1.08rem}
+.breadcrumb{font-size:.85rem;color:#a9b3c7;margin-bottom:14px}
+.breadcrumb a{color:#d8d2bd}
+/* areas */
+.hood-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:36px}
+.hood{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;font-weight:600;color:var(--navy)}
+.office-card{background:var(--navy);color:#fff;border-radius:14px;padding:32px}
+.office-card h2{color:#fff;margin-bottom:12px}
+.office-card p{color:#dfe3ec;margin-bottom:8px}
+.office-card a{color:#f0d98c}
+/* about */
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.member{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.member h3{color:var(--navy)}
+.member p.role{color:var(--accent-d);font-weight:600;margin-bottom:8px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.value{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.value h3{color:var(--navy);margin-bottom:8px}
+/* forms */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px;box-shadow:0 8px 30px #16233c14}
+.form-card h2{color:var(--navy);margin-bottom:6px}
+.form-card>p{color:var(--muted);margin-bottom:20px;font-size:.95rem}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;margin-bottom:6px;color:var(--navy);font-size:.95rem}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid #c9c4b4;border-radius:8px;font-size:1rem;font-family:inherit}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.field .field-error{display:none;color:#a12020;font-size:.88rem;margin-top:6px;font-weight:600}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#a12020}
+.field.invalid .field-error{display:block}
+.checkbox-field{display:flex;gap:10px;align-items:flex-start}
+.checkbox-field input{width:auto;margin-top:5px}
+.form-success{display:none;background:#eef7ee;border:2px solid #2e7d32;border-radius:var(--radius);padding:26px;text-align:center}
+.form-success.show{display:block}
+.form-success h3{color:#2e7d32;margin-bottom:8px}
+.demo-flag{display:inline-block;background:#fff3cd;color:#7a5b00;font-size:.8rem;font-weight:700;
+padding:3px 10px;border-radius:20px;margin-top:10px}
+.compact-form .form-card{padding:26px}
+/* footer */
+.site-footer{background:var(--navy);color:#cfd6e4;padding:52px 0 0;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;margin-bottom:30px}
+.site-footer h3{color:#fff;font-size:1.02rem;margin-bottom:12px}
+.site-footer a{color:#d8d2bd;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:8px;font-size:.94rem}
+.disclaimer{border-top:1px solid #33415c;padding:22px 0;font-size:.85rem;color:#a9b3c7;max-width:900px}
+.copyright{border-top:1px solid #33415c;padding:18px 0;font-size:.82rem;color:#8b95ab;
+display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+/* responsive */
+@media(max-width:860px){
+.hero .wrap{grid-template-columns:1fr}
+.hero h1{font-size:1.85rem}
+.trust{grid-template-columns:repeat(2,1fr)}
+.cards,.steps,.values{grid-template-columns:1fr}
+.team,.footer-grid,.form-grid{grid-template-columns:1fr}
+.nav-toggle{display:block}
+.main-nav{display:none;flex-direction:column;align-items:stretch;position:absolute;top:100%;left:0;right:0;
+background:var(--navy);padding:12px 20px 20px;border-top:1px solid #33415c}
+.main-nav.open{display:flex}
+.site-header{position:sticky}
+.hood-grid{grid-template-columns:1fr}
+.section{padding:44px 0}
+}
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Attorney",
+  "name": "Circle City Disability Law",
+  "description": "Disability / ssd lead-gen serving Indianapolis, IN.",
+  "url": "https://circlecitydisability.example.com/",
+  "telephone": "+13175550155",
+  "email": "info@circlecitydisability.example.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1 Monument Circle, Suite 900",
+    "addressLocality": "Indianapolis",
+    "addressRegion": "IN",
+    "postalCode": "46204",
+    "addressCountry": "US"
+  },
+  "areaServed": "Indianapolis, IN",
+  "openingHours": "Mo-Fr 08:30-17:00"
+}
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Circle City Disability Law offer free consultations for disability claims?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call Call (317) 555-0155 to schedule a free, confidential consultation in Indianapolis, IN."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started with my claim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reach out by phone or through our online form; we'll review where things stand and explain how we can help."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my information kept private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 your consultation with Circle City Disability Law is completely confidential."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are fees handled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We discuss fees openly during your consultation before any work begins; arrangements vary by case."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon will someone get back to me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We aim to respond within one business day of your inquiry."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://circlecitydisability.example.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indianapolis Disability Lawyers",
+      "item": "https://circlecitydisability.example.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://circlecitydisability.example.com/index.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Circle City Disability Law, home">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2a5d8f"/><path d="M32 8l18 7v14c0 11-7.5 19.5-18 25C21.5 48.5 14 40 14 29V15z" fill="none" stroke="#16233c" stroke-width="4" stroke-linejoin="round"/><path d="M32 20v18M25 26h14" stroke="#16233c" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="46" r="2.6" fill="#16233c"/></svg>
+      <span class="brand-name">Circle City Disability Law<span class="brand-tag">Indianapolis Disability Firm</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="areas.html">Areas Served</a>
+      <a href="about.html">About</a>
+      <a href="quote.html" class="nav-cta">Free Case Review</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div>
+        <h1 id="hero-h">When You Can&#x27;t Work, You Deserve Answers</h1>
+        <p class="lead">A disabling condition turns life upside down — and the Social Security disability process is famously slow and confusing. We help Indianapolis residents understand SSDI and SSI applications and appeals. Start with a free, confidential case review.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="quote.html">Get a Free Case Review</a>
+          <a class="btn btn-outline" href="tel:+13175550155">Call (317) 555-0155</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg class="skyline" viewBox="0 0 420 260" role="img">
+          <rect x="0" y="0" width="420" height="260" rx="12" fill="#0d1626"/>
+          <g fill="#22355c">
+            <rect x="30" y="110" width="46" height="110"/><rect x="84" y="70" width="40" height="150"/>
+            <rect x="132" y="120" width="52" height="100"/><rect x="192" y="40" width="44" height="180"/>
+            <rect x="244" y="95" width="50" height="125"/><rect x="302" y="130" width="44" height="90"/>
+            <rect x="354" y="85" width="38" height="135"/>
+          </g>
+          <g fill="#2a5d8f" opacity="0.9">
+            <rect x="92" y="84" width="8" height="8"/><rect x="106" y="84" width="8" height="8"/>
+            <rect x="200" y="60" width="8" height="8"/><rect x="214" y="60" width="8" height="8"/>
+            <rect x="252" y="108" width="8" height="8"/><rect x="310" y="144" width="8" height="8"/>
+            <rect x="38" y="124" width="8" height="8"/><rect x="200" y="76" width="8" height="8"/>
+          </g>
+          <rect x="0" y="220" width="420" height="40" fill="#2a5d8f" opacity="0.15"/>
+          <text x="24" y="248" fill="#e8e2d3" font-size="15" font-family="sans-serif">Free, confidential case reviews for Indianapolis.</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="trust-h">
+    <div class="wrap">
+      <h2 id="trust-h" style="position:absolute;left:-9999px">Why choose us</h2>
+      <div class="trust">
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2a5d8f" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Focused on disability claims</div>
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2a5d8f" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>SSDI &amp; SSI applications</div>
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2a5d8f" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Denied-claim appeals</div>
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2a5d8f" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Free initial case reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-h">How We Can Help</h2>
+        <p>Indianapolis Disability Firm serving Indianapolis, IN — clear information and dedicated support.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>SSDI Applications</h3>
+          <p>Filing for Social Security Disability Insurance: what the process generally involves.</p>
+          <a class="card-link" href="ssdi-applications.html">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Denied Claim Appeals</h3>
+          <p>Most initial applications are denied. Learn how the appeals levels work.</p>
+          <a class="card-link" href="denied-claim-appeals.html">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>SSI Applications</h3>
+          <p>Supplemental Security Income basics for those with limited work history or resources.</p>
+          <a class="card-link" href="services.html">Learn more &rarr;</a>
+        </article>
+      </div>
+      <p style="margin-top:22px"><a class="card-link" href="services.html">View all services &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="steps-h">How It Works</h2>
+        <p>Three simple steps to get clear answers about your situation.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Free confidential case review</h3>
+          <p>Tell us about your condition and work history. We listen and answer your questions honestly.</p>
+        </div>
+        <div class="step">
+          <h3>Understand the process</h3>
+          <p>We explain the application stages, typical timelines, and what strong documentation looks like — in plain language.</p>
+        </div>
+        <div class="step">
+          <h3>Decide your next step</h3>
+          <p>Whether you apply, appeal, or wait, the decision is yours. No pressure, no obligation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="quote-h">
+    <div class="wrap">
+      <div class="testimonial">
+        <blockquote>&ldquo;My first application was denied and I almost gave up. They explained the appeal steps clearly and helped me understand what the reviewers were looking for.&rdquo;</blockquote>
+        <cite>&mdash; Marcus L., Irvington</cite>
+      </div>
+    </div>
+  </section>
+
+  
+<section class="section alt compact-form" aria-labelledby="mini-form-h">
+  <div class="wrap">
+    <div class="form-grid">
+      <div>
+        <h2 id="mini-form-h">Request Your Free Case Review</h2>
+        <p>Send us the basics and we'll reach out to schedule your free, confidential conversation. Prefer to talk now? Call <a href="tel:+13175550155">(317) 555-0155</a>.</p>
+        <p class="disclaimer" style="border:none;padding:12px 0">This site provides general information only, not legal advice, and contacting the firm does not create an attorney-client relationship. Consult a qualified attorney.</p>
+      </div>
+      <div>
+        <div class="form-card">
+          <form class="lead-form" novalidate>
+            <div class="field" data-required>
+              <label for="cf-name">Full name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name">
+              <span class="field-error">Please enter your name.</span>
+            </div>
+            <div class="field" data-required>
+              <label for="cf-phone">Phone</label>
+              <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+              <span class="field-error">Please enter a valid phone number.</span>
+            </div>
+            <div class="field" data-required>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email">
+              <span class="field-error">Please enter a valid email address.</span>
+            </div>
+            <div class="field">
+              <label for="cf-msg">Briefly, what happened? (optional)</label>
+              <textarea id="cf-msg" name="message" rows="3"></textarea>
+            </div>
+            <div class="field checkbox-field" data-required>
+              <input id="cf-consent" name="consent" type="checkbox" value="yes">
+              <label for="cf-consent">I agree to be contacted about my inquiry.</label>
+              <span class="field-error">Please check this box to continue.</span>
+            </div>
+            <button class="btn btn-gold" type="submit" style="width:100%">Request Free Review</button>
+            <p class="form-error-note" style="display:none;color:#a12020;font-weight:600;margin-top:12px">Something went wrong sending your request. Please call us instead.</p>
+          </form>
+          <div class="form-success" role="status">
+            <h3>Request received</h3>
+            <p>Thank you — we'll be in touch shortly to schedule your free case review.</p>
+            <span class="demo-flag">Demo mode — connect your email to go live</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section class="section" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-h">Common Questions</h2>
+        <p>General information — not legal advice. Your situation deserves a real conversation.</p>
+      </div>
+      <div class="faq">
+      <details>
+        <summary>What is the difference between SSDI and SSI?</summary>
+        <p>SSDI (Social Security Disability Insurance) is based on your work history and payroll-tax contributions. SSI (Supplemental Security Income) is needs-based for people with limited income and resources. Some people qualify for both. The programs have different rules — this page is general information.</p>
+      </details>
+      <details>
+        <summary>How long does a disability decision take?</summary>
+        <p>Initial decisions often take several months, and appeals can take considerably longer. Timelines vary by caseload and case complexity. Filing a complete, well-documented application can help avoid preventable delays.</p>
+      </details>
+      <details>
+        <summary>What if my application is denied?</summary>
+        <p>Most initial applications are denied — it is a normal part of the process, not a final answer. There are multiple appeal levels with deadlines, so it&#x27;s important to act promptly after a denial.</p>
+      </details>
+      <details>
+        <summary>Do I need a lawyer to apply?</summary>
+        <p>No, you can apply on your own. Many people seek help when a claim is denied or the medical picture is complicated. A free case review can help you decide what&#x27;s right for you.</p>
+      </details>
+      <details>
+        <summary>What does it cost to talk to your firm?</summary>
+        <p>The initial case review is free and confidential. Disability firms commonly work on contingency-style fee arrangements regulated by federal rules — any arrangement would be explained in writing before you sign.</p>
+      </details>
+      <details>
+        <summary>Can I work while applying for disability?</summary>
+        <p>Social Security has earnings limits for applicants. Earning above certain thresholds can affect eligibility. This is general information — discuss your situation with a qualified attorney.</p>
+      </details>
+    </div>
+    </div>
+  </section>
+
+  
+<section class="cta-band" aria-label="Call to action">
+  <div class="wrap">
+    <h2>Not sure where to start?</h2>
+    <p>A free case review costs nothing and puts you under no obligation.</p>
+    <div class="hero-cta" style="justify-content:center">
+      <a class="btn btn-gold" href="quote.html">Get a Free Case Review</a>
+      <a class="btn btn-outline" href="tel:+13175550155">Call (317) 555-0155</a>
+    </div>
+  </div>
+</section>
+
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Circle City Disability Law offer free consultations for disability claims?</summary>
+      <p>Yes — call Call (317) 555-0155 to schedule a free, confidential consultation in Indianapolis, IN.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I get started with my claim?</summary>
+      <p>Reach out by phone or through our online form; we&#x27;ll review where things stand and explain how we can help.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Is my information kept private?</summary>
+      <p>Yes — your consultation with Circle City Disability Law is completely confidential.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How are fees handled?</summary>
+      <p>We discuss fees openly during your consultation before any work begins; arrangements vary by case.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How soon will someone get back to me?</summary>
+      <p>We aim to respond within one business day of your inquiry.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>Circle City Disability Law</h3>
+        <p style="font-size:.94rem">Indianapolis Disability Firm serving Indianapolis, IN and surrounding communities.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+        <li><a href="ssdi-applications.html">SSDI Applications</a></li>
+        <li><a href="denied-claim-appeals.html">Denied Claim Appeals</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="quote.html">Free Case Review</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+13175550155">(317) 555-0155</a></li>
+          <li><a href="mailto:info@circlecitydisability.example.com">info@circlecitydisability.example.com</a></li>
+          <li>1 Monument Circle, Suite 900, Indianapolis, IN 46204</li>
+          <li>Mon–Fri 8:30 AM – 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">This site provides general information only, not legal advice, and contacting the firm does not create an attorney-client relationship. Consult a qualified attorney.</p>
+    <div class="copyright">
+      <span>&copy; <span id="year">2026</span> Circle City Disability Law. All rights reserved.</span>
+      <span>Indianapolis, IN</span>
+    </div>
+  </div>
+</footer>
+<script>// FORM_ENDPOINT: swap the token below with your own email to go live.
+// The forms are wired to FormSubmit's free AJAX endpoint:
+//   https://formsubmit.co/ajax/YOUR-EMAIL-HERE
+// 1) Register free at https://formsubmit.co with your email.
+// 2) Click the activation link FormSubmit emails you (required —
+//    submissions are dropped until you activate).
+// 3) Replace YOUR-EMAIL-HERE below with your email, keeping the prefix.
+// 4) Re-deploy. Until the token is swapped, forms run in DEMO MODE:
+//    validation works and a styled success message appears, nothing is sent.
+var FORM_ENDPOINT = "YOUR-EMAIL-HERE";
+var FORM_URL = "https://formsubmit.co/ajax/" + FORM_ENDPOINT;
+
+(function () {
+  "use strict";
+
+  /* Mobile navigation */
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("main-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  /* Footer year */
+  var yr = document.getElementById("year");
+  if (yr) { yr.textContent = new Date().getFullYear(); }
+
+  /* FAQ nicety: close others when one opens (progressive enhancement) */
+  var faqs = document.querySelectorAll(".faq details");
+  faqs.forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (d.open) {
+        faqs.forEach(function (o) { if (o !== d) { o.open = false; } });
+      }
+    });
+  });
+
+  /* Forms */
+  function setInvalid(field, on) {
+    field.classList.toggle("invalid", !!on);
+    var input = field.querySelector("input, select, textarea");
+    if (input) { input.setAttribute("aria-invalid", on ? "true" : "false"); }
+  }
+
+  function validate(form) {
+    var ok = true;
+    var fields = form.querySelectorAll(".field[data-required]");
+    fields.forEach(function (f) {
+      var input = f.querySelector("input, select, textarea");
+      var val = input ? input.value.trim() : "";
+      var bad = false;
+      if (input && input.type === "checkbox") {
+        bad = !input.checked;
+      } else if (val === "") {
+        bad = true;
+      } else if (input && input.type === "email") {
+        bad = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      } else if (input && input.name === "phone") {
+        bad = val.replace(/\D/g, "").length < 7;
+      }
+      setInvalid(f, bad);
+      if (bad) { ok = false; }
+    });
+    return ok;
+  }
+
+  function wireForm(form) {
+    if (!form) { return; }
+    var success = form.parentElement.querySelector(".form-success");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!validate(form)) {
+        var firstBad = form.querySelector(".field.invalid input, .field.invalid select, .field.invalid textarea");
+        if (firstBad) { firstBad.focus(); }
+        return;
+      }
+      var demo = FORM_ENDPOINT === "YOUR-EMAIL-HERE";
+      var done = function (demoMode) {
+        form.style.display = "none";
+        if (success) {
+          success.classList.add("show");
+          var flag = success.querySelector(".demo-flag");
+          if (flag) { flag.style.display = demoMode ? "inline-block" : "none"; }
+        }
+      };
+      if (demo) { done(true); return; }
+      var data = {};
+      new FormData(form).forEach(function (v, k) { data[k] = v; });
+      data._subject = "New case review request — " + (document.title || "website");
+      fetch(FORM_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(data)
+      }).then(function (r) {
+        if (!r.ok) { throw new Error("send failed"); }
+        done(false);
+      }).catch(function () {
+        var err = form.querySelector(".form-error-note");
+        if (err) { err.style.display = "block"; }
+      });
+    });
+    /* clear invalid state as the user fixes fields */
+    form.addEventListener("input", function (e) {
+      var f = e.target.closest(".field");
+      if (f && f.classList.contains("invalid")) { setInvalid(f, false); }
+    });
+    form.addEventListener("change", function (e) {
+      var f = e.target.closest(".field");
+      if (f && f.classList.contains("invalid")) { setInvalid(f, false); }
+    });
+  }
+
+  document.querySelectorAll("form.lead-form").forEach(wireForm);
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+13175550155">Call Call (317) 555-0155</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

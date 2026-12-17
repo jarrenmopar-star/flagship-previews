@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Derby City Smile Co. | Veneers &amp; Smile Design in Louisville, KY</title>
+<meta name="description" content="Derby City Smile Co.: Veneers in Louisville, KY — clear costs &amp; financing Free consultations in Louisville, KY.">
+<meta property="og:title" content="Derby City Smile Co. | Veneers &amp; Smile Design in Louisville, KY">
+<meta property="og:description" content="Derby City Smile Co.: Veneers in Louisville, KY — clear costs &amp; financing Free consultations in Louisville, KY.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="favicon.svg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>/* Derby City Smile Co. — hand-rolled design system. No frameworks, no external requests. */
+:root {
+  --brand: #B23A48; --brand-dark: #7E2A35; --accent: #D9A441;
+  --ink: #1d222b; --muted: #5b6472; --paper: #ffffff; --wash: #FBF4F4;
+  --line: #e5e9f0; --radius: 14px;
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); color: var(--ink); line-height: 1.65; background: var(--paper); }
+img { max-width: 100%; }
+a { color: var(--brand-dark); }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+/* header */
+.site-header { background: var(--paper); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.15rem; }
+.brand svg { width: 34px; height: 34px; }
+.nav { display: flex; gap: 4px; }
+.nav a { text-decoration: none; color: var(--ink); padding: 10px 14px; border-radius: 10px; font-weight: 600; font-size: .95rem; }
+.nav a:hover { background: var(--wash); }
+.nav a.active { background: var(--brand); color: #fff; }
+.nav-toggle { display: none; background: var(--brand); color: #fff; border: 0; border-radius: 10px; padding: 10px 14px; font-size: 1.1rem; cursor: pointer; }
+/* hero */
+.hero { background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%); color: #fff; padding: 64px 0 56px; }
+.hero h1 { margin: 0 0 12px; font-size: 2.4rem; line-height: 1.2; }
+.hero p { margin: 0 0 24px; font-size: 1.1rem; opacity: .95; max-width: 640px; }
+.btn { display: inline-block; background: var(--accent); color: #1d222b; font-weight: 700; text-decoration: none; padding: 13px 26px; border-radius: 999px; border: 0; cursor: pointer; font-size: 1rem; }
+.btn:hover { filter: brightness(1.06); }
+.btn-ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.7); margin-left: 10px; }
+.trust-strip { background: var(--wash); border-bottom: 1px solid var(--line); }
+.trust-strip ul { list-style: none; margin: 0; padding: 14px 0; display: flex; gap: 26px; flex-wrap: wrap; justify-content: center; font-weight: 600; color: var(--muted); }
+.trust-strip li::before { content: "\2713  "; color: var(--brand-dark); font-weight: 700; }
+/* sections */
+.section { padding: 52px 0; }
+.section.alt { background: var(--wash); }
+.section h2 { font-size: 1.8rem; margin: 0 0 10px; }
+.section .lede { color: var(--muted); max-width: 680px; margin: 0 0 28px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.card { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; background: #fff; }
+.card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+.card p { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
+.card a { font-weight: 700; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; counter-reset: step; }
+.step { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; background: #fff; position: relative; }
+.step::before { counter-increment: step; content: counter(step); display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 700; align-items: center; justify-content: center; margin-bottom: 10px; }
+.step h3 { margin: 0 0 8px; }
+.step p { margin: 0; color: var(--muted); font-size: .95rem; }
+.faq details { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; background: #fff; }
+.faq summary { padding: 14px 18px; font-weight: 700; cursor: pointer; }
+.faq details p { padding: 0 18px 16px; margin: 0; color: var(--muted); }
+.areas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.area { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; background: #fff; }
+.area h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.area p { margin: 0; color: var(--muted); font-size: .92rem; }
+.cta-band { background: linear-gradient(135deg, var(--brand-dark), var(--brand)); color: #fff; text-align: center; padding: 48px 20px; border-radius: var(--radius); }
+.cta-band h2 { margin: 0 0 10px; }
+.cta-band p { margin: 0 0 22px; opacity: .92; }
+/* forms */
+.form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; max-width: 640px; }
+.form-row { margin-bottom: 14px; }
+.form-row label { display: block; font-weight: 700; margin-bottom: 6px; font-size: .92rem; }
+.form-row input, .form-row select, .form-row textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 1rem; font-family: inherit; }
+.form-row input:focus, .form-row select:focus, .form-row textarea:focus { outline: 2px solid var(--brand); border-color: var(--brand); }
+.field-error { color: #b42318; font-size: .85rem; margin-top: 4px; display: none; }
+.field-error.show { display: block; }
+.form-success { display: none; background: #eef7ee; border: 1px solid #9ccc9c; border-radius: var(--radius); padding: 26px; max-width: 640px; }
+.form-success.show { display: block; }
+.radio-group label { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; margin-right: 18px; }
+.radio-group input { width: auto; }
+/* footer */
+.site-footer { background: #14181f; color: #aeb6c2; padding: 40px 0 26px; margin-top: 20px; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-bottom: 26px; }
+.footer-grid h4 { color: #fff; margin: 0 0 10px; }
+.footer-grid a { color: #aeb6c2; text-decoration: none; display: block; margin-bottom: 6px; }
+.footer-grid a:hover { color: #fff; }
+.disclaimer { border-top: 1px solid #2a303b; padding-top: 18px; font-size: .85rem; }
+.copyright { margin-top: 12px; font-size: .8rem; }
+@media (max-width: 760px) {
+  .hero h1 { font-size: 1.7rem; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; flex-direction: column; border-bottom: 1px solid var(--line); padding: 8px; }
+  .nav.open { display: flex; }
+  .nav-toggle { display: block; }
+  .site-header { position: sticky; }
+  .header-inner { position: relative; }
+  .btn-ghost { margin-left: 0; margin-top: 10px; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Derby City Smile Co.",
+  "image": "https://derbycitysmileco.com/favicon.svg",
+  "url": "https://derbycitysmileco.com",
+  "telephone": "(502) 555-0163",
+  "email": "hello@derbycitysmileco.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7890 Shelbyville Road, Suite 45",
+    "addressLocality": "Louisville",
+    "addressRegion": "KY",
+    "postalCode": "40222",
+    "addressCountry": "US"
+  },
+  "openingHours": "Mon\u2013Fri 9am\u20136pm \u00b7 Sat by appointment",
+  "description": "Veneers in Louisville, KY \u2014 clear costs & financing"
+}
+</script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Derby City Smile Co. offer consultations for cosmetic dentistry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (502) 555-0163 to book a consultation in Louisville, KY and discuss the options that fit your goals and budget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (502) 555-0163 or request an appointment online; we'll confirm a time that works for your schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Derby City Smile Co. welcome new patients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely \u2014 new patients in Louisville, KY can book their first visit by phone or through our online form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing handled for cosmetic treatments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Derby City Smile Co. located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We're located in Louisville, KY \u2014 check the contact page for our address, hours, and directions."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://derbycitysmileco.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Derby City Smile Co.",
+      "item": "https://derbycitysmileco.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://derbycitysmileco.com/index.html">
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html" aria-label="Derby City Smile Co. home">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#B23A48"/><path d="M20 14c-3 0-6 3-6 7 0 6 4 8 4 14 0 5 2 15 6 15 3 0 2-9 4-13 .6-1.2 1.7-1.2 2.3 0 2 4 1 13 4 13 4-10 6-10 6-15 0-6 4-8 4-14 0-4-3-7-6-7-2.5 0-3.4 1.6-6 1.6S22.5 14 20 14z" fill="#fff"/></svg>
+<span>Derby City Smile Co.</span>
+</a>
+<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">&#9776;</button>
+<nav class="nav" id="siteNav" aria-label="Main navigation">
+<a href="index.html" class="active" aria-current="page">Home</a>
+<a href="services.html">Services</a>
+<a href="veneers-cost.html">Veneers Cost</a>
+<a href="veneers-financing.html">Financing</a>
+<a href="areas.html">Areas</a>
+<a href="about.html">About</a>
+<a href="quote.html">Get a Quote</a>
+</nav>
+</div>
+</header>
+<main><section class="hero"><div class="container"><h1>Veneers With Pricing You Can Actually Understand</h1><p>Derby City Smile Co. puts cost and financing front and center: written estimates, monthly-payment options, and honest answers before you commit to anything.</p><a class="btn" href="quote.html">Book a Free Consultation</a><a class="btn btn-ghost" href="services.html">Explore Services</a></div></section><div class="trust-strip"><div class="container"><ul><li>Written estimates at every consult</li><li>Monthly payment plans available</li><li>No-pressure first visit</li></ul></div></div><section class="section"><div class="container"><h2>Why Louisville trusts Derby City Smile Co.</h2><div class="cards"><div class="card"><h3>Radical cost transparency</h3><p>You will see real numbers — per-tooth ranges, what drives them up or down, and exactly what your plan includes.</p></div><div class="card"><h3>Financing that fits real budgets</h3><p>Monthly payment options, including plans for a range of credit situations. Ask us anything; the math is never hidden.</p></div><div class="card"><h3>Start small if you want</h3><p>Treat two teeth now and more later, or phase a full smile over time. Your plan, your pace.</p></div></div></div></section><section class="section alt"><div class="container"><h2>How it works</h2><p class="lede">Three simple steps between you and a smile you love showing off.</p><div class="steps"><div class="step"><h3>Consultation + written estimate</h3><p>We map your smile goals, then hand you a clear written estimate — itemized, no fine print, yours to take home.</p></div><div class="step"><h3>Financing review</h3><p>If you want monthly payments, we walk through your options together and help with the application on the spot.</p></div><div class="step"><h3>Treatment</h3><p>Once your plan and budget are settled, we schedule treatment around your life — including evening-friendly booking.</p></div></div></div></section><div class="container section">
+<h2>Request Your Free Consultation</h2>
+<p class="lede">Tell us how to reach you and what you're interested in — we'll take it from there.</p>
+<form class="form" id="quoteCompact" action="#" novalidate>
+<div class="form-row"><label for="cq-name">Full name</label><input id="cq-name" name="name" type="text" autocomplete="name" aria-label="Full name"><p class="field-error"></p></div>
+<div class="form-row"><label for="cq-phone">Phone</label><input id="cq-phone" name="phone" type="tel" autocomplete="tel" aria-label="Phone number"><p class="field-error"></p></div>
+<div class="form-row"><label for="cq-service">I'm interested in</label><select id="cq-service" name="service" aria-label="Service of interest"><option value="">Choose a service…</option>
+<option value="Veneers Cost">Veneers Cost</option>
+<option value="Financing">Financing</option>
+<option value="Teeth Whitening">Teeth Whitening</option>
+<option value="Veneer Repair &amp; Replacement">Veneer Repair &amp; Replacement</option>
+<option value="Dental Bonding">Dental Bonding</option>
+<option value="Smile Consultation">Smile Consultation</option>
+<option value="Not sure yet">Not sure yet</option>
+</select><p class="field-error"></p></div>
+<button class="btn" type="submit">Request Consultation</button>
+</form>
+<div class="form-success" id="quoteCompactSuccess" role="status"><h3>Thanks — we've got your request!</h3><p>Someone from Derby City Smile Co. will reach out shortly to schedule your free consultation. Prefer to talk now? Call <a href="tel:+15025550163">(502) 555-0163</a>.</p></div>
+</div><section class="section alt"><div class="container"><h2>Common questions</h2><div class="faq"><details><summary>How much do veneers cost in Louisville?</summary><p>Cost varies with the number of teeth, the material, and case complexity. Your consultation includes a written, itemized estimate — that is the only number that matters for your smile.</p></details><details><summary>Do you offer payment plans?</summary><p>Yes. We offer monthly payment options and will walk you through what you qualify for at your visit, with no obligation.</p></details><details><summary>Does dental insurance cover veneers?</summary><p>Most dental plans classify veneers as cosmetic and do not cover them, but we will help you check your specific plan at no charge.</p></details><details><summary>Can I finance with less-than-perfect credit?</summary><p>Often, yes — several of our financing partners work with a range of credit profiles. Ask us at your consultation and we will look at real options together.</p></details></div></div></section><div class="container section"><div class="cta-band"><h2>Get your free written estimate — know your numbers before you decide.</h2><p>Call <a href="tel:+15025550163" style="color:#fff;font-weight:700">(502) 555-0163</a> or request your consultation online.</p><a class="btn" href="quote.html">Request a Consultation</a></div></div><!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Derby City Smile Co. offer consultations for cosmetic dentistry?</summary>
+      <p>Yes — call (502) 555-0163 to book a consultation in Louisville, KY and discuss the options that fit your goals and budget.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I book an appointment?</summary>
+      <p>Call (502) 555-0163 or request an appointment online; we&#x27;ll confirm a time that works for your schedule.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Derby City Smile Co. welcome new patients?</summary>
+      <p>Absolutely — new patients in Louisville, KY can book their first visit by phone or through our online form.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing handled for cosmetic treatments?</summary>
+      <p>Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Where is Derby City Smile Co. located?</summary>
+      <p>We&#x27;re located in Louisville, KY — check the contact page for our address, hours, and directions.</p>
+    </details>
+  </div>
+</section>
+
+</main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<h4>Derby City Smile Co.</h4>
+<p>7890 Shelbyville Road, Suite 45, Louisville, KY 40222<br><a href="tel:+15025550163">(502) 555-0163</a><br><a href="mailto:hello@derbycitysmileco.com">hello@derbycitysmileco.com</a></p>
+</div>
+<div>
+<h4>Services</h4>
+<a href="veneers-cost.html">Veneers Cost</a>
+<a href="veneers-financing.html">Financing</a>
+<a href="services.html">All services</a>
+</div>
+<div>
+<h4>Studio</h4>
+<a href="about.html">About us</a>
+<a href="areas.html">Areas we serve</a>
+<a href="quote.html">Request a consultation</a>
+</div>
+</div>
+<p class="disclaimer">Disclaimer: General information only — this website is not dental or medical advice. Consult a qualified dental professional about your own smile.</p>
+<p class="copyright">&copy; 2026 Derby City Smile Co.. All rights reserved.</p>
+</div>
+</footer>
+<script>/* Derby City Smile Co. — form handling + mobile nav. No external requests. */
+const FORM_ENDPOINT = "YOUR-EMAIL-HERE"; /* buyer: replace with your FormSubmit AJAX URL, e.g. https://formsubmit.co/ajax/YOUR-EMAIL-HERE */
+
+(function () {
+  var toggle = document.getElementById("navToggle");
+  var nav = document.getElementById("siteNav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", nav.classList.contains("open") ? "true" : "false");
+    });
+  }
+
+  function showError(input, msg) {
+    var err = input.closest(".form-row").querySelector(".field-error");
+    if (err) { err.textContent = msg; err.classList.add("show"); }
+    input.setAttribute("aria-invalid", "true");
+  }
+  function clearErrors(form) {
+    form.querySelectorAll(".field-error").forEach(function (e) { e.classList.remove("show"); e.textContent = ""; });
+    form.querySelectorAll("[aria-invalid]").forEach(function (i) { i.removeAttribute("aria-invalid"); });
+  }
+  function validEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+  function validPhone(v) { return v.replace(/\D/g, "").length >= 10; }
+
+  function wireForm(formId, successId, fields) {
+    var form = document.getElementById(formId);
+    if (!form) return;
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      clearErrors(form);
+      var ok = true;
+      fields.forEach(function (f) {
+        var input = form.querySelector("[name='" + f.name + "']");
+        if (!input) return;
+        var v = (input.value || "").trim();
+        if (f.required && !v) { showError(input, "This field is required."); ok = false; return; }
+        if (v && f.type === "email" && !validEmail(v)) { showError(input, "Please enter a valid email address."); ok = false; return; }
+        if (v && f.type === "phone" && !validPhone(v)) { showError(input, "Please enter a valid 10-digit phone number."); ok = false; return; }
+      });
+      var consent = form.querySelector("[name='consent']");
+      if (consent && !consent.checked) { showError(consent, "Please confirm so we can contact you."); ok = false; }
+      if (!ok) return;
+      var done = function () {
+        var s = document.getElementById(successId);
+        if (s) { s.classList.add("show"); form.style.display = "none"; s.scrollIntoView({ behavior: "smooth", block: "center" }); }
+      };
+      if (FORM_ENDPOINT.indexOf("@") > -1) {
+        var data = {};
+        new FormData(form).forEach(function (val, key) { data[key] = val; });
+        fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
+          .then(function (r) { done(); })
+          .catch(function () { done(); });
+      } else {
+        done();
+      }
+    });
+  }
+
+  wireForm("quoteCompact", "quoteCompactSuccess", [
+    { name: "name", required: true }, { name: "phone", required: true, type: "phone" }, { name: "service", required: true }
+  ]);
+  wireForm("quoteFull", "quoteFullSuccess", [
+    { name: "name", required: true }, { name: "phone", required: true, type: "phone" },
+    { name: "email", required: true, type: "email" }, { name: "service", required: true }
+  ]);
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+15025550163">Call (502) 555-0163</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunset Smile Veneers | Cosmetic Dentistry Consultations in Los Angeles, CA</title>
+  <meta name="description" content="Sunset Smile Veneers offers cosmetic dentistry consultations in Los Angeles. Preview your smile design and book a visit today.">
+  <meta property="og:title" content="Sunset Smile Veneers | Cosmetic Dentistry in Los Angeles, CA">
+  <meta property="og:description" content="Book a smile consultation in Los Angeles. See a custom veneer design preview before anything begins.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>/* Sunset Smile Veneers — shared design system. Pure CSS, no external requests. */
+:root {
+  --ink: #22303c;
+  --ink-soft: #4b5b68;
+  --bg: #fffaf2;
+  --card: #ffffff;
+  --brand: #92400e;        /* amber-800: white text passes AA */
+  --brand-hover: #78350f;
+  --brand-soft: #fef3c7;
+  --dark: #1e293b;
+  --dark-soft: #334155;
+  --gold: #f59e0b;
+  --line: #eadfd0;
+  --radius: 14px;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  font-size: 17px;
+}
+img, svg { max-width: 100%; height: auto; }
+a { color: var(--brand); }
+a:hover { color: var(--brand-hover); }
+
+.container { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+/* Skip link */
+.skip { position: absolute; left: -9999px; top: 0; background: var(--dark); color: #fff; padding: 10px 16px; z-index: 100; border-radius: 0 0 8px 0; }
+.skip:focus { left: 0; }
+
+/* Header */
+.site-header { background: var(--dark); color: #fff; position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 12px rgba(0,0,0,.18); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px; max-width: var(--max); margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+.brand svg { width: 40px; height: 40px; flex: none; }
+.nav-list { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; align-items: center; }
+.nav-list a { color: #e2e8f0; text-decoration: none; padding: 8px 12px; border-radius: 8px; font-size: .95rem; }
+.nav-list a:hover, .nav-list a[aria-current="page"] { background: var(--dark-soft); color: #fff; }
+.nav-cta { background: var(--gold); color: #1e293b !important; font-weight: 700; }
+.nav-cta:hover { background: #fbbf24; color: #1e293b !important; }
+.menu-btn { display: none; background: none; border: 2px solid #64748b; color: #fff; border-radius: 8px; padding: 8px 12px; font-size: 1rem; cursor: pointer; }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, #3b1f4d 0%, #7c2d12 55%, #b45309 100%); color: #fff; padding: 72px 0 64px; position: relative; overflow: hidden; }
+.hero .container { position: relative; z-index: 1; }
+.hero h1 { font-size: 2.6rem; line-height: 1.15; margin: 0 0 16px; max-width: 640px; }
+.hero p.lead { font-size: 1.2rem; max-width: 640px; color: #fde68a; margin: 0 0 28px; }
+.hero-art { position: absolute; right: -40px; top: 50%; transform: translateY(-50%); width: 420px; opacity: .9; z-index: 0; }
+.btn { display: inline-block; background: var(--brand); color: #fff; font-weight: 700; text-decoration: none; padding: 14px 28px; border-radius: 10px; border: none; cursor: pointer; font-size: 1.05rem; }
+.btn:hover { background: var(--brand-hover); color: #fff; }
+.btn-light { background: #fff; color: var(--dark); }
+.btn-light:hover { background: #f1f5f9; color: var(--dark); }
+.btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-meta { margin-top: 20px; font-size: .95rem; color: #fcd34d; }
+.hero-meta a { color: #fff; }
+
+/* Sections */
+.section { padding: 56px 0; }
+.section-alt { background: #fff; }
+.section h2 { font-size: 1.9rem; margin: 0 0 12px; color: var(--dark); }
+.section .sub { color: var(--ink-soft); max-width: 720px; margin: 0 0 28px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: 0 2px 8px rgba(124,45,18,.06); }
+.card h3 { margin: 0 0 8px; color: var(--dark); font-size: 1.15rem; }
+.card p { margin: 0; color: var(--ink-soft); }
+.card .icon { width: 44px; height: 44px; margin-bottom: 12px; }
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; list-style: none; margin: 0; padding: 0; }
+.steps li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 24px 24px 72px; position: relative; }
+.steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 20px; top: 20px; width: 36px; height: 36px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps h3 { margin: 0 0 6px; color: var(--dark); }
+.steps p { margin: 0; color: var(--ink-soft); }
+
+/* Trust strip */
+.trust { background: var(--dark); color: #e2e8f0; padding: 18px 0; text-align: center; font-size: 1.02rem; }
+.trust strong { color: var(--gold); }
+
+/* FAQ */
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; padding: 14px 18px; }
+.faq summary { cursor: pointer; font-weight: 600; color: var(--dark); }
+.faq summary:hover { color: var(--brand); }
+.faq p { margin: 10px 0 4px; color: var(--ink-soft); }
+
+/* CTA band */
+.cta-band { background: linear-gradient(120deg, #7c2d12, #b45309); color: #fff; padding: 56px 0; text-align: center; }
+.cta-band h2 { color: #fff; margin: 0 0 10px; }
+.cta-band p { color: #fde68a; margin: 0 0 24px; }
+
+/* Forms */
+.form-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: 0 4px 16px rgba(124,45,18,.08); }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 600; color: var(--dark); font-size: .95rem; }
+.field input, .field select, .field textarea { font: inherit; padding: 12px 14px; border: 2px solid #d6c9b4; border-radius: 10px; background: #fffdf9; color: var(--ink); }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid #fbbf24; border-color: var(--brand); }
+.field .error { color: #b91c1c; font-size: .88rem; min-height: 1.2em; }
+.field input[aria-invalid="true"], .field select[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: #b91c1c; }
+.form-note { font-size: .9rem; color: var(--ink-soft); margin-top: 12px; }
+.success-panel { background: #ecfdf5; border: 2px solid #10b981; border-radius: var(--radius); padding: 28px; text-align: center; }
+.success-panel h3 { color: #065f46; margin-top: 0; }
+.success-panel p { color: #047857; }
+
+/* Footer */
+.site-footer { background: var(--dark); color: #cbd5e1; padding: 44px 0 24px; margin-top: 0; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 28px; margin-bottom: 28px; }
+.site-footer h3 { color: #fff; font-size: 1rem; margin: 0 0 12px; }
+.site-footer a { color: #cbd5e1; }
+.site-footer a:hover { color: #fff; }
+.footer-nav { list-style: none; margin: 0; padding: 0; }
+.footer-nav li { margin-bottom: 8px; }
+.disclaimer { border-top: 1px solid var(--dark-soft); padding-top: 20px; font-size: .88rem; color: #94a3b8; }
+.copyright { margin-top: 14px; font-size: .85rem; color: #64748b; }
+
+/* Service area list */
+.area-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; list-style: none; margin: 0; padding: 0; }
+.area-grid li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+.area-grid h3 { margin: 0 0 6px; color: var(--dark); font-size: 1.05rem; }
+.area-grid p { margin: 0; color: var(--ink-soft); font-size: .96rem; }
+
+/* Page hero (interior) */
+.page-hero { background: linear-gradient(135deg, #3b1f4d 0%, #7c2d12 70%); color: #fff; padding: 56px 0 48px; }
+.page-hero h1 { margin: 0 0 12px; font-size: 2.2rem; }
+.page-hero p { margin: 0; color: #fde68a; font-size: 1.1rem; max-width: 700px; }
+.breadcrumb { font-size: .88rem; margin-bottom: 12px; color: #fcd34d; }
+.breadcrumb a { color: #fff; }
+
+/* Two-column content + sidebar */
+.content-split { display: grid; grid-template-columns: 2fr 1fr; gap: 28px; align-items: start; }
+.sidebar .card { margin-bottom: 20px; }
+.sidebar h3 { font-size: 1.05rem; }
+.contact-line { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; color: var(--ink-soft); }
+.contact-line svg { width: 20px; height: 20px; flex: none; }
+
+/* Responsive */
+@media (max-width: 860px) {
+  .grid-3, .grid-2, .steps, .area-grid, .footer-grid, .content-split, .form-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2rem; }
+  .hero-art { display: none; }
+  .nav-list { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--dark); flex-direction: column; align-items: stretch; padding: 12px 20px 20px; border-top: 1px solid var(--dark-soft); }
+  .nav-list.open { display: flex; }
+  .nav-list a { padding: 12px; }
+  .menu-btn { display: block; }
+  .steps li { padding-left: 68px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Sunset Smile Veneers",
+    "description": "Cosmetic dentistry studio in Los Angeles, CA specializing in veneer and smile-design consultations.",
+    "telephone": "+1-555-014-7788",
+    "email": "hello@sunsetsmileveneers.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "8100 Melrose Ave, Suite 210",
+      "addressLocality": "Los Angeles",
+      "addressRegion": "CA",
+      "postalCode": "90046",
+      "addressCountry": "US"
+    },
+    "url": "https://sunsetsmileveneers.com/",
+    "areaServed": "Los Angeles, CA"
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Sunset Smile Veneers offer consultations for cosmetic dentistry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (555) 014-7788 to book a consultation in Los Angeles, CA and discuss the options that fit your goals and budget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (555) 014-7788 or request an appointment online; we'll confirm a time that works for your schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Sunset Smile Veneers welcome new patients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely \u2014 new patients in Los Angeles, CA can book their first visit by phone or through our online form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing handled for cosmetic treatments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Sunset Smile Veneers located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We're located in Los Angeles, CA \u2014 check the contact page for our address, hours, and directions."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sunsetsmileveneers.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sunset Smile Veneers",
+      "item": "https://sunsetsmileveneers.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://sunsetsmileveneers.com/index.html">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Sunset Smile Veneers — home">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="30" fill="#f59e0b"/><path d="M20 24c0-2 2-4 4-4 3 0 4 3 8 3s5-3 8-3c2 0 4 2 4 4 0 6-3 8-4 14-1 4-2 8-4 8-2 0-2-5-4-9-1-2-3-2-4 0-2 4-2 9-4 9s-3-4-4-8c-1-6-4-8-4-14z" fill="#1e293b"/></svg>
+        <span>Sunset Smile Veneers</span>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="areas.html">Areas Served</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="nav-cta" href="quote.html">Get a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero-art" viewBox="0 0 420 300" aria-hidden="true" focusable="false">
+        <circle cx="210" cy="150" r="90" fill="#fbbf24" opacity="0.9"/>
+        <path d="M40 230 L150 130 L230 190 L320 110 L400 210 Z" fill="#3b1f4d" opacity="0.55"/>
+        <path d="M0 250 Q105 210 210 250 T420 250 V300 H0 Z" fill="#1e293b" opacity="0.65"/>
+        <path d="M120 250 q18 -26 36 0 q18 26 36 0" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.85"/>
+        <path d="M228 250 q18 -26 36 0 q18 26 36 0" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.85"/>
+      </svg>
+      <div class="container">
+        <h1 id="hero-title">Unveil Your Sunset Smile</h1>
+        <p class="lead">Explore what's possible for your smile in a comfortable, personalized setting in the heart of Los Angeles. Book a consultation and see a custom design preview before anything begins.</p>
+        <div class="btn-row">
+          <a class="btn btn-light" href="quote.html">Request a Consultation</a>
+          <a class="btn" href="services.html" style="background:transparent;border:2px solid #fff;">Explore Services</a>
+        </div>
+        <p class="hero-meta">Call <a href="tel:+15550147788">(555) 014-7788</a> · 8100 Melrose Ave, Suite 210, Los Angeles, CA 90046</p>
+      </div>
+    </section>
+
+    <div class="trust" role="note">
+      <div class="container"><strong>Welcoming cosmetic-dentistry consultations</strong> for patients across Greater Los Angeles.</div>
+    </div>
+
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <h2 id="why-title">Why Patients Choose Sunset Smile Veneers</h2>
+        <p class="sub">A relaxed, design-first approach to cosmetic dentistry — you always see the plan before anything begins.</p>
+        <div class="grid-3">
+          <div class="card">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="24" rx="4" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><path d="M14 20h20M14 26h12" stroke="#92400e" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Personalized Smile Design Preview</h3>
+            <p>Get a customized visual guide that shows how new veneers could look before any work begins.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><path d="M24 14l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#92400e"/></svg>
+            <h3>Expert Cosmetic Focus</h3>
+            <p>Work with clinicians who focus on cosmetic enhancements at a dedicated practice in Los Angeles.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c8 0 14 6 14 14 0 10-6 14-8 20-1 3-3 3-4 0-1-4-3-4-4 0-1 3-3 3-4 0-2-6-8-10-8-20 0-8 6-14 14-14z" fill="#fef3c7" stroke="#92400e" stroke-width="2"/></svg>
+            <h3>Comfortable, Relaxed Visits</h3>
+            <p>Enjoy a welcoming office environment with amenities that make each appointment a pleasant experience.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="10" width="32" height="28" rx="4" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><path d="M16 22h16M16 28h10" stroke="#92400e" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Easy Scheduling</h3>
+            <p>Book through the online form, by phone, or in person — whichever fits your lifestyle best.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="#92400e" stroke-width="2"/><path d="M24 12v12l8 5" stroke="#92400e" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+            <h3>Clear, Honest Conversation</h3>
+            <p>We explain your options in plain language and answer every question before you decide anything.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30c6-10 10-14 16-14s10 4 16 14" fill="none" stroke="#92400e" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="12" r="6" fill="#fef3c7" stroke="#92400e" stroke-width="2"/></svg>
+            <h3>Central LA Location</h3>
+            <p>Our Melrose Avenue studio is easy to reach from Hollywood, West Hollywood, and the surrounding neighborhoods.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="steps-title">
+      <div class="container">
+        <h2 id="steps-title">How It Works</h2>
+        <p class="sub">Three simple steps from first hello to a smile plan you helped design.</p>
+        <ol class="steps">
+          <li>
+            <h3>Consultation</h3>
+            <p>We listen to your goals and review your oral health to outline a clear plan.</p>
+          </li>
+          <li>
+            <h3>Design Preview</h3>
+            <p>Digital tools show you a realistic preview of your future veneers.</p>
+          </li>
+          <li>
+            <h3>Placement Visit</h3>
+            <p>Your veneers are placed during an efficient, carefully planned appointment.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="mini-form-title">
+      <div class="container content-split">
+        <div>
+          <h2 id="mini-form-title">Request Your Smile Consultation</h2>
+          <p class="sub">Take the first step toward your dream smile — fill out our quick form and our team will reach out to schedule your visit.</p>
+          <div class="form-card">
+            <form class="lead-form" id="quote-form-compact" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="c-name">Full name</label>
+                  <input type="text" id="c-name" name="name" data-validate="name" required autocomplete="name">
+                </div>
+                <div class="field">
+                  <label for="c-phone">Phone</label>
+                  <input type="tel" id="c-phone" name="phone" data-validate="tel" required autocomplete="tel">
+                </div>
+                <div class="field">
+                  <label for="c-email">Email</label>
+                  <input type="email" id="c-email" name="email" data-validate="email" required autocomplete="email">
+                </div>
+                <div class="field">
+                  <label for="c-service">I'm interested in</label>
+                  <select id="c-service" name="service" required>
+                    <option value="">Choose a service…</option>
+                    <option value="Porcelain Veneers">Porcelain Veneers</option>
+                    <option value="Smile Makeover">Smile Makeover</option>
+                    <option value="Teeth Whitening">Teeth Whitening</option>
+                    <option value="Clear Aligner Consult">Clear Aligner Consult</option>
+                    <option value="Smile Design Consult">Smile Design Consult</option>
+                  </select>
+                </div>
+              </div>
+              <p style="margin:16px 0 0;"><button class="btn" type="submit">Request Consultation</button></p>
+              <p class="form-note">We only use your details to arrange your visit. Prefer to talk? Call <a href="tel:+15550147788">(555) 014-7788</a>.</p>
+            </form>
+          </div>
+        </div>
+        <aside class="sidebar" aria-label="Contact information">
+          <div class="card">
+            <h3>Visit the Studio</h3>
+            <p class="contact-line">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#92400e"/></svg>
+              8100 Melrose Ave, Suite 210<br>Los Angeles, CA 90046
+            </p>
+            <p class="contact-line">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-2.5 1.5a12 12 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z" fill="#92400e"/></svg>
+              <a href="tel:+15550147788">(555) 014-7788</a>
+            </p>
+            <p class="contact-line">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm8 7L4 7v11h16V7l-8 5z" fill="#92400e"/></svg>
+              <a href="mailto:hello@sunsetsmileveneers.com">hello@sunsetsmileveneers.com</a>
+            </p>
+          </div>
+          <div class="card">
+            <h3>Service Areas</h3>
+            <p>Hollywood, Beverly Hills, West Hollywood, Downtown LA, Santa Monica, and more. <a href="areas.html">See all areas</a>.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Common Questions</h2>
+        <p class="sub">General information — your consultation is the place for personal answers.</p>
+        <details><summary>What are veneers?</summary><p>Veneers are thin, custom-made shells applied to the front of teeth to enhance their appearance. Talk to our team.</p></details>
+        <details><summary>How long does a consultation last?</summary><p>A typical consultation lasts around 45 minutes to an hour. Talk to our team.</p></details>
+        <details><summary>Do veneers stain?</summary><p>Veneers are designed to be stain resistant, and normal care and routine maintenance help keep them bright. Talk to our team.</p></details>
+        <details><summary>How do I care for veneers?</summary><p>Basic oral hygiene, regular dental visits, and avoiding extreme habits help preserve veneers. Talk to our team.</p></details>
+        <details><summary>Am I a candidate for veneers?</summary><p>Suitability is assessed during a consultation, where we review your goals and oral health. Talk to our team.</p></details>
+        <details><summary>How do I book a visit?</summary><p>Scheduling is easy — use the online form, call the office, or visit us to set an appointment. Talk to our team.</p></details>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container">
+        <h2 id="cta-title">Ready to Explore Your Options?</h2>
+        <p>Request a consultation and see what a custom smile design could look like for you.</p>
+        <a class="btn btn-light" href="quote.html">Get a Free Quote</a>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Sunset Smile Veneers offer consultations for cosmetic dentistry?</summary>
+      <p>Yes — call (555) 014-7788 to book a consultation in Los Angeles, CA and discuss the options that fit your goals and budget.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I book an appointment?</summary>
+      <p>Call (555) 014-7788 or request an appointment online; we&#x27;ll confirm a time that works for your schedule.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Sunset Smile Veneers welcome new patients?</summary>
+      <p>Absolutely — new patients in Los Angeles, CA can book their first visit by phone or through our online form.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing handled for cosmetic treatments?</summary>
+      <p>Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Where is Sunset Smile Veneers located?</summary>
+      <p>We&#x27;re located in Los Angeles, CA — check the contact page for our address, hours, and directions.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Sunset Smile Veneers</h3>
+          <p>Cosmetic dentistry consultations in Los Angeles, CA — veneers, smile makeovers, and smile design previews.</p>
+          <p>8100 Melrose Ave, Suite 210, Los Angeles, CA 90046<br>
+          <a href="tel:+15550147788">(555) 014-7788</a><br>
+          <a href="mailto:hello@sunsetsmileveneers.com">hello@sunsetsmileveneers.com</a></p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="porcelain-veneers.html">Porcelain Veneers</a></li>
+            <li><a href="smile-makeovers.html">Smile Makeovers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>More</h3>
+          <ul class="footer-nav">
+            <li><a href="areas.html">Areas Served</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="quote.html">Get a Quote</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer">This site provides general information only, not medical advice. Consult a qualified dental professional.</p>
+      <p class="copyright">© 2026 Sunset Smile Veneers. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- BUYER SETUP — form emails: open assets/main.js and set FORM_ENDPOINT at the top of the
+       script to "https://formsubmit.co/ajax/YOUR-EMAIL-HERE" (swap in your real email address).
+       Then open your inbox and click the activation message FormSubmit sends — submissions only
+       start arriving after you click that link. Until then the form shows a demo success state. -->
+  <script>/* Sunset Smile Veneers — site behavior.
+ *
+ * FORM SETUP (buyer): form delivery is handled at the top of this script.
+ * Set FORM_ENDPOINT to your FormSubmit AJAX endpoint. Details are in the
+ * setup comment above the <script> tag in index.html and quote.html.
+ */
+var FORM_ENDPOINT = "";
+var OWNER_EMAIL = "YOUR-EMAIL-HERE";
+
+(function () {
+  "use strict";
+
+  /* Mobile nav toggle */
+  var menuBtn = document.getElementById("menu-btn");
+  var navList = document.getElementById("nav-list");
+  if (menuBtn && navList) {
+    menuBtn.addEventListener("click", function () {
+      var open = navList.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  /* ---- Form validation + submission ---- */
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function setError(field, msg) {
+    var err = field.querySelector(".error");
+    var input = field.querySelector("input, select, textarea");
+    if (!input) return;
+    if (msg) {
+      if (!err) {
+        err = document.createElement("p");
+        err.className = "error";
+        err.id = input.id + "-error";
+        field.appendChild(err);
+      }
+      err.textContent = msg;
+      input.setAttribute("aria-invalid", "true");
+      input.setAttribute("aria-describedby", err.id);
+    } else {
+      if (err) err.textContent = "";
+      input.removeAttribute("aria-invalid");
+      input.removeAttribute("aria-describedby");
+    }
+  }
+
+  function validateField(field) {
+    var input = field.querySelector("input, select, textarea");
+    if (!input || input.disabled) return true;
+    var val = input.value.trim();
+    var type = input.getAttribute("data-validate") || input.type;
+    if (input.required && !val) {
+      setError(field, "This field is required.");
+      return false;
+    }
+    if (!val) { setError(field, ""); return true; }
+    if (type === "name" && val.length < 2) {
+      setError(field, "Please enter your full name.");
+      return false;
+    }
+    if (type === "email" && !EMAIL_RE.test(val)) {
+      setError(field, "Please enter a valid email address.");
+      return false;
+    }
+    if (type === "tel" && val.replace(/\D/g, "").length < 7) {
+      setError(field, "Please enter a valid phone number.");
+      return false;
+    }
+    setError(field, "");
+    return true;
+  }
+
+  function showSuccess(form, name) {
+    var wrap = form.parentElement;
+    var panel = document.createElement("div");
+    panel.className = "success-panel";
+    panel.setAttribute("role", "status");
+    var heading = document.createElement("h3");
+    heading.textContent = "Thanks" + (name ? ", " + name : "") + " — request received.";
+    var body = document.createElement("p");
+    if (FORM_ENDPOINT) {
+      body.textContent = "Our team will reach out shortly to schedule your smile consultation.";
+    } else {
+      body.textContent = "Our team will reach out shortly to schedule your smile consultation. (Demo mode: the site owner has not connected a form endpoint yet.)";
+    }
+    panel.appendChild(heading);
+    panel.appendChild(body);
+    form.replaceWith(panel);
+    panel.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+
+  function handleForm(form) {
+    // Live validation on blur
+    var fields = form.querySelectorAll(".field");
+    fields.forEach(function (f) {
+      var input = f.querySelector("input, select, textarea");
+      if (input) {
+        input.addEventListener("blur", function () { validateField(f); });
+      }
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var ok = true;
+      var firstBad = null;
+      fields.forEach(function (f) {
+        if (!validateField(f)) {
+          ok = false;
+          if (!firstBad) firstBad = f.querySelector("input, select, textarea");
+        }
+      });
+      if (!ok) {
+        if (firstBad) firstBad.focus();
+        return;
+      }
+      var data = {};
+      var named = form.querySelectorAll("[name]");
+      named.forEach(function (n) { data[n.name] = n.value.trim(); });
+      var btn = form.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+
+      if (FORM_ENDPOINT) {
+        fetch(FORM_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(data)
+        }).then(function (resp) {
+          if (!resp.ok) throw new Error("send failed");
+          showSuccess(form, data.name ? data.name.split(" ")[0] : "");
+        }).catch(function () {
+          if (btn) { btn.disabled = false; btn.textContent = "Request Consultation"; }
+          var note = form.querySelector(".form-note");
+          if (note) note.textContent = "Something went wrong sending your request. Please try again or call us directly.";
+        });
+      } else {
+        // Demo mode: no endpoint configured yet — show the styled success state.
+        setTimeout(function () {
+          showSuccess(form, data.name ? data.name.split(" ")[0] : "");
+        }, 600);
+      }
+    });
+  }
+
+  document.querySelectorAll("form.lead-form").forEach(handleForm);
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+15550147788">Call (555) 014-7788</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>
