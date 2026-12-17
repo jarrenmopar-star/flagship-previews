@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oak City Plumbing & Drain serves Raleigh, NC: drain cleaning, sewer line repair, leak detection & more. Camera-verified work, upfront pricing.">
+  <title>Plumber in Raleigh, NC | Drain & Sewer Specialists | Oak City Plumbing & Drain</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://oakcityplumbingnc.com/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oak City Plumbing & Drain">
+  <meta property="og:title" content="Plumber in Raleigh, NC | Drain & Sewer Specialists | Oak City Plumbing & Drain">
+  <meta property="og:description" content="Oak City Plumbing & Drain serves Raleigh, NC: drain cleaning, sewer line repair, leak detection & more. Camera-verified work, upfront pricing.">
+  <meta property="og:url" content="https://oakcityplumbingnc.com/index.html">
+  <style>/* ============================================================
+   Shared plumbing starter-site stylesheet (batch 4)
+   Zero external requests. System font stack + Georgia display.
+   Palette: deep water-blue + warm call-to-action orange.
+   ============================================================ */
+:root{
+  --ink:#16324a;
+  --ink-deep:#0e2336;
+  --blue:#0b6ea5;
+  --blue-deep:#084e78;
+  --sky:#e7f3fa;
+  --bg:#f7fbfe;
+  --card:#ffffff;
+  --line:#d9e9f4;
+  --cta:#e07b12;
+  --cta-deep:#b35f08;
+  --gold:#f6b73c;
+  --muted:#5b7186;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(14,35,54,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;
+}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--ink-deep);
+  line-height:1.2;margin-bottom:.5em}
+h1{font-size:2.35rem}
+h2{font-size:1.65rem}
+h3{font-size:1.2rem}
+p{margin-bottom:1em}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.section-alt{background:var(--sky)}
+.section-white{background:var(--card)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:720px}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--blue-deep);margin-bottom:.6em}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:#fff;
+  border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(14,35,54,.06)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 20px;max-width:1100px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink-deep)}
+.brand-name{font-family:Georgia,serif;font-weight:700;font-size:1.15rem;line-height:1.2}
+.brand-sub{font-size:.72rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.main-nav{display:flex;align-items:center;gap:4px}
+.main-nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;
+  padding:10px 12px;border-radius:8px}
+.main-nav a:hover{background:var(--sky)}
+.main-nav a.active{color:var(--blue-deep);background:var(--sky)}
+.nav-cta{background:var(--cta);color:#fff!important;font-weight:700;
+  padding:10px 18px!important;border-radius:10px;margin-left:8px}
+.nav-cta:hover{background:var(--cta-deep)!important}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:8px 10px;cursor:pointer}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--ink-deep) 0%,var(--blue-deep) 60%,var(--blue) 100%);
+  color:#fff;padding:72px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;
+  border-radius:50%;background:rgba(246,183,60,.14)}
+.hero h1{color:#fff;max-width:640px}
+.hero p.lead{color:#d8e9f4;max-width:620px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.hero-badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:12px;
+  padding:14px 26px;font-size:1.02rem;transition:transform .12s ease,background .12s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--cta);color:#fff}
+.btn-primary:hover{background:var(--cta-deep)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-deep)}
+
+/* Cards / grids */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px;box-shadow:var(--shadow)}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.97rem}
+.card .card-link{font-weight:700;text-decoration:none}
+.card .card-link:hover{text-decoration:underline}
+.service-icon{width:52px;height:52px;border-radius:12px;background:var(--sky);
+  display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.service-icon svg{width:28px;height:28px}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:8px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;position:relative;box-shadow:var(--shadow)}
+.step::before{counter-increment:step;content:counter(step);
+  position:absolute;top:-18px;left:22px;width:38px;height:38px;border-radius:50%;
+  background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;
+  justify-content:center;font-size:1.05rem}
+
+/* Areas */
+.area-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.area-list span{background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:9px 18px;font-weight:600;font-size:.95rem;box-shadow:var(--shadow)}
+
+/* FAQ */
+.faq{max-width:820px;margin-top:8px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer;color:var(--ink-deep)}
+.faq summary:hover{color:var(--blue-deep)}
+.faq details p{margin:.8em 0 0;color:var(--muted)}
+
+/* Quote form */
+.form-wrap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:34px;box-shadow:var(--shadow);max-width:680px;margin:0 auto}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:6px;font-size:.95rem}
+.field .req{color:#b3261e}
+.field input,.field select,.field textarea{width:100%;padding:13px 14px;font-size:1rem;
+  border:1px solid #b9cfdf;border-radius:10px;font-family:inherit;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--blue);
+  outline-offset:1px;border-color:var(--blue)}
+.field textarea{min-height:120px;resize:vertical}
+.field-error{display:none;color:#b3261e;font-size:.88rem;font-weight:600;margin-top:6px}
+.field-error.visible{display:block}
+.field input[aria-invalid="true"],.field select[aria-invalid="true"],
+.field textarea[aria-invalid="true"]{border-color:#b3261e;background:#fdf3f2}
+.form-note{margin-top:14px;font-size:.9rem;color:var(--muted)}
+.form-success{display:none;text-align:center;padding:30px 10px}
+.form-success.visible{display:block}
+.form-success .check{width:64px;height:64px;border-radius:50%;background:#e6f4ea;
+  color:#1a7f37;font-size:2rem;display:flex;align-items:center;justify-content:center;
+  margin:0 auto 18px}
+.demo-pill{display:inline-block;background:#fff3d6;border:1px solid #e8c34a;color:#7a5b00;
+  font-size:.8rem;font-weight:700;padding:5px 12px;border-radius:999px;margin-top:12px}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,var(--blue-deep),var(--blue));color:#fff;
+  border-radius:var(--radius);padding:46px 40px;text-align:center;box-shadow:var(--shadow)}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d8e9f4;max-width:640px;margin:0 auto 24px}
+
+/* Footer */
+.site-footer{background:var(--ink-deep);color:#b9cfdf;padding:52px 0 28px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;margin-bottom:32px}
+.site-footer h4{color:#fff;margin-bottom:12px;font-size:1rem}
+.site-footer a{color:#d8e9f4;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:8px;font-size:.93rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;
+  font-size:.85rem;color:#8fa8bd;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:10px}
+
+/* Breadcrumb */
+.crumbs{font-size:.85rem;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--blue);text-decoration:none}
+
+/* Detail page two-column */
+.detail-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:32px;align-items:start}
+.detail-side{position:sticky;top:90px}
+.check-list{list-style:none;margin:1em 0}
+.check-list li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--line)}
+.check-list li::before{content:"";position:absolute;left:0;top:14px;width:20px;height:20px;
+  background:var(--blue);border-radius:50%;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/contain no-repeat}
+
+@media (max-width:860px){
+  .grid-3,.grid-2,.steps,.detail-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;padding:12px 20px 20px;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(14,35,54,.12)}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:12px 8px}
+  .nav-cta{margin:8px 0 0;text-align:center}
+  .detail-side{position:static}
+  h1{font-size:1.9rem}
+  section{padding:46px 0}
+  .hero{padding:52px 0 48px}
+}
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Oak City Plumbing & Drain",
+  "description": "Residential plumber in Raleigh, NC: drain cleaning, sewer line repair and replacement, leak detection, water heaters, fixture installs.",
+  "telephone": "+19195550123",
+  "email": "hello@oakcityplumbingnc.com",
+  "url": "https://oakcityplumbingnc.com/",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3210 Wake Forest Rd",
+    "addressLocality": "Raleigh",
+    "addressRegion": "NC",
+    "postalCode": "27609",
+    "addressCountry": "US"
+  },
+  "areaServed": [ { "@type": "City", "name": "Raleigh" }, { "@type": "City", "name": "Cary" }, { "@type": "City", "name": "Durham" }, { "@type": "City", "name": "Apex" }, { "@type": "City", "name": "Morrisville" }, { "@type": "City", "name": "Wake Forest" } ],
+  "openingHours": "Mo-Su 00:00-23:59"
+}
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment with Oak City Plumbing & Drain in Raleigh, NC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can call us at (919) 555-0123 or use our online booking form to schedule a convenient time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Oak City Plumbing & Drain provide clear pricing for plumbing services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We share upfront costs for our services so you know what to expect; final prices may vary based on the specific work needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas does Oak City Plumbing & Drain serve in Raleigh, NC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We cover most neighborhoods in Raleigh, NC and surrounding communities for plumbing needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can Oak City Plumbing & Drain respond to a plumbing emergency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We aim to reply promptly when you reach out; actual response times will depend on the situation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will I receive a free estimate from Oak City Plumbing & Drain before any work is done?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer complimentary estimates to help you understand the scope and cost before proceeding."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://oakcityplumbingnc.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Plumber in Raleigh, NC",
+      "item": "https://oakcityplumbingnc.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://oakcityplumbingnc.com/favicon.svg">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Oak City Plumbing & Drain - home">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b6ea5"/><path d="M44 12a12 12 0 0 0-11.5 15.6L14 46.1a4.2 4.2 0 1 0 5.9 5.9l18.5-18.5A12 12 0 0 0 54 22l-7 7-4.5-1.5L41 23z" fill="#fff"/><circle cx="47" cy="47" r="7" fill="#f6b73c"/></svg>
+      <span><span class="brand-name">Oak City Plumbing & Drain</span><br><span class="brand-sub">Raleigh, NC</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html" class="active">Home</a><a href="services.html">Services</a><a href="drain-cleaning.html">Drain Cleaning</a><a href="sewer-line-repair.html">Sewer Lines</a><a href="areas.html">Service Areas</a><a href="about.html">About</a><a href="quote.html" class="nav-cta">Get a Quote</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow" style="color:#f6b73c">Plumber in Raleigh, NC</span>
+      <h1>Raleigh's Drain & Sewer Problem-Solvers</h1>
+      <p class="lead">Clay soil, old clay pipes, and thirsty tree roots make Raleigh uniquely hard on drains and sewers. We specialize in exactly that - camera diagnosis, honest options, and repairs that last.</p>
+      <div class="hero-badges"><span>Upfront flat-rate pricing</span><span>Drain & sewer specialists</span><span>Locally owned & operated</span></div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+19195550123">Call (919) 555-0123</a>
+        <a class="btn btn-ghost" href="quote.html">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="wrap">
+      <span class="eyebrow">Our services</span>
+      <h2>Plumbing services for Triangle homes</h2>
+      <p class="lead">From a slow kitchen sink to a full sewer line replacement, one local crew handles your home's whole water system.</p>
+      <div class="grid grid-3" style="margin-top:28px"><div class="card"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0b6ea5" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6a1.8 1.8 0 1 0 2.5 2.5l5.7-5.7a4.5 4.5 0 0 0 5.6-6L14 11l-1.5-.5-.5-1.5z"/></svg></div><h3>Drain Cleaning</h3><p>Slow drains, gurgling pipes, recurring clogs - cleared with augers and hydro jetting, then camera-verified.</p><p><a class="card-link" href="drain-cleaning.html">Learn more &rarr;</a></p></div><div class="card"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0b6ea5" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6a1.8 1.8 0 1 0 2.5 2.5l5.7-5.7a4.5 4.5 0 0 0 5.6-6L14 11l-1.5-.5-.5-1.5z"/></svg></div><h3>Sewer Line Repair & Replacement</h3><p>Root intrusion, bellies, and collapsed lines - camera diagnosis plus trenchless options that save your yard.</p><p><a class="card-link" href="sewer-line-repair.html">Learn more &rarr;</a></p></div><div class="card"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0b6ea5" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6a1.8 1.8 0 1 0 2.5 2.5l5.7-5.7a4.5 4.5 0 0 0 5.6-6L14 11l-1.5-.5-.5-1.5z"/></svg></div><h3>Leak Detection</h3><p>Unexplained water bills or damp spots? We pinpoint hidden leaks without tearing your house apart.</p></div><div class="card"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0b6ea5" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6a1.8 1.8 0 1 0 2.5 2.5l5.7-5.7a4.5 4.5 0 0 0 5.6-6L14 11l-1.5-.5-.5-1.5z"/></svg></div><h3>Water Heater Services</h3><p>Repair and replacement of tank and tankless units, sized for your household and budget.</p></div><div class="card"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0b6ea5" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6a1.8 1.8 0 1 0 2.5 2.5l5.7-5.7a4.5 4.5 0 0 0 5.6-6L14 11l-1.5-.5-.5-1.5z"/></svg></div><h3>Fixture Installation</h3><p>Faucets, toilets, showers, and garbage disposals installed cleanly and sealed right the first time.</p></div><div class="card"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0b6ea5" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3 17.6a1.8 1.8 0 1 0 2.5 2.5l5.7-5.7a4.5 4.5 0 0 0 5.6-6L14 11l-1.5-.5-.5-1.5z"/></svg></div><h3>General Plumbing Repairs</h3><p>Drips, running toilets, low pressure, odd noises - the everyday fixes that keep a house comfortable.</p></div></div>
+      <p style="margin-top:24px"><a href="services.html" class="btn btn-blue">See All Services</a></p>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <span class="eyebrow">Why Oak City Plumbing & Drain</span>
+      <h2>Why Raleigh Calls Us for Drains</h2>
+      <p>The Triangle's red clay soil shifts with every wet-dry cycle, stressing underground pipes. Add mature oaks and pines whose roots hunt for water, plus older neighborhoods still running original clay or cast-iron lines, and you get a city with more than its share of drain drama. This is our home turf - we know what the camera will find before we even run it.</p>
+      <p>We're drain and sewer specialists first, which means we own the right equipment: inspection cameras, locators, hydro jetters, and trenchless lining gear. No guessing, no digging up your yard to 'take a look.' We show you the video, explain your options in plain English, and quote one flat price.</p>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="wrap">
+      <span class="eyebrow">How it works</span>
+      <h2>From first call to fixed, in three simple steps</h2>
+      <div class="steps" style="margin-top:40px"><div class="step"><h3>Describe the problem</h3><p>Call or use the 60-second form - we'll ask a few quick questions and book the earliest slot that suits you.</p></div><div class="step"><h3>Get a firm price first</h3><p>We camera-inspect or diagnose, then quote one flat price. You approve it before we touch a wrench.</p></div><div class="step"><h3>Done right, cleaned up</h3><p>We protect your floors, finish most jobs same-visit, and walk you through what we did and why.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <span class="eyebrow">Where we work</span>
+      <h2>Proudly serving Raleigh and nearby</h2>
+      <p class="lead">Serving Raleigh and the surrounding Triangle communities.</p>
+      <div class="area-list"><span>Raleigh</span><span>Cary</span><span>Durham</span><span>Apex</span><span>Morrisville</span><span>Wake Forest</span><span>Garner</span><span>Holly Springs</span></div>
+      <p style="margin-top:20px"><a href="areas.html">See all service areas &rarr;</a></p>
+    </div>
+  </section>
+<section class="section-white">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Drains Misbehaving in Raleigh?</h2>
+      <p>Camera diagnosis, upfront flat-rate pricing, and repairs that actually last. Call today.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a class="btn btn-primary" href="tel:+19195550123">Call (919) 555-0123</a>
+        <a class="btn btn-ghost" href="quote.html">Request a Quote Online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-white">
+  <div class="wrap">
+    <div class="form-wrap">
+      <h2 style="text-align:center">Get a Free Quote in 60 Seconds</h2>
+      <p class="lead" style="text-align:center;margin-bottom:28px">Tell us what's going on - slow drains, sewer smells, no hot water - and we'll call back with a firm price.</p>
+      <form data-quote-form novalidate>
+        <div class="field">
+          <label for="fq-name">Full name <span class="req">*</span></label>
+          <input type="text" id="fq-name" name="name" autocomplete="name">
+          <span class="field-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="fq-phone">Phone <span class="req">*</span></label>
+          <input type="tel" id="fq-phone" name="phone" autocomplete="tel">
+          <span class="field-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="fq-email">Email <span class="req">*</span></label>
+          <input type="email" id="fq-email" name="email" autocomplete="email">
+          <span class="field-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="fq-service">Service needed <span class="req">*</span></label>
+          <select id="fq-service" name="service">
+            <option value="">Choose a service...</option>
+            <option value="Drain Cleaning">Drain Cleaning</option><option value="Sewer Line Repair & Replacement">Sewer Line Repair & Replacement</option><option value="Leak Detection">Leak Detection</option><option value="Water Heater Services">Water Heater Services</option><option value="Fixture Installation">Fixture Installation</option><option value="General Plumbing Repairs">General Plumbing Repairs</option>
+            <option value="Something else">Something else</option>
+          </select>
+          <span class="field-error" role="alert"></span>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Request My Free Quote</button>
+        <p class="form-note">No spam, no obligation. We call back during business hours - usually within the hour.</p>
+      </form>
+      <div class="form-success" role="status">
+        <div class="check" aria-hidden="true">&#10003;</div>
+        <h3>Thanks, <span data-success-name>friend</span>!</h3>
+        <p>Your request came through. We will call you back shortly during business hours.</p>
+        <span class="demo-pill">Demo mode - connect your email in script.js to receive requests</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I book an appointment with Oak City Plumbing &amp; Drain in Raleigh, NC?</summary>
+      <p>You can call us at (919) 555-0123 or use our online booking form to schedule a convenient time.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Oak City Plumbing &amp; Drain provide clear pricing for plumbing services?</summary>
+      <p>We share upfront costs for our services so you know what to expect; final prices may vary based on the specific work needed.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas does Oak City Plumbing &amp; Drain serve in Raleigh, NC?</summary>
+      <p>We cover most neighborhoods in Raleigh, NC and surrounding communities for plumbing needs.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly can Oak City Plumbing &amp; Drain respond to a plumbing emergency?</summary>
+      <p>We aim to reply promptly when you reach out; actual response times will depend on the situation.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Will I receive a free estimate from Oak City Plumbing &amp; Drain before any work is done?</summary>
+      <p>Yes, we offer complimentary estimates to help you understand the scope and cost before proceeding.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Oak City Plumbing & Drain again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Raleigh, NC</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Oak City Plumbing & Drain.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Raleigh, NC</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Oak City Plumbing & Drain.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Raleigh, NC</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Oak City Plumbing & Drain</h4>
+        <p>3210 Wake Forest Rd<br>Raleigh, NC 27609<br><a href="tel:+19195550123">(919) 555-0123</a><br><a href="mailto:hello@oakcityplumbingnc.com">hello@oakcityplumbingnc.com</a></p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="drain-cleaning.html">Drain Cleaning</a></li><li><a href="sewer-line-repair.html">Sewer Line Repair & Replacement</a></li><li><a href="services.html">Leak Detection</a></li><li><a href="services.html">Water Heater Services</a></li>
+          <li><a href="services.html">All services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="areas.html">Service areas</a></li>
+          <li><a href="drain-cleaning.html">Drain Cleaning</a></li>
+          <li><a href="sewer-line-repair.html">Sewer Lines</a></li>
+          <li><a href="quote.html">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Oak City Plumbing & Drain. All rights reserved.</span>
+      <span>Serving Raleigh, NC and surrounding communities.</span>
+    </div>
+  </div>
+</footer>
+<script>/* ==========================================================================
+   Oak City Plumbing & Drain - shared site script
+   - Mobile navigation toggle
+   - Quote form validation + submission (FormSubmit or demo mode)
+   - Footer year
+   No external requests. Vanilla JS only.
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   QUOTE FORM ENDPOINT  <<<< BUYER: THIS IS THE ONE LINE YOU MUST CHANGE
+   --------------------------------------------------------------------------
+   This site's quote form is wired for FormSubmit (free, no account needed).
+   To start receiving quote requests, replace the value below:
+
+       const FORM_ENDPOINT = 'YOUR-EMAIL-HERE';
+
+   with your own FormSubmit AJAX endpoint, which looks like this:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   (swap in YOUR email address). Then submit the form once on the live site
+   and click the activation link FormSubmit emails you. Full walkthrough:
+   see README.md "Connecting the quote form".
+
+   Until you replace it, the form runs in DEMO MODE: it validates input and
+   shows the styled success message, but nothing is sent anywhere.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'YOUR-EMAIL-HERE';
+
+document.addEventListener('DOMContentLoaded', function () {
+  initMobileNav();
+  initQuoteForms();
+  initFooterYear();
+});
+
+/* Mobile navigation ------------------------------------------------------ */
+function initMobileNav() {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (!toggle || !nav) return;
+
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+}
+
+/* Footer year ------------------------------------------------------------ */
+function initFooterYear() {
+  document.querySelectorAll('[data-year]').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
+
+/* Quote forms ------------------------------------------------------------ */
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function initQuoteForms() {
+  document.querySelectorAll('form[data-quote-form]').forEach(function (form) {
+    var fields = {
+      name: form.querySelector('[name="name"]'),
+      phone: form.querySelector('[name="phone"]'),
+      email: form.querySelector('[name="email"]'),
+      service: form.querySelector('[name="service"]'),
+      message: form.querySelector('[name="message"]')
+    };
+
+    // Live-clear errors as the visitor fixes each field.
+    Object.keys(fields).forEach(function (key) {
+      var input = fields[key];
+      if (!input) return;
+      input.addEventListener('input', function () { clearError(input); });
+      input.addEventListener('change', function () { clearError(input); });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!validateForm(form, fields)) {
+        var firstBad = form.querySelector('[aria-invalid="true"]');
+        if (firstBad) firstBad.focus();
+        return;
+      }
+      submitForm(form, fields);
+    });
+  });
+}
+
+function setError(input, message) {
+  var field = input.closest('.field');
+  var err = field ? field.querySelector('.field-error') : null;
+  if (err) {
+    err.textContent = message;
+    err.classList.add('visible');
+  }
+  input.setAttribute('aria-invalid', 'true');
+}
+
+function clearError(input) {
+  var field = input.closest('.field');
+  var err = field ? field.querySelector('.field-error') : null;
+  if (err) err.classList.remove('visible');
+  input.removeAttribute('aria-invalid');
+}
+
+function digitsOnly(value) {
+  return (value || '').replace(/\D/g, '');
+}
+
+function validateForm(form, f) {
+  var ok = true;
+
+  var name = (f.name.value || '').trim();
+  if (name.length < 2) { setError(f.name, 'Please enter your full name.'); ok = false; }
+
+  var phoneDigits = digitsOnly(f.phone.value);
+  if (phoneDigits.length < 10) {
+    setError(f.phone, 'Please enter a valid 10-digit phone number.');
+    ok = false;
+  } else if (phoneDigits.length > 11) {
+    setError(f.phone, 'That phone number looks too long - please check it.');
+    ok = false;
+  }
+
+  var email = (f.email.value || '').trim();
+  if (!EMAIL_RE.test(email)) { setError(f.email, 'Please enter a valid email address.'); ok = false; }
+
+  if (!f.service.value) { setError(f.service, 'Please choose a service.'); ok = false; }
+
+  if (f.message && (f.message.value || '').length > 2000) {
+    setError(f.message, 'Please keep your message under 2,000 characters.');
+    ok = false;
+  }
+
+  return ok;
+}
+
+function formData(form) {
+  return {
+    name: form.querySelector('[name="name"]').value.trim(),
+    phone: form.querySelector('[name="phone"]').value.trim(),
+    email: form.querySelector('[name="email"]').value.trim(),
+    service: form.querySelector('[name="service"]').value,
+    message: (form.querySelector('[name="message"]').value || '').trim(),
+    _subject: 'New quote request - +19195550123 website',
+    _template: 'table'
+  };
+}
+
+function submitForm(form, fields) {
+  var demoMode = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+  var button = form.querySelector('button[type="submit"]');
+  var originalLabel = button ? button.textContent : '';
+
+  if (button) {
+    button.disabled = true;
+    button.textContent = 'Sending...';
+  }
+
+  if (demoMode) {
+    // Demo mode: endpoint not connected yet. Validate passed, so show the
+    // styled success message without sending anything.
+    showSuccess(form, true, fields.name.value.trim().split(' ')[0]);
+    return;
+  }
+
+  fetch(FORM_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(formData(form))
+  })
+    .then(function (res) {
+      if (!res.ok) throw new Error('Request failed with status ' + res.status);
+      showSuccess(form, false, fields.name.value.trim().split(' ')[0]);
+    })
+    .catch(function () {
+      if (button) {
+        button.disabled = false;
+        button.textContent = originalLabel;
+      }
+      var note = form.querySelector('.form-note');
+      if (note) {
+        note.innerHTML = 'Something went wrong sending your request. ' +
+          'Please call us directly at <a href="tel:(919) 555-0123">Oak City Plumbing & Drain</a> and we will help right away.';
+        note.style.color = '#b3261e';
+        note.style.fontWeight = '700';
+      }
+    });
+}
+
+function showSuccess(form, demoMode, firstName) {
+  var wrap = form.closest('.form-wrap') || form.parentElement;
+  var success = wrap ? wrap.querySelector('.form-success') : null;
+  if (!success) return;
+
+  var greeting = success.querySelector('[data-success-name]');
+  if (greeting && firstName) greeting.textContent = firstName;
+
+  var pill = success.querySelector('.demo-pill');
+  if (pill) pill.style.display = demoMode ? 'inline-block' : 'none';
+
+  form.style.display = 'none';
+  success.classList.add('visible');
+  success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+19195550123">Call Call (919) 555-0123</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

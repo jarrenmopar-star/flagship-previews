@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pacific Palms Independent Living in San Diego offers private residences, chef-style dining & daily activities near Mission Bay. Schedule a tour.">
+  <title>Pacific Palms Independent Living | Senior Living in San Diego, CA</title>
+  <link rel="canonical" href="https://pacificpalmsliving.com/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pacific Palms Independent Living | Senior Living in San Diego, CA">
+  <meta property="og:description" content="Private residences, chef-style dining & an active lifestyle near Mission Bay, San Diego. Tour Pacific Palms today.">
+  <meta property="og:url" content="https://pacificpalmsliving.com/index.html">
+  <meta property="og:image" content="https://pacificpalmsliving.com/favicon.svg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>/* Pacific Palms Independent Living — shared styles */
+:root {
+  --teal: #0e5f6b;
+  --teal-dark: #0a444d;
+  --teal-deep: #07303a;
+  --gold: #d9a441;
+  --gold-soft: #f6e7c8;
+  --sand: #faf7f1;
+  --cream: #ffffff;
+  --ink: #22302b;
+  --muted: #5f6f68;
+  --line: #e7ded0;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(14, 95, 107, 0.10);
+  --font: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--sand);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; }
+a { color: var(--teal-dark); }
+a:hover { color: var(--gold); }
+
+.container { width: min(1120px, 92%); margin: 0 auto; }
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 60;
+  background: rgba(250, 247, 241, 0.96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 12px 0;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand svg { width: 46px; height: 46px; flex: none; }
+.brand-name { font-weight: 800; font-size: 1.12rem; line-height: 1.2; display: block; }
+.brand-name em { font-style: normal; color: var(--teal); }
+.brand-tag { font-size: 0.8rem; color: var(--muted); }
+
+.main-nav { display: flex; align-items: center; gap: 6px; }
+.main-nav a {
+  text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.97rem;
+  padding: 9px 13px; border-radius: 8px; white-space: nowrap;
+}
+.main-nav a:hover { background: var(--gold-soft); }
+.main-nav a.active { color: var(--teal-dark); background: #dcebee; }
+.btn-quote {
+  background: var(--teal); color: #fff !important; border-radius: 999px;
+  padding: 10px 20px !important; font-weight: 700 !important;
+}
+.btn-quote:hover { background: var(--teal-dark); }
+.nav-toggle {
+  display: none; background: none; border: 1px solid var(--line);
+  border-radius: 10px; padding: 8px; cursor: pointer; color: var(--ink);
+}
+.nav-toggle svg { width: 26px; height: 26px; display: block; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block; background: var(--gold); color: #fff; text-decoration: none;
+  font-weight: 700; padding: 14px 30px; border-radius: 999px; border: 0; cursor: pointer;
+  font-size: 1.02rem; transition: transform 0.12s ease, background 0.15s ease;
+}
+.btn:hover { background: #b3772c; color: #fff; transform: translateY(-1px); }
+.btn-outline { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal); }
+.btn-outline:hover { background: var(--teal); color: #fff; }
+.btn-dark { background: var(--teal-deep); color: #fff; }
+.btn-dark:hover { background: var(--teal-dark); }
+.btn-block { width: 100%; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background:
+    radial-gradient(700px 320px at 85% 10%, rgba(217, 164, 65, 0.18), transparent 60%),
+    radial-gradient(600px 420px at 10% 90%, rgba(14, 95, 107, 0.16), transparent 60%),
+    linear-gradient(180deg, #f7f1e6 0%, var(--sand) 100%);
+  padding: 64px 0 56px;
+}
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: start; }
+.hero-eyebrow {
+  display: inline-block; font-size: 0.85rem; font-weight: 800; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--teal-dark); background: #dcebee;
+  padding: 7px 16px; border-radius: 999px; margin-bottom: 18px;
+}
+h1 { font-size: 2.5rem; line-height: 1.18; margin: 0 0 18px; letter-spacing: -0.01em; }
+h1 .accent, .accent { color: var(--teal); }
+.lead { font-size: 1.18rem; color: var(--muted); margin: 0 0 26px; }
+.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 26px; }
+.hero-badges { display: flex; gap: 10px; flex-wrap: wrap; }
+.badge {
+  display: inline-flex; align-items: center; gap: 8px; background: var(--cream);
+  border: 1px solid var(--line); border-radius: 999px; padding: 8px 15px;
+  font-size: 0.88rem; font-weight: 600; color: var(--ink);
+}
+.badge svg { width: 18px; height: 18px; flex: none; }
+
+.hero-card {
+  background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 30px 28px;
+}
+.hero-card h2 { font-size: 1.35rem; margin: 0 0 8px; }
+.hero-card > p { color: var(--muted); font-size: 0.97rem; margin: 0 0 18px; }
+
+/* ---------- Sections ---------- */
+.section { padding: 64px 0; }
+.section.alt { background: var(--cream); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.section-head { text-align: center; max-width: 700px; margin: 0 auto 40px; }
+.kicker {
+  display: inline-block; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 10px;
+}
+.section-head h2, h2.section-title { font-size: 2rem; margin: 0 0 14px; line-height: 1.25; }
+.section-head p { color: var(--muted); margin: 0; }
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+
+.card {
+  background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 28px 26px; box-shadow: var(--shadow);
+}
+.card h3 { margin: 0 0 10px; font-size: 1.18rem; }
+.card p { color: var(--muted); margin: 0; font-size: 0.99rem; }
+.card-icon {
+  width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
+  background: #e9f1ec; margin-bottom: 16px;
+}
+.card-icon svg { width: 28px; height: 28px; }
+
+/* ---------- Feature band with image ---------- */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.split-art {
+  border-radius: var(--radius); overflow: hidden; min-height: 320px;
+  background:
+    linear-gradient(135deg, rgba(14, 95, 107, 0.85) 0%, rgba(217, 164, 65, 0.75) 100%),
+    repeating-linear-gradient(45deg, #0e5f6b 0 18px, #d9a441 18px 36px);
+  display: flex; align-items: center; justify-content: center; position: relative;
+  box-shadow: var(--shadow);
+}
+.split-art svg { width: 130px; height: 130px; opacity: 0.95; }
+.split-art::after {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(340px 200px at 70% 30%, rgba(255,255,255,0.35), transparent 70%);
+}
+
+/* ---------- Testimonials ---------- */
+.testimonial { position: relative; padding-top: 40px; }
+.testimonial::before {
+  content: "“"; position: absolute; top: 6px; left: 26px; font-size: 3.4rem;
+  color: var(--gold); line-height: 1; font-family: Georgia, serif;
+}
+.testimonial cite { display: block; font-style: normal; font-weight: 700; margin-top: 14px; color: var(--teal-dark); }
+
+/* ---------- FAQ ---------- */
+.faq { max-width: 800px; margin: 0 auto; }
+.faq-item { border: 1px solid var(--line); border-radius: 12px; margin-bottom: 12px; background: var(--cream); overflow: hidden; }
+.faq-q {
+  width: 100%; text-align: left; background: none; border: 0; cursor: pointer;
+  padding: 18px 22px; font-size: 1.04rem; font-weight: 700; color: var(--ink);
+  display: flex; justify-content: space-between; align-items: center; gap: 14px;
+  font-family: var(--font);
+}
+.faq-q .chev { flex: none; transition: transform 0.2s ease; color: var(--teal); font-size: 1.4rem; font-weight: 400; }
+.faq-item.open .faq-q .chev { transform: rotate(45deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.25s ease; }
+.faq-a p { margin: 0; padding: 0 22px 20px; color: var(--muted); }
+.faq-item.open .faq-a { max-height: 400px; }
+
+/* ---------- Disclaimer ---------- */
+.disclaimer {
+  border: 1px dashed var(--gold); background: #fdf6ea; border-radius: 12px;
+  padding: 16px 20px; font-size: 0.9rem; color: var(--muted);
+  max-width: 900px; margin: 0 auto;
+}
+
+/* ---------- CTA band ---------- */
+.cta-band {
+  background: linear-gradient(135deg, var(--teal-deep), var(--teal));
+  color: #fff; border-radius: 20px; padding: 52px 40px; text-align: center;
+  box-shadow: var(--shadow);
+}
+.cta-band h2 { color: #fff; margin: 0 0 12px; font-size: 1.9rem; }
+.cta-band p { color: #d9e7dd; margin: 0 0 26px; max-width: 620px; margin-left: auto; margin-right: auto; }
+.cta-band .btn-outline { color: #fff; border-color: #fff; }
+.cta-band .btn-outline:hover { background: #fff; color: var(--teal-dark); }
+
+/* ---------- Forms ---------- */
+.form-shell { max-width: 760px; margin: 0 auto; background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 38px 36px; }
+.form-shell h2 { margin: 0 0 8px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.field.full { grid-column: 1 / -1; }
+.field label { display: block; font-weight: 700; margin-bottom: 7px; font-size: 0.97rem; }
+.req { color: #a03d2d; }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px;
+  font-size: 1rem; font-family: var(--font); background: #fff; color: var(--ink);
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px rgba(14, 95, 107, 0.15);
+}
+.field textarea { min-height: 120px; resize: vertical; }
+.field .error-msg { display: none; color: #a03d2d; font-size: 0.87rem; margin-top: 6px; font-weight: 600; }
+.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: #a03d2d; }
+.field.invalid .error-msg { display: block; }
+.form-note { font-size: 0.88rem; color: var(--muted); text-align: center; margin: 16px 0 0; }
+.form-success { display: none; text-align: center; padding: 30px 10px; }
+.form-success svg { width: 74px; height: 74px; margin-bottom: 16px; }
+.form-success h3 { font-size: 1.5rem; margin: 0 0 10px; }
+.form-success p { color: var(--muted); max-width: 480px; margin: 0 auto 14px; }
+.demo-flag {
+  display: inline-block; background: var(--gold-soft); color: #7a5417; font-size: 0.85rem;
+  font-weight: 600; border-radius: 999px; padding: 8px 18px; margin-top: 8px;
+}
+
+/* ---------- Contact strip ---------- */
+.contact-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 40px; }
+.contact-card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; text-align: center; box-shadow: var(--shadow); }
+.contact-card svg { width: 40px; height: 40px; margin-bottom: 12px; }
+.contact-card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+.contact-card p { margin: 4px 0; color: var(--muted); font-size: 0.97rem; }
+
+/* ---------- Page hero ---------- */
+.page-hero { background: linear-gradient(135deg, var(--teal-deep), var(--teal)); color: #fff; padding: 52px 0 44px; }
+.page-hero h1 { color: #fff; font-size: 2.2rem; margin-bottom: 12px; }
+.page-hero p { color: #d9e7dd; margin: 0; max-width: 680px; }
+.breadcrumb { font-size: 0.9rem; margin-bottom: 14px; color: #bcd3c4; }
+.breadcrumb a { color: #f0d9b5; text-decoration: none; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--teal-deep); color: #bcd3c4; padding: 52px 0 30px; margin-top: 64px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 34px; margin-bottom: 34px; }
+.footer-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 1.05rem; margin-bottom: 12px; }
+.footer-brand svg { width: 38px; height: 38px; }
+.site-footer h4 { color: #fff; margin: 0 0 14px; font-size: 1rem; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li { margin-bottom: 9px; }
+.site-footer a { color: #bcd3c4; text-decoration: none; font-size: 0.96rem; }
+.site-footer a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 24px; font-size: 0.86rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.footer-disclaimer { font-size: 0.84rem; color: #9db5a8; max-width: 760px; margin-top: 10px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .hero-grid, .split { grid-template-columns: 1fr; gap: 32px; }
+  .grid-4 { grid-template-columns: 1fr 1fr; }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .contact-strip { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .nav-toggle { display: block; }
+  .main-nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    background: var(--sand); flex-direction: column; align-items: stretch;
+    padding: 14px 4%; border-bottom: 1px solid var(--line); gap: 2px;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 12px 10px; }
+  .header-inner { position: relative; }
+  h1 { font-size: 2rem; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-shell { padding: 28px 22px; }
+  .section { padding: 48px 0; }
+}
+
+/* ---------- Pacific Palms additions ---------- */
+.check-list { list-style: none; padding: 0; margin: 22px 0; }
+.check-list li { position: relative; padding: 0 0 14px 34px; }
+.check-list li::before {
+  content: ""; position: absolute; left: 0; top: 4px; width: 20px; height: 20px;
+  border-radius: 50%; background: var(--teal);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 13l4 4L19 7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 13l4 4L19 7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.area-chips { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.area-chips a {
+  text-decoration: none; font-weight: 700; color: var(--teal-dark);
+  border: 1px solid var(--line); background: var(--cream);
+  padding: 10px 20px; border-radius: 999px;
+}
+.area-chips a:hover { background: var(--gold-soft); border-color: var(--gold); }
+.schedule-table { width: 100%; border-collapse: collapse; background: var(--cream); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.schedule-table th, .schedule-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.schedule-table th { background: var(--teal); color: #fff; font-size: 0.95rem; }
+.schedule-table tr:last-child td { border-bottom: none; }
+.schedule-table td:first-child { font-weight: 700; color: var(--teal-dark); white-space: nowrap; }
+.plan-card { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+@media (max-width: 760px) { .plan-card { grid-template-columns: 1fr; } }
+.plan-svg { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Pacific Palms Independent Living",
+    "description": "Independent living community in San Diego, CA offering private residences, chef-style dining, daily activities, and local transportation near Mission Bay.",
+    "telephone": "+1-619-555-0137",
+    "email": "tours@pacificpalmsliving.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2145 Palm Crest Drive",
+      "addressLocality": "San Diego",
+      "addressRegion": "CA",
+      "postalCode": "92109",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Pacific Beach, CA", "La Jolla, CA", "Mission Bay, CA", "Clairemont, CA", "Point Loma, CA", "Hillcrest, CA"],
+    "openingHours": "Mo-Sa 09:00-18:00",
+    "url": "https://pacificpalmsliving.com/index.html"
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I tour the community before deciding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call Call (619) 555-0137 to schedule a tour in San Diego, CA; we'll show you around and answer all your questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing communicated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide clear, written pricing during your tour or consultation; monthly costs vary based on the level of care chosen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I ask on a tour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask about staffing, activities, dining, and what's included in the monthly rate \u2014 our team welcomes every question."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call Call (619) 555-0137 or fill out the online form and we'll schedule your visit and walk you through the next steps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pacific Palms Independent Living serves families in San Diego, CA and surrounding communities."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://pacificpalmsliving.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pacific Palms Independent Living",
+      "item": "https://pacificpalmsliving.com/index.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Pacific Palms Independent Living — home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e5f6b"/><g stroke="#faf7f1" stroke-width="3" stroke-linecap="round" fill="none"><path d="M32 52V32"/><path d="M32 32c-4-6-11-8-17-7"/><path d="M32 32c4-6 11-8 17-7"/><path d="M32 32c-3-8-9-12-16-12"/><path d="M32 32c3-8 9-12 16-12"/><path d="M32 32c0-6 0-10 0-13"/></g><ellipse cx="32" cy="54" rx="12" ry="3" fill="#d9a441"/></svg>
+      <span><span class="brand-name">Pacific <em>Palms</em></span><br><span class="brand-tag">Independent Living · San Diego, CA</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="services.html">Services</a>
+      <a href="residence-floor-plans.html">Floor Plans</a>
+      <a href="dining-activities.html">Dining &amp; Activities</a>
+      <a href="areas.html">Areas</a>
+      <a href="about.html">About</a>
+      <a href="quote.html" class="btn-quote">Schedule a Tour</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">Independent Living in America's Finest City</span>
+        <h1>Pacific Palms Independent Living — <span class="accent">Your San Diego, Your Way</span></h1>
+        <p class="lead">Just minutes from the Mission Bay breeze, Pacific Palms is a friendly independent living community where San Diegans keep their routines, their friendships, and their ocean air — while we take care of the chores.</p>
+        <div class="hero-cta">
+          <a href="quote.html" class="btn">Schedule Your Tour</a>
+          <a href="tel:+16195550137" class="btn btn-outline">Call (619) 555-0137</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>Private Residences Near the Bay</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="#d9a441"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>Chef-Style Dining Every Day</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg>Pet-Friendly Community</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Request a Tour</h2>
+        <p>Come see Pacific Palms in person. Share your details and we'll confirm a tour time that works for you.</p>
+        <form data-tour-form novalidate>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="ch-name">Full name <span class="req">*</span></label>
+              <input type="text" id="ch-name" name="name" required autocomplete="name">
+              <span class="error-msg" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="ch-phone">Phone <span class="req">*</span></label>
+              <input type="tel" id="ch-phone" name="phone" required autocomplete="tel">
+              <span class="error-msg" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="ch-email">Email <span class="req">*</span></label>
+              <input type="email" id="ch-email" name="email" required autocomplete="email">
+              <span class="error-msg" role="alert"></span>
+            </div>
+            <div class="field full">
+              <label for="ch-day">Preferred tour day</label>
+              <select id="ch-day" name="preferred_day">
+                <option>Weekday</option>
+                <option>Saturday</option>
+                <option>Sunday (by appointment)</option>
+              </select>
+              <span class="error-msg" role="alert"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-block" style="margin-top:18px;">Request My Tour</button>
+          <p class="form-note">No obligation — just a warm welcome by the bay.</p>
+        </form>
+        <div class="form-success" role="status" style="display:none;">
+          <h3>Thanks — we'll be in touch shortly.</h3>
+          <p>Your tour request has been received. A member of our team will call to confirm your visit.</p>
+          <p><span class="demo-flag">Demo mode — connect the form endpoint in app.js to receive real submissions.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Pacific Palms</span>
+        <h2>Independent Living, San Diego Style</h2>
+        <p>Everything is designed around one idea: your life, uninterrupted — with a little help where you want it.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+          <h3>Private Residences</h3>
+          <p>Studios, one- and two-bedroom homes with full kitchens, private patios, and ocean-breeze courtyards. <a href="residence-floor-plans.html">See floor plans</a>.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2"><path d="M4 10h16a8 8 0 0 1-16 0z"/><path d="M12 2v3M2 10h20"/></svg></div>
+          <h3>Chef-Style Dining</h3>
+          <p>Restaurant-style dining room, fresh California flavors, and flexible meal plans — including Friday fish fry by the terrace. <a href="dining-activities.html">Explore dining</a>.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3>An Active Calendar</h3>
+          <p>Morning stretch, watercolor by the bay, Balboa Park outings, sunset socials — there's always something on, never any pressure. <a href="dining-activities.html">See activities</a>.</p>
+        </article>
+      </div>
+      <div class="grid-3" style="margin-top:26px;">
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2"><path d="M12 3v18M5 8l7-5 7 5"/><path d="M4 21h16"/></svg></div>
+          <h3>No Chores, No Yard Work</h3>
+          <p>Weekly housekeeping, linen service, and full maintenance are included — your weekends stay yours.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2"><path d="M3 16V8h11v8M14 11h4l3 3v2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <h3>Out &amp; About Shuttle</h3>
+          <p>Scheduled rides to the grocery store, Balboa Park, the library, and doctor visits around San Diego.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0e5f6b" stroke-width="2"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></div>
+          <h3>Front-Desk Concierge</h3>
+          <p>A friendly face at the desk from morning to evening — packages, guests, reservations, and local tips.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT -->
+  <section class="section alt">
+    <div class="container split">
+      <div>
+        <span class="kicker">The Pacific Palms Life</span>
+        <h2 class="section-title">Life Here Feels Like San Diego</h2>
+        <p>We built Pacific Palms for people who love this city — morning walks before the marine layer burns off, lunch with a view, and evenings that smell like salt air. Residents set their own pace; we simply remove the friction.</p>
+        <ul class="check-list">
+          <li><strong>Your front door, your rules.</strong> Private residences with full kitchens — cook when you feel like it, join the dining room when you don't.</li>
+          <li><strong>Stay close to what you love.</strong> Minutes from Mission Bay, Pacific Beach, and Balboa Park, with scheduled outings across the city.</li>
+          <li><strong>Bring the whole family — and the dog.</strong> Guest suites for visitors and a pet-friendly community with a shaded dog run.</li>
+        </ul>
+        <a href="about.html" class="btn btn-outline" style="margin-top:18px;">Our Story</a>
+      </div>
+      <div class="split-art" role="img" aria-label="Stylized illustration of palm trees at sunset over the ocean">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="78" r="34" fill="#f6e7c8" opacity="0.95"/>
+          <path d="M0 130 Q100 112 200 130 V200 H0 Z" fill="#0a444d"/>
+          <path d="M0 152 Q100 136 200 152 V200 H0 Z" fill="#07303a"/>
+          <g stroke="#faf7f1" stroke-width="4" stroke-linecap="round" fill="none">
+            <path d="M62 170V96"/><path d="M62 96c-6-9-16-12-25-10"/><path d="M62 96c6-9 16-12 25-10"/><path d="M62 96c-4-12-13-18-24-18"/><path d="M62 96c4-12 13-18 24-18"/>
+            <path d="M146 176V116"/><path d="M146 116c-5-8-14-10-22-9"/><path d="M146 116c5-8 14-10 22-9"/><path d="M146 116c-4-10-11-15-20-15"/><path d="M146 116c4-10 11-15 20-15"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Good Company Nearby</span>
+        <h2>Welcoming Neighbors From Across San Diego</h2>
+        <p>Most of our residents come from the neighborhoods around the bay — and many still spend weekends with family there.</p>
+      </div>
+      <div class="area-chips">
+        <a href="areas.html">Pacific Beach</a>
+        <a href="areas.html">La Jolla</a>
+        <a href="areas.html">Mission Bay</a>
+        <a href="areas.html">Clairemont</a>
+        <a href="areas.html">Point Loma</a>
+        <a href="areas.html">Hillcrest</a>
+      </div>
+      <p style="text-align:center;margin-top:22px;"><a href="areas.html" class="btn btn-outline">See All Areas We Serve</a></p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Kind Words</span>
+        <h2>What Our Neighbors Say</h2>
+      </div>
+      <div class="grid-3">
+        <blockquote class="card testimonial">
+          <p>"I moved from a house in Clairemont I'd owned for forty years. I was nervous — now I wonder why I waited. I walk the bay most mornings and someone always joins me."</p>
+          <cite>Marlene K., resident since 2021</cite>
+        </blockquote>
+        <blockquote class="card testimonial">
+          <p>"Mom's apartment feels like a real home, not a facility. The staff learned her coffee order in a week, and the Friday fish fry is genuinely good."</p>
+          <cite>Robert T., family member</cite>
+        </blockquote>
+        <blockquote class="card testimonial">
+          <p>"The outings sold me — Balboa Park, the harbor cruise, Little Italy. Dad's calendar is fuller now than when he was working."</p>
+          <cite>Diane S., family member</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Good to Know</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How do I schedule a tour of Pacific Palms?<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Call us at (619) 555-0137 or fill out the tour request form on this page. We'll arrange a relaxed walk-through at a time that suits you — bring family, bring questions, stay for lunch if you like.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What does independent living include here?<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>A private residence with a full kitchen, weekly housekeeping and linen service, maintenance, chef-style dining options, a full activities calendar, scheduled local transportation, and a front-desk concierge. See our <a href="services.html">services page</a> for the full picture.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I bring my pet?<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Yes. Pacific Palms is a pet-friendly community — well-behaved companion animals are welcome in residences, and we have a shaded dog run in the courtyard. A few simple house rules and a vet check apply.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Is there parking for my car?<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Yes — residents have assigned parking, and there is plenty of guest parking for visitors. Many residents also use our scheduled shuttle for errands and outings around San Diego.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What are the visiting hours for family?<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Family and friends are welcome any time during front-desk hours, and we have guest suites for overnight visits. The dining room happily seats guests — just let us know you're bringing company.</p></div>
+        </div>
+      </div>
+      <div class="disclaimer" style="margin-top:36px;">This site provides general information only — not medical advice. Consult qualified healthcare professionals for care decisions.</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Come Feel the Ocean Breeze for Yourself</h2>
+        <p>A tour is the best way to know if Pacific Palms feels like home. Walk the courtyard, meet a few neighbors, and taste what the kitchen is up to.</p>
+        <div class="hero-cta" style="justify-content:center;margin-bottom:0;">
+          <a href="quote.html" class="btn">Schedule My Tour</a>
+          <a href="tel:+16195550137" class="btn btn-outline">Call (619) 555-0137</a>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Can I tour the community before deciding?</summary>
+      <p>Yes — call Call (619) 555-0137 to schedule a tour in San Diego, CA; we&#x27;ll show you around and answer all your questions.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing communicated?</summary>
+      <p>We provide clear, written pricing during your tour or consultation; monthly costs vary based on the level of care chosen.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>What should I ask on a tour?</summary>
+      <p>Ask about staffing, activities, dining, and what&#x27;s included in the monthly rate — our team welcomes every question.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I get started?</summary>
+      <p>Call Call (619) 555-0137 or fill out the online form and we&#x27;ll schedule your visit and walk you through the next steps.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas do you serve?</summary>
+      <p>Pacific Palms Independent Living serves families in San Diego, CA and surrounding communities.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#d9a441"/><g stroke="#07303a" stroke-width="3" stroke-linecap="round" fill="none"><path d="M32 52V32"/><path d="M32 32c-4-6-11-8-17-7"/><path d="M32 32c4-6 11-8 17-7"/><path d="M32 32c-3-8-9-12-16-12"/><path d="M32 32c3-8 9-12 16-12"/></g></svg>Pacific Palms Independent Living</div>
+        <p style="font-size:0.93rem;">Independent living near Mission Bay, San Diego, CA — your life, your pace, with the chores handled. Mon–Sat 9am–6pm.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="areas.html">Areas Served</a></li>
+          <li><a href="quote.html">Schedule a Tour</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="residence-floor-plans.html">Floor Plans &amp; Amenities</a></li>
+          <li><a href="dining-activities.html">Dining &amp; Activities</a></li>
+          <li><a href="services.html">All Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+16195550137">(619) 555-0137</a></li>
+          <li><a href="mailto:tours@pacificpalmsliving.com">tours@pacificpalmsliving.com</a></li>
+          <li>2145 Palm Crest Drive<br>San Diego, CA 92109</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Pacific Palms Independent Living. All rights reserved.</span>
+      <span>San Diego, California</span>
+    </div>
+    <p class="footer-disclaimer">This site provides general information only — not medical advice. Consult qualified healthcare professionals for care decisions.</p>
+  </div>
+</footer>
+
+<script>/*
+ * Pacific Palms Independent Living — shared site scripts.
+ *
+ * BUYER NOTE: set the FORM_ENDPOINT constant below to your own email
+ * (e.g. 'https://formsubmit.co/YOUR-EMAIL-HERE') so tour-request
+ * submissions are delivered to you. While it still contains
+ * YOUR-EMAIL-HERE the forms run in demo mode: they validate the input
+ * and show a styled success message without sending anything. After you
+ * swap in your email, FormSubmit will send you an activation email the
+ * first time a visitor submits — click the link in that email to start
+ * receiving submissions. Full instructions: README.md ("How to connect
+ * the tour request form").
+ */
+const FORM_ENDPOINT = 'https://formsubmit.co/YOUR-EMAIL-HERE'; // <-- replace YOUR-EMAIL-HERE with your email
+
+(function () {
+  'use strict';
+
+  var DEMO_MODE = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+
+  // ---------- Mobile nav toggle ----------
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+  }
+
+  // ---------- FAQ accordion ----------
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function (i) {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // ---------- Validation helpers ----------
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  // Accepts (619) 555-0137, 619-555-0137, 6195550137, +1 619 555 0137, etc.
+  var PHONE_RE = /^[+]?[\d\s().\-]{7,20}$/;
+
+  function fieldEl(input) { return input.closest('.field'); }
+
+  function setError(input, message) {
+    var f = fieldEl(input);
+    if (!f) return;
+    f.classList.add('invalid');
+    var msg = f.querySelector('.error-msg');
+    if (msg) msg.textContent = message;
+  }
+
+  function clearError(input) {
+    var f = fieldEl(input);
+    if (f) f.classList.remove('invalid');
+  }
+
+  function validateInput(input) {
+    clearError(input);
+    var val = input.value.trim();
+    if (input.hasAttribute('required') && !val) {
+      setError(input, 'This field is required.');
+      return false;
+    }
+    if (!val) return true;
+    if (input.type === 'email' && !EMAIL_RE.test(val)) {
+      setError(input, 'Please enter a valid email address.');
+      return false;
+    }
+    if (input.type === 'tel' && !PHONE_RE.test(val)) {
+      setError(input, 'Please enter a valid phone number.');
+      return false;
+    }
+    if (input.name === 'name' && val.length < 2) {
+      setError(input, 'Please enter your full name.');
+      return false;
+    }
+    return true;
+  }
+
+  function wireForm(form) {
+    var inputs = form.querySelectorAll('input, select, textarea');
+    inputs.forEach(function (input) {
+      input.addEventListener('blur', function () { validateInput(input); });
+      input.addEventListener('input', function () { clearError(input); });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var ok = true;
+      inputs.forEach(function (input) {
+        if (!validateInput(input)) ok = false;
+      });
+      if (!ok) {
+        var firstBad = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+        if (firstBad) firstBad.focus();
+        return;
+      }
+
+      if (DEMO_MODE) {
+        showSuccess(form);
+        return;
+      }
+
+      var btn = form.querySelector('button[type="submit"]');
+      var original = btn ? btn.textContent : '';
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+
+      var data = new FormData(form);
+      data.append('_subject', 'New tour request from Pacific Palms website');
+      data.append('_captcha', 'false');
+
+      fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+        .then(function (resp) {
+          if (!resp.ok) throw new Error('send failed');
+          showSuccess(form);
+        })
+        .catch(function () {
+          if (btn) { btn.disabled = false; btn.textContent = original; }
+          alert('Something went wrong sending your request. Please call us at (619) 555-0137 and we will be happy to help.');
+        });
+    });
+  }
+
+  function showSuccess(form) {
+    var shell = form.closest('.form-shell') || form.closest('.hero-card');
+    var success = shell ? shell.querySelector('.form-success') : null;
+    if (success) {
+      form.style.display = 'none';
+      success.style.display = 'block';
+      var flag = success.querySelector('.demo-flag');
+      if (flag && !DEMO_MODE) flag.style.display = 'none';
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  document.querySelectorAll('form[data-tour-form]').forEach(wireForm);
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+16195550137">Call Call (619) 555-0137</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oak & Ivory Med Spa | Botox, Fillers & Facials in Raleigh, NC</title>
+  <meta name="description" content="Oak & Ivory Med Spa offers Botox & Wrinkle Relaxers, Memberships & Packages, Dermal Fillers in Raleigh, NC. Book a free consult today.">
+  <link rel="canonical" href="https://www.oakivorymedspa.com/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Oak & Ivory Med Spa | Botox, Fillers & Facials in Raleigh, NC">
+  <meta property="og:description" content="Modern med spa in Raleigh, NC offering botox & wrinkle relaxers and more. Book a free consult today.">
+  <meta property="og:url" content="https://www.oakivorymedspa.com/index.html">
+  <meta property="og:image" content="https://www.oakivorymedspa.com/favicon.svg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>/* Oak & Ivory Med Spa — shared design system. Pure CSS, no frameworks, zero external requests. */
+:root{
+  --ivory:#fbfdfa;
+  --blush:#eff3ec;
+  --plum:#2d4a33;
+  --plum-deep:#1e3323;
+  --gold:#b8862f;
+  --gold-soft:#e8d5ac;
+  --ink:#33262c;
+  --muted:#6f5b64;
+  --card:#ffffff;
+  --line:#d8e2d5;
+  --ok:#1e7a3c;
+  --err:#a81c2e;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,20,40,.10);
+  --font:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--body);color:var(--ink);background:var(--ivory);
+  line-height:1.65;font-size:1.02rem;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:var(--font);color:var(--plum-deep);line-height:1.2;margin:0 0 .6em;font-weight:600}
+h1{font-size:clamp(2rem,4.6vw,3.2rem);letter-spacing:.5px}
+h2{font-size:clamp(1.5rem,3.2vw,2.2rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+a{color:var(--plum)}
+img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-name{font-family:var(--font);font-size:1.45rem;color:var(--plum-deep);line-height:1}
+.brand-name small{display:block;font-family:var(--body);font-size:.62rem;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+.main-nav ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;align-items:center}
+.main-nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem;padding:.35rem .1rem;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a[aria-current="page"]{color:var(--plum);border-bottom-color:var(--gold)}
+.btn{display:inline-block;background:var(--plum);color:#fff;text-decoration:none;padding:.85rem 1.7rem;border-radius:999px;font-weight:700;border:2px solid var(--plum);transition:transform .15s ease,box-shadow .15s ease;cursor:pointer;font-size:1rem}
+.btn:hover{background:var(--plum-deep);border-color:var(--plum-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn-gold:hover{filter:brightness(.92)}
+.btn-outline{background:transparent;color:var(--plum)}
+.btn-outline:hover{background:var(--plum);color:#fff}
+.nav-cta{display:none}
+.nav-toggle{display:none;background:none;border:2px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;color:var(--plum-deep);cursor:pointer}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--plum-deep) 0%,var(--plum) 55%,var(--plum) 100%);color:#fff}
+.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%)}
+.hero::before{content:"";position:absolute;left:-60px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.12),transparent 70%)}
+.hero-inner{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:4.5rem 1.25rem;text-align:center}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero p.lede{font-size:1.2rem;color:#f7f1e6;max-width:640px;margin:0 auto 1.8rem}
+.hero-badges{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;padding:.35rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px}
+.hero-ctas{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.section{padding:3.75rem 0}
+.section-alt{background:var(--blush)}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:.78rem;color:var(--gold);font-weight:700;margin-bottom:.6rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;box-shadow:var(--shadow)}
+.card h3{margin-top:.4rem}
+.card p{color:var(--muted)}
+.card .more{font-weight:700;text-decoration:none}
+.card .more:hover{text-decoration:underline}
+.icon{width:52px;height:52px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;margin-bottom:.6rem}
+.icon svg{width:26px;height:26px;stroke:var(--plum);fill:none;stroke-width:2}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.svg-frame{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.svg-frame svg{display:block;width:100%;height:auto}
+.checks{list-style:none;padding:0;margin:0 0 1.4rem}
+.checks li{padding:.45rem 0 .45rem 2rem;position:relative}
+.checks li::before{content:"✓";position:absolute;left:0;top:.45rem;color:var(--ok);font-weight:800}
+.pill-grid{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0;margin:0}
+.pill-grid li a{display:block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.7rem 1.3rem;text-decoration:none;color:var(--plum-deep);font-weight:600}
+.pill-grid li a:hover{border-color:var(--gold);box-shadow:var(--shadow)}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:2rem;max-width:640px;margin:0 auto}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-weight:700;margin-bottom:.35rem;color:var(--plum-deep)}
+.field input,.field select,.field textarea{width:100%;padding:.75rem .9rem;border:2px solid var(--line);border-radius:10px;font-size:1rem;font-family:var(--body);background:#fff;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(120,90,30,.25);border-color:var(--gold)}
+.field .error{display:none;color:var(--err);font-size:.85rem;margin-top:.3rem;font-weight:600}
+.field.invalid .error{display:block}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--err)}
+.form-note{font-size:.85rem;color:var(--muted)}
+.form-success{display:none;text-align:center;padding:2.5rem 1.5rem;border:2px solid var(--ok);border-radius:var(--radius);background:#f2fbf5}
+.form-success.show{display:block}
+.form-success h2{color:var(--ok)}
+.success-icon{width:64px;height:64px;margin:0 auto 1rem;border-radius:50%;background:#ddefe2;display:flex;align-items:center;justify-content:center}
+.success-icon svg{width:32px;height:32px;stroke:var(--ok);fill:none;stroke-width:3}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem;padding:1rem 1.2rem}
+.faq summary{font-weight:700;color:var(--plum-deep);cursor:pointer}
+.site-footer{background:var(--plum-deep);color:#e9d9c8;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.site-footer h3{color:#ffeecf;font-size:1.05rem}
+.site-footer a{color:#e9d9c8;text-decoration:none}
+.site-footer a:hover{color:var(--gold-soft)}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.disclaimer{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:1rem 1.2rem;font-size:.82rem;max-width:1120px;margin:1.8rem auto 0;color:#e6d3ba}
+.copyright{max-width:1120px;margin:1.2rem auto 0;padding:0 1.25rem;font-size:.82rem;color:#c9ae8f;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);color:#fff;padding:.6rem 1rem;z-index:100;border-radius:0 0 8px 0}
+.skip-link:focus{left:0}
+@media (max-width:860px){
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .nav-cta{display:inline-block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:var(--ivory);border-bottom:1px solid var(--line);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:1rem 1.25rem}
+  .main-nav a{display:block;padding:.6rem 0}
+  .header-cta{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Oak & Ivory Med Spa",
+  "description": "Med spa in Raleigh, NC offering membership/package pages services.",
+  "url": "https://www.oakivorymedspa.com/",
+  "telephone": "+19195550173",
+  "email": "hello@oakivorymedspa.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "227 Fayetteville Street, Suite 410",
+    "addressLocality": "Raleigh",
+    "addressRegion": "NC",
+    "postalCode": "27601",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 35.7796,
+    "longitude": -78.6382
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "10:00",
+      "closes": "15:00"
+    }
+  ]
+}
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book a consultation at Oak & Ivory Med Spa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (919) 555-0173 or book online; our Raleigh, NC team will schedule your consultation at a convenient time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens at a first visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You'll meet with our staff, discuss your goals, and review service and pricing information \u2014 no pressure, just information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing communicated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide clear, written pricing before any service is booked; costs vary depending on the treatment area."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Oak & Ivory Med Spa accept new clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, new clients in Raleigh, NC are always welcome; reach out by phone or through our online form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Oak & Ivory Med Spa located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oak & Ivory Med Spa is located in Raleigh, NC; our address, hours, and directions are on the contact page."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.oakivorymedspa.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Oak & Ivory Med Spa",
+      "item": "https://www.oakivorymedspa.com/index.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Oak & Ivory Med Spa home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#2d4a33"/><circle cx="32" cy="32" r="26" fill="none" stroke="#e8d5ac" stroke-width="2"/><path d="M32 14c-8 6-12 12-12 19a12 12 0 0 0 24 0c0-7-4-13-12-19z" fill="#e8d5ac"/><circle cx="32" cy="34" r="5" fill="#2d4a33"/></svg>
+        <span class="brand-name">Oak & Ivory<small>Med Spa · Raleigh</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="botox.html">Botox</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="areas.html">Areas We Serve</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="nav-cta"><a class="btn" href="quote.html">Book a Consult</a></li>
+        </ul>
+      </nav>
+      <a class="btn header-cta" href="quote.html">Book a Consult</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Welcome">
+      <div class="hero-inner">
+        <h1>Raleigh's Membership Med Spa — Simple Plans, Free Consults</h1>
+        <div class="hero-badges"><span>Monthly Memberships</span><span>Treatment Packages</span><span>Free Consults</span></div>
+        <p class="lede">Botox, fillers and facials on one easy monthly membership — plus curated treatment packages. Free consults always, no pressure ever.</p>
+        <div class="hero-ctas"><a class="btn btn-gold" href="quote.html">Book a Free Consult</a><a class="btn btn-outline" style="color:#fff;border-color:#fff" href="services.html">Explore Services</a></div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="About the spa">
+      <div class="wrap">
+        <p class="eyebrow">Welcome to Oak & Ivory</p>
+        <h2>Great Skin, On a Plan</h2>
+        <p>Oak &amp; Ivory Med Spa keeps aesthetic care simple: pick a monthly membership or a treatment package, meet your provider in a free consult, and follow a plan built around your goals. No surprise pricing, no membership fine print — just care that fits your routine.</p>
+        <ul class="checks">
+<li>Monthly memberships covering your core treatments</li>
+<li>Curated packages with clear, written pricing</li>
+<li>Free consult to design your plan</li>
+</ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-label="Services">
+      <div class="wrap">
+        <p class="eyebrow">Our Services</p>
+        <h2>Treatments Guests Love</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Botox &amp; Wrinkle Relaxers</h3>
+            <p>Neuromodulator treatments with licensed providers — included in membership plans or booked per visit.</p>
+            <a class="more" href="botox.html">Learn more →</a>
+          </article>
+          <article class="card">
+            <h3>Memberships &amp; Packages</h3>
+            <p>Monthly memberships and curated treatment packages with written pricing — designed at your free consult.</p>
+            <a class="more" href="membership.html">Learn more →</a>
+          </article>
+          <article class="card">
+            <h3>Dermal Fillers</h3>
+            <p>Hyaluronic-acid fillers for lips, cheeks and contour, planned around your features.</p>
+            <a class="more" href="services.html">Learn more →</a>
+          </article>
+          <article class="card">
+            <h3>Medical-Grade Facials</h3>
+            <p>Customized facials with professional-strength products — a member favorite for routine care.</p>
+            <a class="more" href="services.html">Learn more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Why choose us">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">The Oak & Ivory Difference</p>
+          <h2>One Plan, Zero Guesswork</h2>
+          <p>Aesthetic care works best as a routine, not a one-off. Our memberships bundle your regular treatments into a single monthly plan — reviewed with your provider at every visit — so your skin stays on track without you thinking about it.</p>
+          <ul class="checks">
+<li>Memberships with written, transparent terms</li>
+<li>Member priority booking and plan reviews</li>
+<li>Pause or change your plan with notice — no lock-in games</li>
+<li>Licensed providers at every appointment</li>
+</ul>
+          <a class="btn" href="about.html">Meet the Team</a>
+        </div>
+        <div class="svg-frame" role="img" aria-label="Decorative spa-themed illustration"><svg viewBox="0 0 480 420" aria-hidden="true"><rect width="480" height="420" fill="#eff3ec"/><circle cx="240" cy="170" r="110" fill="#2d4a33" opacity="0.92"/><circle cx="240" cy="170" r="88" fill="none" stroke="#e8d5ac" stroke-width="3"/><path d="M240 100c-26 20-40 40-40 62a40 40 0 0 0 80 0c0-22-14-42-40-62z" fill="#e8d5ac"/><circle cx="240" cy="166" r="14" fill="#2d4a33"/><path d="M150 300c30-14 150-14 180 0" stroke="#b8862f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M170 326c24-10 116-10 140 0" stroke="#b8862f" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/><circle cx="90" cy="70" r="26" fill="#e8d5ac" opacity="0.7"/><circle cx="400" cy="90" r="16" fill="#2d4a33" opacity="0.18"/><circle cx="380" cy="340" r="34" fill="#2d4a33" opacity="0.12"/></svg></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="book" aria-label="Request a consultation">
+      <div class="wrap">
+        <p class="eyebrow" style="text-align:center">Get Started</p>
+        <h2 style="text-align:center">Request Your Free Consult</h2>
+        <p style="text-align:center;max-width:560px;margin:0 auto 2rem">Tell us how to reach you and what you're curious about. We'll confirm your consult time within one business day.</p>
+        <div class="form-card">
+          <form class="consult-form" method="post" action="#">
+            <div class="field">
+              <label for="idx-name">Full name</label>
+              <input type="text" id="idx-name" name="name" data-validate="name" autocomplete="name">
+              <p class="error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="idx-phone">Phone</label>
+              <input type="tel" id="idx-phone" name="phone" data-validate="phone" autocomplete="tel">
+              <p class="error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="idx-email">Email</label>
+              <input type="email" id="idx-email" name="email" data-validate="email" autocomplete="email">
+              <p class="error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="idx-service">Service of interest</label>
+              <select id="idx-service" name="service" data-validate="service">
+                <option value="">Choose one…</option>
+                <option>Botox &amp; Wrinkle Relaxers</option><option>Memberships &amp; Packages</option><option>Dermal Fillers</option><option>Medical-Grade Facials</option>
+                <option>Not sure yet — help me decide</option>
+              </select>
+              <p class="error" role="alert"></p>
+            </div>
+            <div class="field">
+              <input type="checkbox" id="idx-consent" data-validate="consent" style="width:auto;margin-right:.5rem">
+              <label for="idx-consent" style="display:inline;font-weight:400">It's OK to contact me about my consult request.</label>
+              <p class="error" role="alert"></p>
+            </div>
+            <button class="btn" type="submit" style="width:100%">Request My Free Consult</button>
+            <p class="form-note">Free consult · No obligation · We reply within one business day.</p>
+          </form>
+          <div class="form-success" role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div>
+            <h2>Request received!</h2>
+            <p>Thanks — we'll confirm your free consult within one business day.</p>
+            <p class="demo-note" style="display:none">Demo mode: connect your email in script.js to receive submissions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Frequently asked questions">
+      <div class="wrap faq" style="max-width:760px">
+        <p class="eyebrow">Good to Know</p>
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>How does the membership work?</summary>
+          <p>You pick a monthly plan covering your core treatments, reviewed with your provider at your free consult. Written terms, no lock-in games — pause or change with notice.</p>
+        </details>
+        <details>
+          <summary>Is the consultation really free?</summary>
+          <p>Yes. Your first consult includes a one-on-one conversation and a personalized plan, with no obligation to join or book.</p>
+        </details>
+        <details>
+          <summary>Where are you located?</summary>
+          <p>We're at 227 Fayetteville Street, Suite 410, Raleigh, NC 27601 — downtown, with parking nearby.</p>
+        </details>
+        <details>
+          <summary>Can I just pay per visit?</summary>
+          <p>Absolutely. Memberships and packages are options, not requirements — per-visit booking is always available.</p>
+        </details>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I book a consultation at Oak &amp; Ivory Med Spa?</summary>
+      <p>Call (919) 555-0173 or book online; our Raleigh, NC team will schedule your consultation at a convenient time.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>What happens at a first visit?</summary>
+      <p>You&#x27;ll meet with our staff, discuss your goals, and review service and pricing information — no pressure, just information.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing communicated?</summary>
+      <p>We provide clear, written pricing before any service is booked; costs vary depending on the treatment area.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Oak &amp; Ivory Med Spa accept new clients?</summary>
+      <p>Yes, new clients in Raleigh, NC are always welcome; reach out by phone or through our online form.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Where is Oak &amp; Ivory Med Spa located?</summary>
+      <p>Oak &amp; Ivory Med Spa is located in Raleigh, NC; our address, hours, and directions are on the contact page.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Oak & Ivory Med Spa</h3>
+        <p>227 Fayetteville Street, Suite 410<br>Raleigh, NC 27601<br>
+        <a href="tel:+19195550173">(919) 555-0173</a><br>
+        <a href="mailto:hello@oakivorymedspa.com">hello@oakivorymedspa.com</a></p>
+        <p>Mon–Fri 9am–6pm · Sat 10am–3pm</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="botox.html">Botox</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="quote.html">Book a Consult</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="areas.html">Areas We Serve</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="quote.html">Book a Consult</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer" role="note">This site provides general information only and is not medical advice. Consult a qualified medical professional.</div>
+    <div class="copyright">
+      <span>© 2026 Oak & Ivory Med Spa. All rights reserved.</span>
+      <span>Raleigh, NC</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var t = document.querySelector(".nav-toggle"), n = document.getElementById("main-nav");
+      if (t && n) t.addEventListener("click", function () {
+        var open = n.classList.toggle("open");
+        t.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    })();
+  </script>
+
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+19195550173">Call (919) 555-0173</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

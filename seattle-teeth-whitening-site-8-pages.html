@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seattle teeth whitening studio: in-office visits &amp; take-home kits. Serving Capitol Hill, Ballard, Queen Anne, Bellevue &amp; more. Call (206) 555-0147.">
+  <title>Teeth Whitening in Seattle, WA | Emerald City Bright Smiles</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Teeth Whitening in Seattle, WA | Emerald City Bright Smiles">
+  <meta property="og:description" content="Seattle teeth whitening studio: in-office visits &amp; take-home kits. Serving Capitol Hill, Ballard, Queen Anne, Bellevue &amp; more. Call (206) 555-0147.">
+  <meta property="og:url" content="https://emeraldcitybrightsmiles.com/index.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>/* Emerald City Bright Smiles — design tokens: emerald-700 #047857 / emerald-800 #065f46 / gold #fbbf24 / slate-900 #0f172a neutrals */
+:root {
+  --teal: #047857;
+  --teal-dark: #065f46;
+  --charcoal: #0f172a;       /* slate-900 — neutral shell (skill template) */
+  --charcoal-light: #1e293b; /* slate-800 */
+  --gray: #f8fafc;            /* slate-50 — page background (skill template) */
+  --gray-deep: #f1f5f9;       /* slate-100 — tinted sections */
+  --gray-dark: #e2e8f0;       /* slate-200 — borders (skill template) */
+  --white: #ffffff;
+  --text: #0f172a;            /* slate-900 — body text (skill template) */
+  --muted: #475569;           /* slate-600 — secondary text */
+  --radius: 10px;
+  --shadow: 0 6px 24px rgba(35, 39, 46, 0.12);
+  --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-stack);
+  color: var(--text);
+  background: var(--gray);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+img, svg { max-width: 100%; }
+
+.container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+a { color: var(--teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--charcoal);
+  color: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; color: var(--white); }
+.brand:hover { text-decoration: none; }
+.brand svg { width: 44px; height: 44px; flex-shrink: 0; }
+.brand-name { font-size: 1.15rem; font-weight: 800; line-height: 1.2; letter-spacing: 0.3px; }
+.brand-name span { color: #fbbf24; }
+.brand-tag { font-size: 0.75rem; color: #b9bec6; font-weight: 400; }
+
+.main-nav { display: flex; align-items: center; gap: 4px; }
+.main-nav a {
+  color: #d7dbe0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.main-nav a:hover { color: var(--white); background: var(--charcoal-light); text-decoration: none; }
+.main-nav a.active { color: var(--white); background: var(--teal); }
+.main-nav a.btn-quote { background: var(--teal); color: var(--white); margin-left: 8px; }
+.main-nav a.btn-quote:hover { background: var(--teal-dark); }
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--white);
+  cursor: pointer;
+  padding: 8px;
+}
+.nav-toggle svg { width: 30px; height: 30px; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background:
+    radial-gradient(ellipse 80% 60% at 85% 15%, rgba(4, 120, 87, 0.55), transparent 60%),
+    radial-gradient(ellipse 70% 55% at 10% 90%, rgba(4, 120, 87, 0.35), transparent 60%),
+    linear-gradient(120deg, #020617 0%, var(--charcoal) 60%, #1e293b 100%);
+  color: var(--white);
+  padding: 84px 0 76px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -1px; left: 0; right: 0; height: 48px;
+  background: var(--gray);
+  clip-path: polygon(0 100%, 100% 100%, 100% 30%, 0 100%);
+}
+.hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; }
+.hero-eyebrow {
+  display: inline-block;
+  background: rgba(4, 120, 87, 0.25);
+  border: 1px solid var(--teal);
+  color: #d1fae5;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+.hero h1 { font-size: 2.6rem; line-height: 1.15; font-weight: 800; margin-bottom: 16px; }
+.hero h1 .accent { color: #fbbf24; }
+.hero p.lead { font-size: 1.18rem; color: #cfd4da; margin-bottom: 28px; max-width: 34rem; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+.hero-badges .badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 8px 14px; border-radius: 999px;
+  font-size: 0.88rem; font-weight: 600; color: #eef0f2;
+}
+.hero-badges .badge svg { width: 18px; height: 18px; }
+
+.hero-card {
+  background: var(--white);
+  color: var(--text);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+.hero-card h2 { font-size: 1.35rem; margin-bottom: 6px; color: var(--charcoal); }
+.hero-card > p { color: var(--muted); font-size: 0.95rem; margin-bottom: 18px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--teal);
+  color: var(--white);
+  font-weight: 700;
+  padding: 14px 30px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  text-align: center;
+}
+.btn:hover { background: var(--teal-dark); text-decoration: none; color: var(--white); }
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--white);
+  color: var(--white);
+}
+.btn-outline:hover { background: var(--white); color: var(--charcoal); }
+.btn-dark { background: var(--charcoal); }
+.btn-dark:hover { background: #15181d; }
+.btn-block { display: block; width: 100%; }
+
+/* ---------- Sections ---------- */
+.section { padding: 72px 0; }
+.section-gray { background: var(--gray-deep); }
+.section-dark { background: var(--charcoal); color: var(--white); }
+.section-dark h2 { color: var(--white); }
+.section-dark p { color: #c6cbd2; }
+
+.section-head { text-align: center; max-width: 44rem; margin: 0 auto 44px; }
+.section-head h2 { font-size: 2rem; color: var(--charcoal); margin-bottom: 12px; }
+.section-head p { color: var(--muted); font-size: 1.08rem; }
+.kicker {
+  display: inline-block; color: var(--teal); font-weight: 800;
+  letter-spacing: 1.5px; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 10px;
+}
+
+/* ---------- Service cards ---------- */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card {
+  background: var(--white);
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  padding: 30px 26px;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(35, 39, 46, 0.16); }
+.card-icon {
+  width: 60px; height: 60px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px;
+}
+.card-icon svg { width: 32px; height: 32px; }
+.card h3 { font-size: 1.18rem; color: var(--charcoal); margin-bottom: 10px; }
+.card p { color: var(--muted); flex-grow: 1; margin-bottom: 16px; }
+.card a.card-link { font-weight: 700; color: var(--teal); }
+
+/* ---------- Why us / feature rows ---------- */
+.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.feature {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  text-align: center;
+}
+.feature svg { width: 44px; height: 44px; margin-bottom: 14px; }
+.feature h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.feature p { font-size: 0.95rem; color: #c6cbd2; }
+
+/* ---------- Areas ---------- */
+.area-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.area-tile {
+  background: var(--white);
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  padding: 22px 16px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--charcoal);
+  box-shadow: var(--shadow);
+}
+.area-tile svg { width: 26px; height: 26px; margin-bottom: 8px; }
+.area-tile span { display: block; font-size: 1.02rem; }
+
+/* ---------- Testimonials ---------- */
+.testimonials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.testimonial {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--gray-dark);
+  box-shadow: var(--shadow);
+  padding: 28px 24px;
+  display: flex; flex-direction: column;
+}
+.stars { display: flex; gap: 4px; margin-bottom: 12px; }
+.stars svg { width: 20px; height: 20px; fill: var(--teal); }
+.testimonial blockquote { font-style: italic; color: var(--text); flex-grow: 1; margin-bottom: 18px; }
+.testimonial .who { font-weight: 700; color: var(--charcoal); }
+.testimonial .where { font-size: 0.88rem; color: var(--muted); }
+
+/* ---------- FAQ ---------- */
+.faq-list { max-width: 760px; margin: 0 auto; }
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.faq-q {
+  width: 100%;
+  background: none; border: none;
+  text-align: left;
+  font-size: 1.02rem; font-weight: 700; color: var(--charcoal);
+  padding: 18px 22px;
+  cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  font-family: var(--font-stack);
+}
+.faq-q .faq-icon { font-size: 1.4rem; color: var(--teal); font-weight: 400; flex-shrink: 0; }
+.faq-a { padding: 0 22px; max-height: 0; overflow: hidden; transition: max-height 0.25s ease, padding 0.25s ease; }
+.faq-a p { color: var(--muted); padding-bottom: 20px; }
+.faq-item.open .faq-a { max-height: 300px; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+
+/* ---------- CTA band ---------- */
+.cta-band {
+  background: linear-gradient(110deg, var(--teal-dark) 0%, var(--teal) 55%, #059669 100%);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 52px 48px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-band::before, .cta-band::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+}
+.cta-band::before { width: 220px; height: 220px; top: -80px; left: -60px; }
+.cta-band::after { width: 300px; height: 300px; bottom: -120px; right: -80px; }
+.cta-band h2 { font-size: 2rem; margin-bottom: 10px; position: relative; z-index: 1; }
+.cta-band p { font-size: 1.12rem; margin-bottom: 26px; position: relative; z-index: 1; color: #ecfdf5; }
+.cta-band .hero-cta { justify-content: center; position: relative; z-index: 1; margin-bottom: 0; }
+.cta-band .btn-outline:hover { color: var(--teal-dark); }
+
+/* ---------- Split layout (about, detail pages) ---------- */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.split h2 { font-size: 1.9rem; color: var(--charcoal); margin-bottom: 16px; }
+.split p { color: var(--muted); margin-bottom: 14px; }
+.split ul.tick { list-style: none; margin: 18px 0; }
+.split ul.tick li { padding: 8px 0 8px 34px; position: relative; color: var(--text); font-weight: 600; }
+.split ul.tick li::before {
+  content: ""; position: absolute; left: 0; top: 10px; width: 22px; height: 22px;
+  background: var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E") center/14px no-repeat;
+  border-radius: 50%;
+}
+.art-panel {
+  background: linear-gradient(135deg, var(--charcoal) 0%, #1e293b 100%);
+  border-radius: var(--radius);
+  padding: 48px 36px;
+  color: var(--white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.art-panel svg { width: 110px; height: 110px; margin-bottom: 18px; }
+.art-panel h3 { font-size: 1.4rem; margin-bottom: 10px; }
+.art-panel p { color: #c6cbd2; }
+
+/* ---------- Process steps ---------- */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: step; }
+.step {
+  background: var(--white);
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  padding: 30px 24px;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+.step::before {
+  counter-increment: step;
+  content: counter(step);
+  display: flex; align-items: center; justify-content: center;
+  width: 46px; height: 46px;
+  background: var(--teal); color: var(--white);
+  font-weight: 800; font-size: 1.3rem;
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+.step h3 { color: var(--charcoal); margin-bottom: 8px; }
+.step p { color: var(--muted); }
+
+/* ---------- Forms ---------- */
+.form-shell {
+  background: var(--white);
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 32px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.field { display: flex; flex-direction: column; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 700; color: var(--charcoal); margin-bottom: 6px; font-size: 0.95rem; }
+.field label .req { color: var(--teal); }
+.field input, .field select, .field textarea {
+  font-family: var(--font-stack);
+  font-size: 1rem;
+  padding: 12px 14px;
+  border: 2px solid var(--gray-dark);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--text);
+  width: 100%;
+}
+.field textarea { min-height: 110px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.15);
+}
+.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: #dc2626; background: #fef2f2; }
+.error-msg { color: #b91c1c; font-size: 0.85rem; margin-top: 6px; display: none; font-weight: 600; }
+.field.invalid .error-msg { display: block; }
+.form-note { font-size: 0.88rem; color: var(--muted); margin-top: 14px; text-align: center; }
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 40px 24px;
+}
+.form-success.show { display: block; }
+.form-success svg { width: 72px; height: 72px; margin-bottom: 16px; }
+.form-success h3 { color: var(--charcoal); font-size: 1.5rem; margin-bottom: 10px; }
+.form-success p { color: var(--muted); }
+.demo-flag {
+  display: inline-block; margin-top: 14px;
+  background: #fff4e0; color: #8a5a00;
+  border: 1px solid #f0d48a; border-radius: 6px;
+  font-size: 0.82rem; padding: 6px 12px; font-weight: 600;
+}
+
+/* ---------- Contact strip ---------- */
+.contact-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 48px; }
+.contact-card {
+  background: var(--white);
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  text-align: center;
+}
+.contact-card svg { width: 36px; height: 36px; margin-bottom: 10px; }
+.contact-card h3 { color: var(--charcoal); font-size: 1.05rem; margin-bottom: 6px; }
+.contact-card p, .contact-card a { color: var(--muted); font-weight: 600; }
+.contact-card a:hover { color: var(--teal); }
+
+/* ---------- Page hero (subpages) ---------- */
+.page-hero {
+  background: linear-gradient(120deg, #020617 0%, var(--charcoal) 60%, #1e293b 100%);
+  color: var(--white);
+  padding: 64px 0 58px;
+}
+.page-hero h1 { font-size: 2.3rem; margin-bottom: 12px; }
+.page-hero p { color: #cfd4da; font-size: 1.12rem; max-width: 42rem; }
+.breadcrumb { font-size: 0.85rem; color: #9aa1aa; margin-bottom: 14px; }
+.breadcrumb a { color: #c6cbd2; }
+
+/* ---------- Medical disclaimer ---------- */
+.disclaimer {
+  background: #fffbeb;
+  border: 1px solid #f5d76e;
+  border-left: 5px solid #d97706;
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  color: #573b04;
+  font-size: 0.92rem;
+  margin: 40px 0;
+}
+.disclaimer strong { color: #573b04; }
+.footer-disclaimer { font-size: 0.78rem; color: #6b7280; margin-top: 14px; line-height: 1.5; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--charcoal); color: #aeb4bc; padding: 56px 0 0; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px; padding-bottom: 40px; }
+.footer-grid h4 { color: var(--white); font-size: 1rem; margin-bottom: 16px; }
+.footer-grid ul { list-style: none; }
+.footer-grid li { margin-bottom: 10px; font-size: 0.93rem; }
+.footer-grid a { color: #aeb4bc; }
+.footer-grid a:hover { color: var(--white); }
+.footer-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; color: var(--white); font-weight: 800; font-size: 1.1rem; }
+.footer-brand svg { width: 38px; height: 38px; }
+.footer-bottom {
+  border-top: 1px solid #1e293b;
+  padding: 20px 0;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .nav-toggle { display: block; }
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: var(--charcoal);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px 20px 20px;
+    border-top: 1px solid var(--charcoal-light);
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 12px 8px; border-top: 1px solid var(--charcoal-light); }
+  .main-nav a.btn-quote { margin-left: 0; margin-top: 8px; text-align: center; }
+  .hero { padding: 60px 0 56px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2rem; }
+  .cards, .testimonials, .feature-grid, .steps { grid-template-columns: 1fr; }
+  .area-grid { grid-template-columns: repeat(2, 1fr); }
+  .split { grid-template-columns: 1fr; gap: 32px; }
+  .contact-strip { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .section { padding: 56px 0; }
+  .cta-band { padding: 40px 28px; }
+  .cta-band h2 { font-size: 1.6rem; }
+  .form-grid { grid-template-columns: 1fr; }
+  .page-hero h1 { font-size: 1.8rem; }
+}
+
+@media (max-width: 480px) {
+  body { font-size: 15px; }
+  .hero h1 { font-size: 1.65rem; }
+  .hero p.lead { font-size: 1.02rem; }
+  .hero-cta .btn { width: 100%; }
+  .area-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .section-head h2 { font-size: 1.6rem; }
+  .form-shell { padding: 24px 20px; }
+  .cta-band { padding: 32px 20px; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Emerald City Bright Smiles",
+    "description": "Seattle teeth whitening studio: in-office visits &amp; take-home kits. Serving Capitol Hill, Ballard, Queen Anne, Bellevue &amp; more. Call (206) 555-0147.",
+    "telephone": "+12065550147",
+    "email": "hello@emeraldcitybrightsmiles.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1410 3rd Ave, Suite 220",
+      "addressLocality": "Seattle",
+      "addressRegion": "WA",
+      "postalCode": "98101",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Capitol Hill, WA", "Queen Anne, WA", "Ballard, WA", "Fremont, WA", "West Seattle, WA", "Bellevue, WA", "Redmond, WA", "Kirkland, WA"],
+    "openingHours": ["Mo-Sa 09:00-19:00"],
+    "priceRange": "$$",
+    "url": "https://emeraldcitybrightsmiles.com/index.html"
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Emerald City Bright Smiles offer consultations for cosmetic dentistry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (206) 555-0147 to book a consultation in Seattle, WA and discuss the options that fit your goals and budget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (206) 555-0147 or request an appointment online; we'll confirm a time that works for your schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Emerald City Bright Smiles welcome new patients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely \u2014 new patients in Seattle, WA can book their first visit by phone or through our online form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing handled for cosmetic treatments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Emerald City Bright Smiles located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We're located in Seattle, WA \u2014 check the contact page for our address, hours, and directions."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://emeraldcitybrightsmiles.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teeth Whitening in Seattle, WA",
+      "item": "https://emeraldcitybrightsmiles.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://emeraldcitybrightsmiles.com/index.html">
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://emeraldcitybrightsmiles.com/favicon.svg">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Emerald City Bright Smiles — home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#047857"/><path d="M32 10c-7.5 0-13 4.6-13 11.5 0 3.4 1.4 5.9 2.8 8 .9 1.3 1.6 2.8 1.9 4.6.4 2.1.9 5.2 2.4 5.2 1.9 0 1.3-4.1 1.8-6.1.3-1.3 1.2-2.7 2.1-2.7s1.8 1.4 2.1 2.7c.5 2-.1 6.1 1.8 6.1 1.5 0 2-3.1 2.4-5.2.3-1.8 1-3.3 1.9-4.6 1.4-2.1 2.8-4.6 2.8-8C45 14.6 39.5 10 32 10z" fill="#fff"/></svg>
+      <span><span class="brand-name">Emerald City <span>Bright Smiles</span></span><br><span class="brand-tag">Seattle's Cosmetic Whitening Studio</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a><a href="services.html">Services</a><a href="in-office-whitening.html">In-Office</a><a href="take-home-whitening-kits.html">Take-Home Kits</a><a href="areas.html">Areas</a><a href="about.html">About</a><a href="quote.html" class="btn-quote">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">Seattle&#x27;s Cosmetic Whitening Studio</span>
+        <h1>Teeth Whitening in Seattle, WA — <span class="accent">In-Office Visits & Take-Home Kits</span></h1>
+        <p class="lead">Emerald City Bright Smiles is a cosmetic whitening studio a few blocks from Pike Place Market. Book a 60-minute in-office visit on your lunch break, or take a custom-fitted kit home — whitening is all we do.</p>
+        <div class="hero-cta">
+          <a href="quote.html" class="btn">Get My Whitening Quote</a>
+          <a href="tel:+12065550147" class="btn btn-outline">Call (206) 555-0147</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>In-Office &amp; Take-Home Options</span><span class="badge"><svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>Evening &amp; Saturday Hours</span><span class="badge"><svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>Near Pike Place &amp; Light Rail</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Get Your Whitening Quote</h2>
+        <p>Tell us what you&#x27;re interested in and we&#x27;ll send a personalized quote within one business day.</p>
+        <form data-quote-form novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="iq-name">Name <span class="req">*</span></label>
+              <input type="text" id="iq-name" name="name" required autocomplete="name">
+              <span class="error-msg"></span>
+            </div>
+            <div class="field">
+              <label for="iq-phone">Phone <span class="req">*</span></label>
+              <input type="tel" id="iq-phone" name="phone" required autocomplete="tel">
+              <span class="error-msg"></span>
+            </div>
+            <div class="field full">
+              <label for="iq-email">Email <span class="req">*</span></label>
+              <input type="email" id="iq-email" name="email" required autocomplete="email">
+              <span class="error-msg"></span>
+            </div>
+            <div class="field full">
+              <label for="iq-reason">I'm interested in <span class="req">*</span></label>
+              <select id="iq-reason" name="reason" required>
+                <option value="">Select an option…</option>
+                <option>In-office whitening visit ($249)</option><option>Take-home whitening kit</option><option>Bridal or event prep</option><option>Team or group booking</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <p style="margin-top:18px;"><button type="submit" class="btn btn-block">Get My Quote</button></p>
+          <p class="form-note">We reply within one business day. Prefer to talk? Call <a href="tel:+12065550147">(206) 555-0147</a>.</p>
+        </form>
+        <div class="form-success" role="status">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#047857"/><path d="M20 33l8 8 16-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Request received!</h3>
+          <p>Thanks — we'll send your personalized whitening quote within one business day.</p>
+          <span class="demo-flag">Demo mode — connect the form endpoint in app.js to receive submissions.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section">
+    <div class="container">
+            <div class="section-head">
+        <span class="kicker">What we offer</span>
+        <h2>Whitening Services in Seattle</h2>
+        <p>One studio, one specialty. Pick the visit that fits your life.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 3c-3.7 0-6.4 2.3-6.4 5.7 0 1.7.7 2.9 1.4 4 .4.6.8 1.4.9 2.2.2 1.1.5 2.6 1.2 2.6 1 0 .7-2 .9-3 .2-.7.6-1.4 1-1.4s.8.7 1 1.4c.2 1-.1 3 .9 3 .7 0 1-1.5 1.2-2.6.1-.8.5-1.6.9-2.2.7-1.1 1.4-2.3 1.4-4C18.4 5.3 15.7 3 12 3z"/></svg></div>
+          <h3>In-Office Whitening</h3>
+          <p>A roughly 60-minute visit in our downtown studio. You recline, we handle the rest — most guests fit it into a lunch break.</p>
+          <a class="card-link" href="in-office-whitening.html">In-office details →</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="4" y="7" width="16" height="10" rx="2"/><path d="M8 7v10M16 7v10M4 12h16"/></svg></div>
+          <h3>Take-Home Whitening Kits</h3>
+          <p>Custom-fitted trays made from impressions we take in-studio, plus a starter supply of whitening gel and a travel case.</p>
+          <a class="card-link" href="take-home-whitening-kits.html">Kit details →</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 3" stroke-linecap="round"/></svg></div>
+          <h3>Express Touch-Up Visits</h3>
+          <p>Already whitened with us? A shorter maintenance visit keeps your look refreshed ahead of events and photo days.</p>
+          <a class="card-link" href="quote.html">Request a quote →</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M8 2v6M16 2v6M3 8h18v3a9 9 0 01-18 0z"/><path d="M5 17h14"/></svg></div>
+          <h3>First-Visit Consultation</h3>
+          <p>New to whitening? We&#x27;ll talk through your goals, the visit options, and what to expect — free with any booking.</p>
+          <a class="card-link" href="quote.html">Book a consultation →</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 21s-7-4.5-9.3-9a5.4 5.4 0 019.3-5.4A5.4 5.4 0 0121.3 12c-2.3 4.5-9.3 9-9.3 9z"/></svg></div>
+          <h3>Bridal &amp; Event Prep</h3>
+          <p>Weddings at Kerry Park, graduation photos, headshot day — schedule your visit or kit pickup around your big date.</p>
+          <a class="card-link" href="quote.html">Plan my date →</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 21h8M12 19v2"/></svg></div>
+          <h3>Team &amp; Group Bookings</h3>
+          <p>Salons, bridal parties, office teams: reserve the studio for a private whitening block. Group rates available.</p>
+          <a class="card-link" href="quote.html">Ask about groups →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section section-dark">
+    <div class="container">
+            <div class="section-head">
+        <span class="kicker">Why Emerald City</span>
+        <h2>A Studio Built Around You</h2>
+        <p>Whitening appointments should feel like a treat — here is how we make them.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
+          <h3>Whitening Is All We Do</h3>
+          <p>We&#x27;re a dedicated whitening studio, not a dental office squeezing cosmetic visits between cleanings. Every appointment is about your visit.</p>
+        </div>        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
+          <h3>Fits a Seattle Schedule</h3>
+          <p>Lunch-break visits, evening and Saturday hours, online booking, and a studio steps from light rail and the ferries.</p>
+        </div>        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
+          <h3>Comfort-First, No Upsell</h3>
+          <p>Transparent pricing, a relaxed recliner chair, and honest answers. Your visit ends when your session ends — no surprise add-ons.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section section-gray">
+    <div class="container">
+            <div class="section-head">
+        <span class="kicker">Simple process</span>
+        <h2>Your Visit in 3 Easy Steps</h2>
+        
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>Book Online or Call</h3>
+          <p>Pick in-office or take-home, choose a time, and you&#x27;re set. Questions? Call (206) 555-0147 — a real person answers.</p>
+        </div>        <div class="step">
+          <h3>Start with a Consultation</h3>
+          <p>Every first visit begins with a conversation about your goals and what the session involves. Have dental concerns? We&#x27;ll point you to a qualified dental professional first.</p>
+        </div>        <div class="step">
+          <h3>Relax, Then Enjoy the Day</h3>
+          <p>Recline for about an hour while our specialists run your session, then head back to your day. We&#x27;ll cover simple aftercare before you go.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section class="section">
+    <div class="container">
+            <div class="section-head">
+        <span class="kicker">Where we are</span>
+        <h2>Serving Seattle &amp; the Eastside</h2>
+        <p>Our downtown studio welcomes guests from across the metro. <a href="areas.html">See all service areas →</a></p>
+      </div>
+
+      <div class="area-grid">
+        <div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Capitol Hill</span></div><div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Queen Anne</span></div><div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Ballard</span></div><div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Fremont</span></div><div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>West Seattle</span></div><div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Bellevue</span></div><div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Redmond</span></div><div class="area-tile"><svg viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Kirkland</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section-gray">
+    <div class="container">
+            <div class="section-head">
+        <span class="kicker">Guest experiences</span>
+        <h2>What Seattle Says About Us</h2>
+        
+      </div>
+
+      <div class="testimonials">
+        <div class="testimonial">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg></div>
+          <blockquote>"I booked my visit the week of my wedding and the whole thing took about an hour. The studio is beautiful and the staff explained everything before starting."</blockquote>
+          <div class="who">Maya R.</div><div class="where">Capitol Hill</div>
+        </div>
+        <div class="testimonial">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg></div>
+          <blockquote>"The take-home kit fit my schedule perfectly — I&#x27;m on the Eastside and couldn&#x27;t make weekday appointments. The trays fit great and pickup was quick."</blockquote>
+          <div class="who">Daniel K.</div><div class="where">Bellevue</div>
+        </div>
+        <div class="testimonial">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg></div>
+          <blockquote>"Our whole bridal party booked the studio together. It felt like a spa day, not a dentist visit."</blockquote>
+          <div class="who">Jessica T.</div><div class="where">Queen Anne</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+            <div class="section-head">
+        <span class="kicker">Good to know</span>
+        <h2>Frequently Asked Questions</h2>
+        
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How does an in-office whitening visit work?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Your visit starts with a short consultation about your goals. Then you recline in a comfortable chair while our specialists run the whitening session — about 60 minutes door to door. Before you leave, we walk you through simple aftercare suggestions.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What comes with a take-home whitening kit?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Custom-fitted trays made from impressions taken in our studio, a starter supply of professional whitening gel, a travel case, and an in-person walkthrough of how to use everything at pickup.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How much does whitening cost?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>In-office visits are $249, all-in. Take-home kit pricing depends on the tray style and gel supply you choose — send a quote request and we&#x27;ll reply with exact pricing within one business day.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do I need an appointment, or can I walk in?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Appointments are required so we can reserve your chair and specialist. Book online or call (206) 555-0147 — we often have same-week openings, including evenings and Saturdays.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">I have sensitive teeth. Is whitening right for me?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Every first visit starts with a consultation where we talk through your goals and concerns. If you have dental concerns of any kind, we recommend checking with a qualified dental professional before booking.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How often do people come back?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Many guests book an express touch-up visit ahead of weddings, reunions, and photo days, or reorder gel refills for their take-home trays. We&#x27;ll suggest a rhythm that fits your schedule — no pressure, ever.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you take dental insurance?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Whitening is a cosmetic service, so dental insurance typically doesn&#x27;t apply. We keep pricing transparent — $249 for an in-office visit — and accept all major credit cards.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Which parts of Seattle do you serve?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Our studio is at 1410 3rd Ave in downtown Seattle, easy to reach from Capitol Hill, Queen Anne, Ballard, Fremont, West Seattle, and the Eastside — Bellevue, Redmond, and Kirkland.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <aside class="disclaimer"><strong>Please note:</strong> This site provides general information only — not medical or dental advice. Consult a qualified dental professional.</aside>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Ready for Your Whitening Visit?</h2>
+        <p>Book online in under a minute, or call (206) 555-0147 — we usually have same-week openings.</p>
+        <div class="hero-cta">
+          <a href="quote.html" class="btn btn-dark">Get My Whitening Quote</a>
+          <a href="tel:+12065550147" class="btn btn-outline">Call (206) 555-0147</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Emerald City Bright Smiles offer consultations for cosmetic dentistry?</summary>
+      <p>Yes — call (206) 555-0147 to book a consultation in Seattle, WA and discuss the options that fit your goals and budget.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I book an appointment?</summary>
+      <p>Call (206) 555-0147 or request an appointment online; we&#x27;ll confirm a time that works for your schedule.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Emerald City Bright Smiles welcome new patients?</summary>
+      <p>Absolutely — new patients in Seattle, WA can book their first visit by phone or through our online form.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing handled for cosmetic treatments?</summary>
+      <p>Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Where is Emerald City Bright Smiles located?</summary>
+      <p>We&#x27;re located in Seattle, WA — check the contact page for our address, hours, and directions.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#047857"/><path d="M32 10c-7.5 0-13 4.6-13 11.5 0 3.4 1.4 5.9 2.8 8 .9 1.3 1.6 2.8 1.9 4.6.4 2.1.9 5.2 2.4 5.2 1.9 0 1.3-4.1 1.8-6.1.3-1.3 1.2-2.7 2.1-2.7s1.8 1.4 2.1 2.7c.5 2-.1 6.1 1.8 6.1 1.5 0 2-3.1 2.4-5.2.3-1.8 1-3.3 1.9-4.6 1.4-2.1 2.8-4.6 2.8-8C45 14.6 39.5 10 32 10z" fill="#fff"/></svg>Emerald City Bright Smiles</div>
+        <p style="font-size:0.93rem;">Seattle's dedicated cosmetic teeth-whitening studio — in-office visits, take-home kits, and event prep. Mon–Sat 9am–7pm.</p>
+        <p class="footer-disclaimer">This site provides general information only — not medical or dental advice. Consult a qualified dental professional.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="in-office-whitening.html">In-Office Whitening</a></li>
+          <li><a href="take-home-whitening-kits.html">Take-Home Kits</a></li>
+          <li><a href="services.html">All Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+12065550147">(206) 555-0147</a></li>
+          <li><a href="mailto:hello@emeraldcitybrightsmiles.com">hello@emeraldcitybrightsmiles.com</a></li>
+          <li>1410 3rd Ave, Suite 220, Seattle, WA 98101</li>
+          <li>Mon–Sat 9am–7pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Emerald City Bright Smiles. All rights reserved.</span>
+      <span>Evening &amp; Saturday Hours · Near Pike Place</span>
+    </div>
+  </div>
+</footer>
+
+<script>/*
+ * Emerald City Bright Smiles — shared site scripts.
+ *
+ * BUYER NOTE — connecting the quote form (takes 2 minutes):
+ *   1. Set FORM_ENDPOINT below to your own email, e.g.
+ *      'https://formsubmit.co/ajax/YOUR-EMAIL-HERE'
+ *      (keep the /ajax/ part — it enables the no-redirect JSON flow).
+ *   2. Deploy the site, submit the quote form once yourself, then open
+ *      the confirmation email FormSubmit sends and click "Activate".
+ *      Until that click, submissions are held for review.
+ * While FORM_ENDPOINT still contains YOUR-EMAIL-HERE the forms run in
+ * demo mode: they validate input and show a styled success message
+ * without sending anything. Full instructions: README.md.
+ */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE'; // <-- swap YOUR-EMAIL-HERE for your email address
+
+(function () {
+  'use strict';
+
+  // ---------- Mobile nav toggle ----------
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  // ---------- FAQ accordion ----------
+  var faqQuestions = document.querySelectorAll('.faq-q');
+  faqQuestions.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function (i) {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // ---------- Validation helpers ----------
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  // Accepts (206) 555-0147, 206-555-0147, 2065550147, +1 206 555 0147, etc.
+  var PHONE_RE = /^[+]?[\d\s().\-]{7,20}$/;
+
+  function setError(fieldEl, message) {
+    fieldEl.classList.add('invalid');
+    var msg = fieldEl.querySelector('.error-msg');
+    if (msg) msg.textContent = message;
+  }
+
+  function clearError(fieldEl) {
+    fieldEl.classList.remove('invalid');
+  }
+
+  function validateField(fieldEl) {
+    var input = fieldEl.querySelector('input, select, textarea');
+    if (!input) return true;
+    var value = input.value.trim();
+    var name = input.getAttribute('name');
+
+    if (input.hasAttribute('required') && value === '') {
+      setError(fieldEl, 'This field is required.');
+      return false;
+    }
+    if (value === '') { clearError(fieldEl); return true; }
+
+    if (name === 'email' && !EMAIL_RE.test(value)) {
+      setError(fieldEl, 'Please enter a valid email address (e.g. you@example.com).');
+      return false;
+    }
+    if (name === 'phone') {
+      var digits = value.replace(/\D/g, '');
+      if (!PHONE_RE.test(value) || digits.length < 10) {
+        setError(fieldEl, 'Please enter a valid phone number with at least 10 digits.');
+        return false;
+      }
+    }
+    if (name === 'name' && value.length < 2) {
+      setError(fieldEl, 'Please enter your name.');
+      return false;
+    }
+    clearError(fieldEl);
+    return true;
+  }
+
+  // Live feedback: clear errors as the visitor fixes them
+  document.querySelectorAll('form[data-quote-form]').forEach(function (form) {
+    form.querySelectorAll('.field').forEach(function (fieldEl) {
+      var input = fieldEl.querySelector('input, select, textarea');
+      if (!input) return;
+      input.addEventListener('input', function () { clearError(fieldEl); });
+      input.addEventListener('change', function () { clearError(fieldEl); });
+      input.addEventListener('blur', function () { validateField(fieldEl); });
+    });
+  });
+
+  // ---------- Submit handling ----------
+  document.querySelectorAll('form[data-quote-form]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var fields = form.querySelectorAll('.field');
+      var allValid = true;
+      fields.forEach(function (fieldEl) {
+        if (!validateField(fieldEl)) allValid = false;
+      });
+      if (!allValid) {
+        var firstInvalid = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+
+      var submitBtn = form.querySelector('button[type="submit"]');
+      var originalText = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+      }
+
+      var demoMode = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+
+      function showSuccess() {
+        form.style.display = 'none';
+        var success = form.parentElement.querySelector('.form-success');
+        if (success) {
+          success.classList.add('show');
+          if (!demoMode) {
+            var flag = success.querySelector('.demo-flag');
+            if (flag) flag.style.display = 'none';
+          }
+        }
+      }
+
+      if (demoMode) {
+        // Buyer hasn't connected an email yet: styled success state, nothing sent.
+        setTimeout(showSuccess, 600);
+        return;
+      }
+
+      var data = {};
+      new FormData(form).forEach(function (v, k) { data[k] = v; });
+
+      fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(Object.assign({ _subject: 'New whitening quote request — Emerald City Bright Smiles' }, data))
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Request failed');
+          showSuccess();
+        })
+        .catch(function () {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          }
+          alert('Something went wrong sending your request. Please call us directly at (206) 555-0147.');
+        });
+    });
+  });
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+12065550147">Call Call (206) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>
