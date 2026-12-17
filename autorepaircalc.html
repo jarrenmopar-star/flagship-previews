@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Car Repair Cost Estimator | AutoRepairCalc</title>
+  <meta name="description" content="Estimate your car repair cost in seconds. Pick your vehicle and repair, get a realistic price range, and request quotes from local shops.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AutoRepairCalc">
+  <meta property="og:title" content="Free Car Repair Cost Estimator | AutoRepairCalc">
+  <meta property="og:description" content="Estimate your car repair cost in seconds. Pick your vehicle and repair, get a realistic price range, and request quotes from local shops.">
+  <meta property="og:url" content="https://autorepaircalc.com/index.html">
+  <style>/* ==========================================================================
+   AutoRepairCalc — hand-rolled stylesheet
+   No external requests. Mobile-first, then desktop enhancements.
+   ========================================================================== */
+:root {
+  --navy: #101d2e;
+  --navy-2: #1a2c44;
+  --amber: #f5a623;
+  --amber-dark: #d98a0b;
+  --ink: #1c2733;
+  --muted: #5b6b7d;
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --line: #e2e8f1;
+  --ok: #177245;
+  --err: #b3261e;
+  --radius: 10px;
+  --shadow: 0 2px 10px rgba(16, 29, 46, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+img, svg { max-width: 100%; }
+
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+main { flex: 1; }
+
+h1, h2, h3 { line-height: 1.25; color: var(--navy); }
+h1 { font-size: 2rem; margin-bottom: 0.6rem; }
+h2 { font-size: 1.5rem; margin: 0 0 0.75rem; }
+h3 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+p { margin-bottom: 1rem; }
+a { color: var(--amber-dark); }
+ul, ol { margin: 0 0 1rem 1.25rem; }
+li { margin-bottom: 0.4rem; }
+
+/* Header --------------------------------------------------------------- */
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 0.2px;
+}
+.logo svg { width: 30px; height: 30px; flex: none; }
+.main-nav { display: flex; gap: 4px; }
+.main-nav a {
+  color: #dbe4ef;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.main-nav a:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.main-nav a.active { background: var(--amber); color: var(--navy); }
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #fff;
+  margin: 5px 0;
+  border-radius: 2px;
+}
+
+/* Hero ------------------------------------------------------------------ */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 70%);
+  color: #fff;
+  padding: 64px 0 56px;
+}
+.hero h1 { color: #fff; font-size: 2.4rem; }
+.hero p.lead { color: #c9d5e4; font-size: 1.15rem; max-width: 640px; }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 1.5rem; }
+
+.page-hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 70%);
+  color: #fff;
+  padding: 44px 0 36px;
+}
+.page-hero h1 { color: #fff; }
+.page-hero p { color: #c9d5e4; max-width: 680px; margin-bottom: 0; }
+
+/* Buttons --------------------------------------------------------------- */
+.btn {
+  display: inline-block;
+  background: var(--amber);
+  color: var(--navy);
+  font-weight: 800;
+  text-decoration: none;
+  padding: 13px 26px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.btn:hover { background: var(--amber-dark); color: #fff; }
+.btn-ghost {
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+.btn-ghost:hover { border-color: #fff; background: rgba(255, 255, 255, 0.08); color: #fff; }
+.btn-navy { background: var(--navy); color: #fff; }
+.btn-navy:hover { background: var(--navy-2); color: #fff; }
+
+/* Sections & cards ------------------------------------------------------- */
+.section { padding: 48px 0; }
+.section-alt { background: #fff; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+.card .icon { font-size: 1.8rem; }
+.steps { counter-reset: step; list-style: none; margin-left: 0; display: grid; gap: 16px; }
+.steps li {
+  counter-increment: step;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 20px 20px 64px;
+  position: relative;
+  box-shadow: var(--shadow);
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--amber);
+  color: var(--navy);
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notice {
+  background: #fff8e8;
+  border: 1px solid #f0d68a;
+  border-left: 5px solid var(--amber);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 24px 0;
+}
+.notice p { margin-bottom: 0.4rem; }
+.notice p:last-child { margin-bottom: 0; }
+
+/* Estimator -------------------------------------------------------------- */
+.estimator-box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+  margin: 8px 0 32px;
+}
+.estimator-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.result-panel {
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 24px;
+  background: #f0f7f2;
+  border: 1px solid #bfe3cd;
+  display: none;
+}
+.result-panel.show { display: block; }
+.result-range { font-size: 2rem; font-weight: 800; color: var(--navy); margin: 8px 0; }
+.result-range .sep { color: var(--muted); font-weight: 400; }
+.result-meta { color: var(--muted); font-size: 0.92rem; }
+
+/* Forms ------------------------------------------------------------------ */
+.field { margin-bottom: 16px; }
+.field label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.95rem; }
+.field .req { color: var(--err); }
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1.5px solid #c6d2e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fff;
+  color: var(--ink);
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none;
+  border-color: var(--amber-dark);
+  box-shadow: 0 0 0 3px rgba(245, 166, 35, 0.25);
+}
+.field .hint { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+.field .field-error {
+  display: none;
+  color: var(--err);
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: var(--err); }
+.field.invalid .field-error { display: block; }
+.form-success {
+  display: none;
+  background: #eaf7ef;
+  border: 1px solid #9ed4b3;
+  border-left: 5px solid var(--ok);
+  border-radius: 8px;
+  padding: 20px 22px;
+  margin-top: 20px;
+}
+.form-success.show { display: block; }
+.form-success h3 { color: var(--ok); }
+.demo-badge {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--amber);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+/* Tables ----------------------------------------------------------------- */
+.table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--line); }
+table.data { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.95rem; }
+table.data th, table.data td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+table.data th { background: var(--navy); color: #fff; white-space: nowrap; }
+table.data th.sortable { cursor: pointer; user-select: none; }
+table.data th.sortable:hover { background: var(--navy-2); }
+table.data th .arrow { color: var(--amber); margin-left: 6px; }
+table.data tr:hover td { background: #f4f7fb; }
+.cost-low { font-weight: 700; color: var(--ok); white-space: nowrap; }
+.cost-high { font-weight: 700; color: var(--navy); white-space: nowrap; }
+.filter-row { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+.filter-row input {
+  flex: 1;
+  min-width: 220px;
+  padding: 11px 13px;
+  border: 1.5px solid #c6d2e0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* FAQ -------------------------------------------------------------------- */
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.faq-q {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 18px 20px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-family: inherit;
+}
+.faq-q .plus { color: var(--amber-dark); font-size: 1.4rem; font-weight: 800; flex: none; }
+.faq-a { display: none; padding: 0 20px 20px; color: var(--ink); }
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-q .plus { transform: rotate(45deg); }
+
+/* Guides ------------------------------------------------------------------ */
+.guide-card h3 { margin-bottom: 0.4rem; }
+.signs { list-style: none; margin: 12px 0 0; }
+.signs li { padding-left: 26px; position: relative; margin-bottom: 6px; font-size: 0.95rem; }
+.signs li::before {
+  content: "!";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--amber);
+  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Footer ------------------------------------------------------------------ */
+.site-footer { background: var(--navy); color: #b9c6d8; padding: 36px 0 28px; margin-top: 24px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 18px; }
+.footer-nav a { color: #dbe4ef; text-decoration: none; font-size: 0.92rem; }
+.footer-nav a:hover { color: var(--amber); }
+.disclaimer {
+  background: rgba(245, 166, 35, 0.1);
+  border: 1px solid rgba(245, 166, 35, 0.45);
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-size: 0.88rem;
+  color: #d8e0ec;
+  margin-bottom: 18px;
+}
+.disclaimer strong { color: var(--amber); }
+.copyright { font-size: 0.85rem; color: #8fa0b5; margin-bottom: 0; }
+
+/* Responsive -------------------------------------------------------------- */
+@media (max-width: 820px) {
+  .grid-3 { grid-template-columns: 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+  .estimator-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 1.9rem; }
+  h1 { font-size: 1.7rem; }
+  .nav-toggle { display: block; }
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: var(--navy-2);
+    flex-direction: column;
+    padding: 12px 20px 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 12px 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  .site-header { position: sticky; }
+  .header-inner { position: relative; }
+}
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "AutoRepairCalc",
+  "url": "https://autorepaircalc.com/",
+  "description": "Free car repair cost estimator. Get approximate repair price ranges and request quotes from certified local shops."
+}
+  </script>
+<link rel="canonical" href="https://autorepaircalc.com/index.html"></head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="logo" aria-label="AutoRepairCalc — home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="12" fill="#f5a623"/><g fill="none" stroke="#101d2e" stroke-width="5" stroke-linecap="round"><path d="M20 44 L40 24"/><circle cx="24" cy="40" r="7"/><path d="M40 24 l6 -6 M44 28 l4 -8 M48 32 l8 -4"/></g><circle cx="24" cy="40" r="2.5" fill="#101d2e"/></svg>
+        <span>AutoRepairCalc</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="estimator.html">Estimator</a>
+        <a href="repair-guides.html">Repair Guides</a>
+        <a href="cost-database.html">Cost Database</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Estimate Your Car Repair Cost</h1>
+        <p class="lead">Fill in your vehicle details and the repair you need to get a free estimate. Avoid surprise bills and plan your budget before you visit the shop.</p>
+        <div class="hero-cta">
+          <a href="estimator.html" class="btn">Get My Estimate</a>
+          <a href="cost-database.html" class="btn btn-ghost">Browse Repair Costs</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Why drivers use AutoRepairCalc</h2>
+        <div class="grid-3" style="margin-top: 20px;">
+          <div class="card">
+            <div class="icon" aria-hidden="true">⚡</div>
+            <h3>Instant Estimates</h3>
+            <p>Receive a cost range in seconds. No sign-up, no hidden fees — just a clear ballpark you can budget around.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🔧</div>
+            <h3>Compare Repairs</h3>
+            <p>See what common repairs typically cost side by side, so you can tell a fair quote from an inflated one.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">📍</div>
+            <h3>Request Shop Quotes</h3>
+            <p>Send your estimate to local shops and get real written quotes back. Comparing two or three quotes is the fastest way to avoid overpaying.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <ol class="steps" style="margin-top: 20px;">
+          <li><strong>Tell us about your car.</strong> Pick the year, make, and model, then choose the repair from our list of common jobs.</li>
+          <li><strong>Get an instant estimate.</strong> We show a realistic low–high range based on typical parts and labor costs for that repair.</li>
+          <li><strong>Request shop quotes.</strong> Send your estimate to nearby shops and compare their written quotes before you book.</li>
+        </ol>
+        <div class="notice">
+          <p><strong>Estimates are approximate.</strong> They are built from national average parts and labor figures and are meant for budgeting and comparison — not as a substitute for a shop's written quote after inspecting your car.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Popular repairs right now</h2>
+        <div class="grid-3" style="margin-top: 20px;">
+          <div class="card">
+            <h3>Brake pad replacement</h3>
+            <p><span class="cost-low">$150</span> – <span class="cost-high">$320</span></p>
+            <p>Worn pads swapped for new ones, rotors inspected for wear.</p>
+          </div>
+          <div class="card">
+            <h3>Alternator replacement</h3>
+            <p><span class="cost-low">$250</span> – <span class="cost-high">$450</span></p>
+            <p>Power generator replaced, voltage checked, wiring tested.</p>
+          </div>
+          <div class="card">
+            <h3>Battery replacement</h3>
+            <p><span class="cost-low">$140</span> – <span class="cost-high">$250</span></p>
+            <p>Battery swapped with a fresh unit, terminals cleaned and secured.</p>
+          </div>
+        </div>
+        <p style="margin-top: 20px;"><a href="cost-database.html">See all 12 common repairs with costs →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="estimator.html">Estimator</a>
+        <a href="repair-guides.html">Repair Guides</a>
+        <a href="cost-database.html">Cost Database</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="disclaimer"><strong>Please note:</strong> All cost estimates on this site are approximate ranges for budgeting only — not binding quotes. Actual prices vary by vehicle, location, parts choice, and shop labor rates. Always get a written quote from a certified repair shop before authorizing any work.</p>
+      <p class="copyright">© <span data-year>2026</span> AutoRepairCalc. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>/* ==========================================================================
+   AutoRepairCalc — shared site script
+   - Mobile navigation toggle
+   - Repair cost estimator (demo dataset)
+   - Sortable / filterable cost database table
+   - FAQ accordion
+   - Lead + contact forms: validation, demo-mode success (FormSubmit optional)
+   No external requests. Vanilla JS only.
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   FORM ENDPOINT
+   --------------------------------------------------------------------------
+   BUYER: replace YOUR-EMAIL-HERE below with the email address that should
+   receive quote requests, e.g.:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   Then open your inbox and click the activation link in FormSubmit's
+   confirmation email (it arrives after the first real submission attempt).
+   Until the token is replaced, every form runs in DEMO MODE: it still
+   validates input and shows the styled success message, but nothing is
+   sent anywhere.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+/* Demo repair-cost dataset (national ballpark figures, parts + labor, USD).
+   BUYER: expand this table or replace it with a feed/API for live pricing. */
+const REPAIRS = [
+  { id: 'brake-pads',    name: 'Brake pad replacement',      low: 150, high: 320,  blurb: 'Worn pads swapped for new ones, rotors inspected for wear.' },
+  { id: 'alternator',    name: 'Alternator replacement',     low: 250, high: 450,  blurb: 'Power generator replaced, voltage checked, wiring tested.' },
+  { id: 'battery',       name: 'Battery replacement',        low: 140, high: 250,  blurb: 'Battery swapped with a fresh unit, terminals cleaned and secured.' },
+  { id: 'starter',       name: 'Starter replacement',        low: 180, high: 370,  blurb: 'Starter motor replaced, start relay inspected.' },
+  { id: 'water-pump',    name: 'Water pump replacement',     low: 230, high: 450,  blurb: 'Cooling-system pump swapped, coolant checked and topped off.' },
+  { id: 'timing-belt',   name: 'Timing belt replacement',    low: 800, high: 1400, blurb: 'Timing belt replaced along with tensioner and idler pulleys.' },
+  { id: 'spark-plugs',   name: 'Spark plug replacement',     low: 90,  high: 180,  blurb: 'Ignition plugs replaced and gapped, wires inspected.' },
+  { id: 'o2-sensor',     name: 'Oxygen sensor replacement',  low: 120, high: 230,  blurb: 'Exhaust sensor replaced and the engine computer recalibrated.' },
+  { id: 'cat-converter', name: 'Catalytic converter replacement', low: 500, high: 1400, blurb: 'Emission-control device swapped, exhaust checked for leaks.' },
+  { id: 'ac-compressor', name: 'AC compressor replacement',  low: 450, high: 950,  blurb: 'Compressor replaced, refrigerant recharged, system purged.' },
+  { id: 'wheel-bearing', name: 'Wheel bearing replacement',  low: 350, high: 650,  blurb: 'Bearing assembly replaced, hub sealed and checked.' },
+  { id: 'trans-fluid',   name: 'Transmission fluid service', low: 150, high: 350,  blurb: 'Fluid drained and refilled, filter replaced where applicable.' }
+];
+
+/* Demo vehicle list. BUYER: extend or wire to a VIN/year-make-model API. */
+const VEHICLES = {
+  'Toyota':    ['Camry', 'RAV4'],
+  'Honda':     ['Civic', 'Accord'],
+  'Ford':      ['F-150', 'Escape'],
+  'Chevrolet': ['Silverado', 'Equinox'],
+  'Nissan':    ['Altima', 'Rogue'],
+  'Hyundai':   ['Elantra', 'Tucson']
+};
+
+document.addEventListener('DOMContentLoaded', function () {
+  initMobileNav();
+  initFooterYear();
+  initEstimator();
+  initCostTable();
+  initFaq();
+  initForms();
+});
+
+/* Mobile navigation ------------------------------------------------------ */
+function initMobileNav() {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (!toggle || !nav) return;
+
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+}
+
+/* Footer year ------------------------------------------------------------ */
+function initFooterYear() {
+  document.querySelectorAll('[data-year]').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
+
+/* Estimator -------------------------------------------------------------- */
+function initEstimator() {
+  var yearSel = document.getElementById('est-year');
+  var makeSel = document.getElementById('est-make');
+  var modelSel = document.getElementById('est-model');
+  var repairSel = document.getElementById('est-repair');
+  var btn = document.getElementById('est-btn');
+  if (!yearSel || !makeSel || !modelSel || !repairSel || !btn) return;
+
+  // Populate years 2000..current
+  var thisYear = new Date().getFullYear();
+  for (var y = thisYear; y >= 2000; y--) {
+    var o = document.createElement('option');
+    o.value = y; o.textContent = y;
+    yearSel.appendChild(o);
+  }
+
+  // Populate makes
+  Object.keys(VEHICLES).forEach(function (make) {
+    var o = document.createElement('option');
+    o.value = make; o.textContent = make;
+    makeSel.appendChild(o);
+  });
+
+  // Make -> models
+  makeSel.addEventListener('change', function () {
+    modelSel.innerHTML = '<option value="">Select model</option>';
+    (VEHICLES[makeSel.value] || []).forEach(function (m) {
+      var o = document.createElement('option');
+      o.value = m; o.textContent = m;
+      modelSel.appendChild(o);
+    });
+  });
+
+  // Populate repairs
+  REPAIRS.forEach(function (r) {
+    var o = document.createElement('option');
+    o.value = r.id; o.textContent = r.name;
+    repairSel.appendChild(o);
+  });
+
+  btn.addEventListener('click', function () {
+    var errs = [];
+    if (!yearSel.value) errs.push('year');
+    if (!makeSel.value) errs.push('make');
+    if (!modelSel.value) errs.push('model');
+    if (!repairSel.value) errs.push('repair');
+    ['est-year', 'est-make', 'est-model', 'est-repair'].forEach(function (id) {
+      document.getElementById(id).closest('.field').classList.remove('invalid');
+    });
+    if (errs.length) {
+      errs.forEach(function (k) {
+        document.getElementById('est-' + k).closest('.field').classList.add('invalid');
+      });
+      return;
+    }
+    var repair = REPAIRS.filter(function (r) { return r.id === repairSel.value; })[0];
+    var age = thisYear - parseInt(yearSel.value, 10);
+    var factor = age <= 5 ? 1 : (age <= 15 ? 1.05 : 1.10);
+    var low = Math.round(repair.low * factor / 5) * 5;
+    var high = Math.round(repair.high * factor / 5) * 5;
+
+    document.getElementById('res-vehicle').textContent =
+      yearSel.value + ' ' + makeSel.value + ' ' + modelSel.value;
+    document.getElementById('res-repair').textContent = repair.name;
+    document.getElementById('res-range').innerHTML =
+      '$' + low.toLocaleString() + ' <span class="sep">&ndash;</span> $' + high.toLocaleString();
+    document.getElementById('res-blurb').textContent = repair.blurb;
+    document.getElementById('res-note').textContent =
+      'Illustrative range for a vehicle of this age. Final pricing depends on your location, parts choice, and the shop\u2019s labor rate.';
+    document.getElementById('est-result').classList.add('show');
+
+    // Pre-fill the quote form vehicle line
+    var qv = document.getElementById('q-vehicle');
+    if (qv) qv.value = yearSel.value + ' ' + makeSel.value + ' ' + modelSel.value + ' — ' + repair.name;
+
+    document.getElementById('est-result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+}
+
+/* Cost database table: sort + filter ------------------------------------ */
+function initCostTable() {
+  var table = document.getElementById('cost-table');
+  if (!table) return;
+  var tbody = table.querySelector('tbody');
+  var filter = document.getElementById('cost-filter');
+
+  function render(rows) {
+    tbody.innerHTML = '';
+    rows.forEach(function (r) {
+      var tr = document.createElement('tr');
+      var tdName = document.createElement('td');
+      tdName.textContent = r.name;
+      var tdLow = document.createElement('td');
+      tdLow.innerHTML = '<span class="cost-low">$' + r.low.toLocaleString() + '</span>';
+      var tdHigh = document.createElement('td');
+      tdHigh.innerHTML = '<span class="cost-high">$' + r.high.toLocaleString() + '</span>';
+      var tdDesc = document.createElement('td');
+      tdDesc.textContent = r.blurb;
+      tr.appendChild(tdName); tr.appendChild(tdLow); tr.appendChild(tdHigh); tr.appendChild(tdDesc);
+      tbody.appendChild(tr);
+    });
+  }
+
+  var sortKey = 'name', sortDir = 1;
+  function currentRows() {
+    var q = filter ? filter.value.trim().toLowerCase() : '';
+    var rows = REPAIRS.filter(function (r) {
+      return !q || (r.name + ' ' + r.blurb).toLowerCase().indexOf(q) !== -1;
+    });
+    rows.sort(function (a, b) {
+      var va = a[sortKey], vb = b[sortKey];
+      if (typeof va === 'string') { va = va.toLowerCase(); vb = vb.toLowerCase(); }
+      return (va < vb ? -1 : va > vb ? 1 : 0) * sortDir;
+    });
+    return rows;
+  }
+
+  table.querySelectorAll('th.sortable').forEach(function (th) {
+    th.addEventListener('click', function () {
+      var key = th.getAttribute('data-key');
+      if (sortKey === key) { sortDir *= -1; } else { sortKey = key; sortDir = 1; }
+      table.querySelectorAll('th .arrow').forEach(function (a) { a.textContent = ''; });
+      var arrow = th.querySelector('.arrow');
+      if (arrow) arrow.textContent = sortDir === 1 ? '\u25B2' : '\u25BC';
+      render(currentRows());
+    });
+  });
+
+  if (filter) filter.addEventListener('input', function () { render(currentRows()); });
+  render(currentRows());
+}
+
+/* FAQ accordion ---------------------------------------------------------- */
+function initFaq() {
+  document.querySelectorAll('.faq-item .faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function (i) {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+}
+
+/* Forms: validation + demo-mode success ---------------------------------- */
+function isDemoMode() {
+  return FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+}
+
+function setInvalid(input, on) {
+  var field = input.closest('.field');
+  if (field) field.classList.toggle('invalid', !!on);
+  return !on;
+}
+
+function validEmail(v) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+}
+
+function initForms() {
+  document.querySelectorAll('form[data-lead-form]').forEach(function (form) {
+    // Live-validate on blur
+    form.querySelectorAll('input, select, textarea').forEach(function (input) {
+      input.addEventListener('blur', function () { validateField(input); });
+      input.addEventListener('input', function () { setInvalid(input, false); });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var ok = true;
+      form.querySelectorAll('input, select, textarea').forEach(function (input) {
+        if (!validateField(input)) ok = false;
+      });
+      if (!ok) {
+        var firstBad = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+        if (firstBad) firstBad.focus();
+        return;
+      }
+      submitLead(form);
+    });
+  });
+}
+
+function validateField(input) {
+  var v = input.value.trim();
+  var required = input.hasAttribute('required');
+  if (required && !v) return setInvalid(input, true);
+  if (v && input.type === 'email' && !validEmail(v)) return setInvalid(input, true);
+  if (v && input.name === 'zip' && !/^\d{5}(-\d{4})?$/.test(v)) return setInvalid(input, true);
+  if (v && input.name === 'phone' && v.replace(/\D/g, '').length < 7) return setInvalid(input, true);
+  return setInvalid(input, false);
+}
+
+function submitLead(form) {
+  var btn = form.querySelector('button[type="submit"]');
+  var success = form.parentElement.querySelector('.form-success') ||
+                document.getElementById(form.getAttribute('data-success'));
+  var original = btn ? btn.textContent : '';
+  if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+
+  var data = {};
+  form.querySelectorAll('input, select, textarea').forEach(function (i) {
+    if (i.name) data[i.name] = i.value.trim();
+  });
+
+  function done() {
+    if (btn) { btn.disabled = false; btn.textContent = original; }
+    form.reset();
+    if (success) {
+      success.classList.add('show');
+      success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  if (isDemoMode()) {
+    // No backend connected: simulate a successful send after a short beat.
+    setTimeout(done, 700);
+    return;
+  }
+
+  fetch(FORM_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(data)
+  }).then(function () { done(); })
+    .catch(function () { done(); });
+}
+</script>
+</body>
+</html>
