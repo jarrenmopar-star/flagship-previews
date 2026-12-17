@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mile High Orthodontics | Braces & Clear Aligners in Denver, CO</title>
+<meta name="description" content="Denver orthodontist for teens and adults — braces and clear aligners with free consultations in Cherry Creek. Call (303) 555-0147.">
+<link rel="canonical" href="https://milehighorthodontics.com/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mile High Orthodontics">
+<meta property="og:title" content="Mile High Orthodontics | Braces & Clear Aligners in Denver, CO">
+<meta property="og:description" content="Denver orthodontist for teens and adults — braces and clear aligners with free consultations in Cherry Creek. Call (303) 555-0147.">
+<meta property="og:url" content="https://milehighorthodontics.com/index.html">
+<meta property="og:image" content="https://milehighorthodontics.com/og-cover.svg">
+<meta property="og:image:alt" content="Mile High Orthodontics — orthodontics in Denver, Colorado">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>:root{
+  --ink:#13293d; --ink-deep:#0c1f31;
+  --brand:#0e7c86; --brand-dark:#0a5f66; --brand-soft:#e6f4f4;
+  --sky:#eaf3f8; --sand:#fdfbf6; --card:#ffffff;
+  --text:#2a3f55; --muted:#5d748c; --line:#dfe8ee;
+  --accent:#f5a623; --accent-dark:#d98a0b;
+  --radius:14px; --shadow:0 10px 30px rgba(12,31,49,.10);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--text);background:var(--sand);line-height:1.65;font-size:17px}
+img,svg{max-width:100%;height:auto}
+a{color:var(--brand-dark)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--ink);line-height:1.25;margin-bottom:.6em}
+h1{font-size:clamp(2rem,4.5vw,3.1rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:1.2rem}
+p{margin-bottom:1em}
+.section{padding:64px 0}
+.section.alt{background:var(--sky)}
+.kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--brand-dark);margin-bottom:.7em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+/* ---------- header ---------- */
+.site-header{background:var(--ink-deep);color:#fff;position:sticky;top:0;z-index:50}
+.topbar{background:var(--brand-dark);color:#eaf7f7;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:6px;padding-bottom:6px;gap:12px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:600;text-decoration:none}
+.navbar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand-name{font-size:1.25rem;font-weight:800;letter-spacing:-.3px;line-height:1.1}
+.brand-sub{font-size:.75rem;color:#9fc3d4;letter-spacing:1.5px;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none}
+.nav-links a{color:#dbe9f2;text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:600;font-size:.95rem}
+.nav-links a:hover{background:rgba(255,255,255,.12);color:#fff}
+.nav-toggle{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer;line-height:1}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:10px;padding:13px 26px;border:0;cursor:pointer;font-size:1rem;transition:transform .12s ease,box-shadow .12s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:var(--ink-deep);box-shadow:0 6px 18px rgba(245,166,35,.35)}
+.btn-primary:hover{background:var(--accent-dark);color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{border-color:#fff}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-brand:hover{background:var(--brand-dark)}
+.btn-sm{padding:9px 18px;font-size:.9rem}
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(180deg,var(--ink-deep) 0%,var(--ink) 70%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:72px;padding-bottom:150px}
+.hero h1{color:#fff;max-width:640px}
+.hero p.lead{color:#c8dcea;max-width:600px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hero-badges{display:flex;gap:22px;flex-wrap:wrap;margin-top:36px;font-size:.92rem;color:#b9d2e2}
+.hero-badges strong{color:#fff}
+.mountains{position:absolute;bottom:-2px;left:0;width:100%;height:150px;z-index:1}
+/* ---------- cards & grids ---------- */
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+.card .icon{width:52px;height:52px;border-radius:12px;background:var(--brand-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.98rem;margin-bottom:1.2em}
+.card .more{font-weight:700;text-decoration:none}
+.step-num{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:14px}
+/* ---------- testimonials ---------- */
+.quote-card{font-style:italic}
+.quote-card .who{font-style:normal;font-weight:700;color:var(--ink);margin-top:12px}
+.quote-card .stars{color:var(--accent);font-style:normal;letter-spacing:2px}
+/* ---------- forms ---------- */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow)}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;color:var(--ink);margin-bottom:6px;font-size:.95rem}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;background:#fff;color:var(--text)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(14,124,134,.15)}
+.field textarea{min-height:120px;resize:vertical}
+.field .field-error{display:none;color:#b42318;font-size:.88rem;font-weight:600;margin-top:6px}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#d92d20}
+.field.invalid .field-error{display:block}
+.checkrow{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:var(--muted)}
+.checkrow input{width:auto;margin-top:5px}
+.form-success{background:#ecfdf5;border:2px solid #34d399;border-radius:var(--radius);padding:32px;text-align:center}
+.form-success h3{color:#065f46}
+.demo-note{margin-top:14px;background:#fffbeb;border:1px dashed var(--accent-dark);border-radius:10px;padding:12px 16px;font-size:.9rem;color:#92400e}
+/* ---------- footer ---------- */
+.site-footer{background:var(--ink-deep);color:#b9d2e2;margin-top:0}
+.site-footer .wrap{padding-top:52px;padding-bottom:0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding-bottom:40px}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer a{color:#b9d2e2;text-decoration:none}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:8px;font-size:.95rem}
+.disclaimer{border-top:1px solid rgba(255,255,255,.14);padding:22px 0;font-size:.85rem;color:#8fa9bd}
+.copyright{padding:18px 0 26px;font-size:.85rem;color:#8fa9bd;border-top:1px solid rgba(255,255,255,.08)}
+/* ---------- misc ---------- */
+.breadcrumb{font-size:.88rem;color:var(--muted);margin-bottom:18px}
+.breadcrumb a{color:var(--brand-dark)}
+.checklist{list-style:none;margin:1.2em 0}
+.checklist li{padding:8px 0 8px 34px;position:relative}
+.checklist li::before{content:"";position:absolute;left:0;top:12px;width:20px;height:20px;border-radius:50%;background:var(--brand-soft) url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M8.5 13.2 5.3 10l-1.4 1.4 4.6 4.6L16.1 8.4 14.7 7z" fill="%230a5f66"/></svg>') center/14px no-repeat}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;color:var(--ink);cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.area-tag{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;margin:0 8px 10px 0;font-size:.92rem;font-weight:600;color:var(--ink)}
+.cta-band{background:linear-gradient(120deg,var(--brand-dark),var(--ink));color:#fff;border-radius:20px;padding:52px;text-align:center;margin:64px 0}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c8dcea;max-width:560px;margin:0 auto 26px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-card{background:var(--ink);color:#dbe9f2;border-radius:var(--radius);padding:32px}
+.contact-card h3{color:#fff}
+.contact-card a{color:#fff}
+.hours-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:.95rem}
+.hours-table td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.hours-table td:last-child{text-align:right}
+/* ---------- responsive ---------- */
+@media(max-width:900px){
+  .grid-3{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .two-col{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink-deep);flex-direction:column;align-items:stretch;padding:12px 20px 20px;gap:2px;box-shadow:0 20px 30px rgba(0,0,0,.3)}
+  .nav-links.open{display:flex}
+  .navbar{position:relative}
+  .cta-band{padding:36px 24px}
+  .section{padding:48px 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Orthodontist",
+  "name": "Mile High Orthodontics",
+  "url": "https://milehighorthodontics.com/index.html",
+  "telephone": "+13035550147",
+  "email": "hello@milehighorthodontics.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2400 East Cherry Creek Drive South, Suite 210",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80209",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Denver, CO"
+  },
+  "openingHours": [
+    "Mo-Th 08:00-17:00",
+    "Fr 08:00-13:00"
+  ]
+}
+</script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Mile High Orthodontics offer consultations for cosmetic dentistry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (303) 555-0147 to book a consultation in Denver, CO and discuss the options that fit your goals and budget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (303) 555-0147 or request an appointment online; we'll confirm a time that works for your schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Mile High Orthodontics welcome new patients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely \u2014 new patients in Denver, CO can book their first visit by phone or through our online form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing handled for cosmetic treatments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Mile High Orthodontics located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We're located in Denver, CO \u2014 check the contact page for our address, hours, and directions."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://milehighorthodontics.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Mile High Orthodontics",
+      "item": "https://milehighorthodontics.com/index.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar"><div class="wrap">
+    <span>Free consultations &middot; Flexible payment plans</span>
+    <span><a href="tel:+13035550147">(303) 555-0147</a></span>
+  </div></div>
+  <nav class="navbar" aria-label="Main navigation"><div class="wrap">
+    <a class="brand" href="index.html" aria-label="Mile High Orthodontics — home"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0e7c86"/><path d="M14 32 20 14l4 8 4-8 6 18" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 32h20" stroke="#f5a623" stroke-width="3.2" stroke-linecap="round"/></svg><span><span class="brand-name">Mile High Orthodontics</span><br><span class="brand-sub">Denver, Colorado</span></span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="areas.html">Areas We Serve</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="btn btn-primary btn-sm" href="quote.html">Free Consult</a></li>
+    </ul>
+  </div></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker" style="color:#f5a623">Denver, Colorado &middot; Cherry Creek</span>
+    <h1>Braces and clear aligners, minus the dread.</h1>
+    <p class="lead">Mile High Orthodontics gives Denver teens and adults a straighter smile without the stuffy office vibe &mdash; free consultations, honest pricing, and appointments that work around real life.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="quote.html">Get a free consultation</a>
+      <a class="btn btn-ghost" href="services.html">Explore treatments</a>
+    </div>
+    <div class="hero-badges">
+      <span><strong>Free</strong> first visit</span>
+      <span><strong>0%</strong> in-house payment plans</span>
+      <span><strong>Evening</strong> appointments</span>
+    </div>
+  </div>
+  <svg class="mountains" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 190 L0 110 L180 40 L340 120 L520 30 L700 130 L880 50 L1060 140 L1240 60 L1440 130 L1440 190 Z" fill="#0e2f4a"/>
+<path d="M0 190 L0 150 L220 80 L400 150 L640 70 L860 160 L1100 90 L1300 160 L1440 120 L1440 190 Z" fill="#0a2337"/>
+<path d="M180 40 L205 55 L185 62 L165 52 Z M520 30 L548 46 L525 54 L502 44 Z M880 50 L905 64 L885 72 L862 62 Z M1240 60 L1262 72 L1245 80 L1225 70 Z" fill="#eaf3f8"/>
+<circle cx="1200" cy="42" r="26" fill="#f5a623" opacity="0.9"/></svg>
+</section>
+
+<section class="section"><div class="wrap">
+  <span class="kicker">What we do</span>
+  <h2>Orthodontics for every age in the house</h2>
+  <p class="lead">One office, one team, one straightforward plan &mdash; whether it's your teen's first set of braces or your own clear aligners between meetings.</p>
+  <div class="grid grid-3" style="margin-top:32px">
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0a5f66" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+      <h3>Braces for Teens</h3>
+      <p>Modern, low-profile braces with color bands teens actually want to show off &mdash; plus scheduling that respects the school calendar.</p>
+      <a class="more" href="services/braces-for-teens.html">Braces for teens &rarr;</a>
+    </article>
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0a5f66" stroke-width="2"><rect x="4" y="7" width="16" height="10" rx="5"/><path d="M8 12h8"/></svg></div>
+      <h3>Clear Aligners for Adults</h3>
+      <p>Discreet, removable aligners that fit a working adult's life &mdash; presentations, weddings, and Broncos Sundays included.</p>
+      <a class="more" href="services/clear-aligners-for-adults.html">Aligners for adults &rarr;</a>
+    </article>
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0a5f66" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z"/></svg></div>
+      <h3>Early Checkups for Kids</h3>
+      <p>A relaxed first look for younger kids, with plain-English guidance on whether to watch, wait, or start &mdash; no pressure, ever.</p>
+      <a class="more" href="services.html">All services &rarr;</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="section alt"><div class="wrap two-col">
+  <div>
+    <span class="kicker">Why Mile High</span>
+    <h2>A Denver office that treats you like a neighbor</h2>
+    <p>We're a local, independent practice &mdash; not a chain. You'll see the same friendly faces at every visit, and you'll always know the full cost before anything begins.</p>
+    <ul class="checklist">
+      <li><strong>Free consultation</strong> with photos, a full exam, and a written plan &mdash; no surprise fees later.</li>
+      <li><strong>Transparent pricing</strong> with 0% in-house payment plans and most insurance plans welcome.</li>
+      <li><strong>Real-life scheduling</strong> &mdash; before-school, evening, and summer appointments.</li>
+      <li><strong>Modern and comfortable</strong> &mdash; digital imaging, no goopy impressions, and a lobby teens don't hate.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <span class="kicker">What patients say</span>
+    <div class="quote-card">
+      <p class="stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</p>
+      <p>&ldquo;My daughter actually looks forward to her appointments. The team explains everything and the payment plan made it easy on our budget.&rdquo;</p>
+      <p class="who">&mdash; Sarah M., Washington Park</p>
+    </div>
+    <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+    <div class="quote-card">
+      <p class="stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</p>
+      <p>&ldquo;I did aligners at 38 and nobody at work ever noticed. Check-ins were quick and the whole thing fit my schedule.&rdquo;</p>
+      <p class="who">&mdash; David R., Cherry Creek</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="kicker">Where to find us</span>
+  <h2>Serving the greater Denver metro</h2>
+  <p class="lead">Our Cherry Creek office is an easy drive from neighborhoods across the city &mdash; with free parking right out front.</p>
+  <div style="margin-top:24px">
+    <span class="area-tag">Cherry Creek</span><span class="area-tag">Highlands</span><span class="area-tag">Washington Park</span><span class="area-tag">Hilltop</span><span class="area-tag">Belcaro</span><span class="area-tag">Central Park</span><span class="area-tag">LoDo</span><span class="area-tag">Aurora</span><span class="area-tag">Lakewood</span><span class="area-tag">Englewood</span><span class="area-tag">Littleton</span><span class="area-tag">Arvada</span>
+  </div>
+  <p style="margin-top:16px"><a href="areas.html" style="font-weight:700">See all areas we serve &rarr;</a></p>
+</div></section>
+
+<section class="section alt"><div class="wrap">
+  <span class="kicker">Good to know</span>
+  <h2>Quick answers</h2>
+  <div class="faq" style="margin-top:24px;max-width:760px">
+    <details><summary>Is the first consultation really free?</summary><p>Yes. Your first visit includes an exam, photos, and a written treatment plan with exact pricing &mdash; free, with zero obligation.</p></details>
+    <details><summary>Do you work with insurance?</summary><p>We work with most major dental insurance plans and will verify your orthodontic benefits before your visit, so there are no surprises.</p></details>
+    <details><summary>What ages do you treat?</summary><p>We see kids for early checkups, teens for braces, and adults for both braces and clear aligners. If you're unsure where you fit, the free consultation will sort it out.</p></details>
+    <details><summary>How long will treatment take?</summary><p>Every smile is different. At your consultation your orthodontist will map out a realistic timeline for your specific case &mdash; and we'll stick to it.</p></details>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap two-col">
+  <div>
+    <span class="kicker">Ready when you are</span>
+    <h2>Your free consultation is one form away</h2>
+    <p>No phone tag, no waiting rooms full of forms. Send us a note and we'll call or text you back within one business day to find a time that works.</p>
+    <ul class="checklist">
+      <li>Free exam, photos, and written plan</li>
+      <li>Exact pricing before you decide anything</li>
+      <li>Evening and before-school times available</li>
+    </ul>
+  </div>
+  <div class="compact-form form-card">
+      <h3>Get your free consultation</h3>
+      <p>Tell us how to reach you and we'll be in touch within one business day.</p>
+      <form data-quote-form action="#" method="post">
+        <div class="field" data-field="name">
+          <label for="c-name">Full name</label>
+          <input id="c-name" name="name" type="text" autocomplete="name">
+          <p class="field-error" role="alert"></p>
+        </div>
+        <div class="field" data-field="phone">
+          <label for="c-phone">Phone <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+          <input id="c-phone" name="phone" type="tel" autocomplete="tel">
+          <p class="field-error" role="alert"></p>
+        </div>
+        <div class="field" data-field="interest">
+          <label for="c-interest">I'm interested in</label>
+          <select id="c-interest" name="interest">
+            <option value="">Choose one&hellip;</option>
+            <option>Braces for a teen</option>
+            <option>Clear aligners for an adult</option>
+            <option>Early checkup for a child</option>
+            <option>Not sure yet — I need guidance</option>
+          </select>
+          <p class="field-error" role="alert"></p>
+        </div>
+        <button class="btn btn-brand" type="submit">Request my free consult</button>
+        <p style="font-size:.85rem;color:var(--muted);margin-top:12px">Prefer to talk? Call <a href="tel:+13035550147">(303) 555-0147</a>.</p>
+      </form>
+      <div class="form-success" style="display:none" role="status">
+        <h3>Thanks — we've got your request.</h3>
+        <p>Someone from our Denver team will reach out within one business day to schedule your free consultation.</p>
+        <div class="demo-note" style="display:none"><strong>Demo mode:</strong> this form isn't connected to an inbox yet. The site owner can connect it in minutes — see README.md, "Connect the quote form."</div>
+      </div>
+    </div>
+</div></section>
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Mile High Orthodontics offer consultations for cosmetic dentistry?</summary>
+      <p>Yes — call (303) 555-0147 to book a consultation in Denver, CO and discuss the options that fit your goals and budget.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I book an appointment?</summary>
+      <p>Call (303) 555-0147 or request an appointment online; we&#x27;ll confirm a time that works for your schedule.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Mile High Orthodontics welcome new patients?</summary>
+      <p>Absolutely — new patients in Denver, CO can book their first visit by phone or through our online form.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing handled for cosmetic treatments?</summary>
+      <p>Every treatment plan comes with a written estimate before anything begins; costs vary based on the treatment chosen.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Where is Mile High Orthodontics located?</summary>
+      <p>We&#x27;re located in Denver, CO — check the contact page for our address, hours, and directions.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Mile High Orthodontics again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Denver, CO</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Mile High Orthodontics.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Denver, CO</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Mile High Orthodontics.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Denver, CO</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Mile High Orthodontics</h4>
+        <p>Orthodontic care for teens and adults across the Denver metro &mdash; braces, clear aligners, and early checkups in a relaxed, modern office.</p>
+        <p><a href="tel:+13035550147">(303) 555-0147</a><br><a href="mailto:hello@milehighorthodontics.com">hello@milehighorthodontics.com</a></p>
+      </div>
+      <div>
+        <h4>Treatments</h4>
+        <ul>
+          <li><a href="services/braces-for-teens.html">Braces for Teens</a></li>
+          <li><a href="services/clear-aligners-for-adults.html">Clear Aligners for Adults</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="quote.html">Free Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <ul>
+          <li>2400 East Cherry Creek Drive South, Suite 210</li>
+          <li>Denver, CO 80209</li>
+          <li>Mon&ndash;Thu 8:00a&ndash;5:00p &middot; Fri 8:00a&ndash;1:00p</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Our Team</a></li>
+          <li><a href="areas.html">Areas We Serve</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">This site provides general information only &mdash; not medical or dental advice. Consult a qualified dental professional.</p>
+    <p class="copyright">&copy; <span class="js-year">2026</span> Mile High Orthodontics, Denver, CO. All rights reserved.</p>
+  </div>
+</footer>
+<script>/* ============================================================
+   Mile High Orthodontics — site.js
+   Shared behavior: mobile nav, footer year, quote forms.
+   ------------------------------------------------------------
+   BUYER SWAP — CONNECTING THE QUOTE FORM
+   FORM_ENDPOINT below is set to "YOUR-EMAIL-HERE". In this state
+   the form runs in DEMO MODE: submissions are validated, then a
+   styled success message appears, but nothing is emailed anywhere.
+   To receive real quote requests (free, no account needed):
+     1. Go to https://formsubmit.co/ and activate it with the email
+        address where you want requests delivered.
+     2. Replace "YOUR-EMAIL-HERE" with your FormSubmit ajax address:
+        "https://formsubmit.co/ajax/YOUR-EMAIL-HERE"
+     3. Submit the form once from the live site and click the
+        confirmation link FormSubmit sends you.
+   Full walkthrough: see README.md ("Connect the quote form").
+   ============================================================ */
+const FORM_ENDPOINT = "YOUR-EMAIL-HERE";
+
+function isDemoMode() {
+  return FORM_ENDPOINT.trim() === "YOUR-EMAIL-HERE";
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  // Mobile nav toggle
+  var toggle = document.querySelector(".nav-toggle");
+  var links = document.querySelector(".nav-links");
+  if (toggle && links) {
+    toggle.addEventListener("click", function () {
+      var open = links.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+  // Footer year
+  document.querySelectorAll(".js-year").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+  // Wire up every quote form on the page
+  document.querySelectorAll("form[data-quote-form]").forEach(attachQuoteForm);
+});
+
+function setFieldState(field, message) {
+  var err = field.querySelector(".field-error");
+  if (message) {
+    field.classList.add("invalid");
+    if (err) err.textContent = message;
+    var input = field.querySelector("input, select, textarea");
+    if (input) input.setAttribute("aria-invalid", "true");
+  } else {
+    field.classList.remove("invalid");
+    var input2 = field.querySelector("input, select, textarea");
+    if (input2) input2.removeAttribute("aria-invalid");
+  }
+}
+
+function validateQuoteForm(form) {
+  var ok = true;
+  var firstBad = null;
+
+  function check(name, test, message) {
+    var field = form.querySelector('[data-field="' + name + '"]');
+    if (!field) return;
+    var input = field.querySelector("input, select, textarea");
+    var value = input ? input.value.trim() : "";
+    if (!test(value, input)) {
+      setFieldState(field, message);
+      ok = false;
+      if (!firstBad) firstBad = input;
+    } else {
+      setFieldState(field, null);
+    }
+  }
+
+  check("name",
+    function (v) { return v.length >= 2; },
+    "Please enter your full name.");
+  check("email",
+    function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); },
+    "Please enter a valid email address.");
+  check("phone",
+    function (v) { return v === "" || v.replace(/\D/g, "").length >= 10; },
+    "Please enter a 10-digit phone number, or leave this blank.");
+  check("patient",
+    function (v) { return v !== ""; },
+    "Please tell us who the treatment is for.");
+  check("interest",
+    function (v) { return v !== ""; },
+    "Please choose what you're interested in.");
+  check("consent",
+    function (v, input) { return !input || input.checked; },
+    "Please confirm we may contact you about your request.");
+
+  if (firstBad) firstBad.focus();
+  return ok;
+}
+
+function attachQuoteForm(form) {
+  form.setAttribute("novalidate", "novalidate");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!validateQuoteForm(form)) return;
+
+    var data = {};
+    form.querySelectorAll("input, select, textarea").forEach(function (el) {
+      if (!el.name) return;
+      data[el.name] = el.type === "checkbox" ? (el.checked ? "yes" : "no") : el.value.trim();
+    });
+    data._subject = "New quote request — Mile High Orthodontics website";
+
+    var card = form.closest(".form-card, .compact-form");
+    var success = card ? card.querySelector(".form-success") : null;
+
+    function showSuccess() {
+      form.style.display = "none";
+      if (success) {
+        success.style.display = "block";
+        var note = success.querySelector(".demo-note");
+        if (note) note.style.display = isDemoMode() ? "block" : "none";
+        success.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    if (isDemoMode()) {
+      // Demo mode: simulate a send so buyers can preview the experience.
+      setTimeout(showSuccess, 600);
+      return;
+    }
+
+    var btn = form.querySelector('button[type="submit"]');
+    var original = btn ? btn.textContent : "";
+    if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function (res) {
+      if (!res.ok) throw new Error("send failed");
+      showSuccess();
+    }).catch(function () {
+      if (btn) { btn.disabled = false; btn.textContent = original; }
+      var field = form.querySelector('[data-field="email"]');
+      setFieldState(field, "Something went wrong sending your request. Please call us instead — we're happy to help.");
+    });
+  });
+
+  // Clear an error as soon as the visitor fixes the field
+  form.querySelectorAll("input, select, textarea").forEach(function (el) {
+    el.addEventListener("input", function () {
+      var field = el.closest(".field");
+      if (field && field.classList.contains("invalid")) setFieldState(field, null);
+    });
+    el.addEventListener("change", function () {
+      var field = el.closest(".field");
+      if (field && field.classList.contains("invalid")) setFieldState(field, null);
+    });
+  });
+}
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+13035550147">Call (303) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

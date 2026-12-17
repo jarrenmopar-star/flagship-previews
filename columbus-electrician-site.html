@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Buckeye Bright Electric provides trusted residential electrical services in Columbus, OH — panel upgrades, EV chargers, repairs. Upfront pricing, same-day appointments.">
+  <title>Electrician in Columbus, OH | Panel Upgrades & EV Chargers | Buckeye Bright Electric</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://buckeyebrightelectric.com/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Buckeye Bright Electric">
+  <meta property="og:title" content="Electrician in Columbus, OH | Panel Upgrades & EV Chargers | Buckeye Bright Electric">
+  <meta property="og:description" content="Buckeye Bright Electric provides trusted residential electrical services in Columbus, OH — panel upgrades, EV chargers, repairs. Upfront pricing, same-day appointments.">
+  <meta property="og:url" content="https://buckeyebrightelectric.com/index.html">
+  <style>/* ==========================================================================
+   Buckeye Bright Electric — shared stylesheet
+   Palette: terracotta #d97706 · warm slate #22303f · cream #fbf8f0
+   Contrast notes (WCAG AA): body text #22303f on #fbf8f0 = 10.69:1 (AAA).
+   Brand terracotta #d97706 on cream = 4.14:1, so it is used ONLY for large
+   headings (>=24px), decorative shapes, and gradients. All small text and
+   button surfaces use the darkened terracotta #b45309 (5.37:1 on cream).
+   No external requests: system font stack, inline SVG only.
+   ========================================================================== */
+
+:root {
+  --brand: #d97706;
+  --brand-btn: #b45309;
+  --brand-deep: #92400e;
+  --slate: #22303f;
+  --slate-deep: #16212f;
+  --ink: #1a2432;
+  --cream: #fbf8f0;
+  --cream-deep: #f5efe1;
+  --line: #e8ddc6;
+  --gold: #fbbf24;
+  --success: #1e7a46;
+  --error: #b3261e;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(47, 58, 68, 0.10);
+  --shadow-sm: 0 4px 14px rgba(47, 58, 68, 0.08);
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-display: Georgia, "Times New Roman", "Noto Serif", serif;
+  --max-w: 1140px;
+}
+
+/* Reset & base ---------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--slate);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--slate-deep);
+  line-height: 1.2;
+  margin: 0 0 0.6em;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
+h3 { font-size: 1.3rem; }
+
+p { margin: 0 0 1em; }
+
+a { color: var(--brand-btn); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--brand-deep); }
+
+.container { width: min(var(--max-w), 92%); margin-inline: auto; }
+
+.section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.section-alt { background: var(--cream-deep); }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-btn);
+  margin-bottom: 0.7rem;
+}
+
+.section-head { max-width: 720px; margin-bottom: 2.5rem; }
+.section-head.center { margin-inline: auto; text-align: center; }
+.section-head p.lead { font-size: 1.15rem; color: #4a5560; }
+
+.lead { font-size: 1.18rem; }
+
+/* Skip link -------------------------------------------------------------- */
+.skip-link {
+  position: absolute; left: -9999px; top: 0;
+  background: var(--slate-deep); color: var(--cream);
+  padding: 0.7rem 1.2rem; z-index: 200; border-radius: 0 0 8px 0;
+}
+.skip-link:focus { left: 0; }
+
+/* Header ------------------------------------------------------------------ */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(250, 245, 236, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex; align-items: center; gap: 1.5rem;
+  padding: 0.8rem 0;
+}
+
+.logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+.logo svg { width: 40px; height: 40px; flex: none; }
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 1.35rem; font-weight: 700; color: var(--slate-deep);
+  line-height: 1.05; white-space: nowrap;
+}
+.logo-text small {
+  display: block; font-family: var(--font-body);
+  font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--brand-btn);
+}
+
+.main-nav { display: flex; align-items: center; gap: 0.25rem; margin-left: auto; }
+.main-nav a {
+  color: var(--slate); text-decoration: none; font-weight: 600; font-size: 0.98rem;
+  padding: 0.55rem 0.8rem; border-radius: 8px; white-space: nowrap;
+}
+.main-nav a:hover { background: var(--cream-deep); color: var(--brand-deep); }
+.main-nav a[aria-current="page"] { color: var(--brand-btn); background: #f7ecdb; }
+.nav-quote {
+  background: var(--brand-btn); color: var(--cream) !important;
+  border-radius: 999px; padding: 0.6rem 1.15rem !important;
+}
+.nav-quote:hover { background: var(--brand-deep) !important; color: #fff !important; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+  font-weight: 700; font-size: 1rem; line-height: 1;
+  padding: 0.95rem 1.6rem; border-radius: 999px;
+  border: 2px solid transparent; cursor: pointer; text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn-primary {
+  background: var(--brand-btn); color: var(--cream);
+  box-shadow: 0 6px 18px rgba(168, 72, 21, 0.35);
+}
+.btn-primary:hover { background: var(--brand-deep); color: #fff; transform: translateY(-2px); }
+.btn-outline {
+  background: transparent; color: var(--cream); border-color: rgba(250,245,236,0.75);
+}
+.btn-outline:hover { background: rgba(250,245,236,0.14); color: #fff; }
+.btn-outline-dark { color: var(--brand-btn); border-color: var(--brand-btn); background: transparent; }
+.btn-outline-dark:hover { background: var(--brand-btn); color: var(--cream); }
+.btn-phone {
+  background: var(--slate); color: var(--cream);
+  padding: 0.75rem 1.25rem; font-size: 0.95rem; white-space: nowrap;
+}
+.btn-phone:hover { background: var(--slate-deep); color: #fff; }
+.btn-lg { padding: 1.1rem 2.1rem; font-size: 1.1rem; }
+
+.nav-toggle {
+  display: none; margin-left: auto;
+  background: none; border: 2px solid var(--line); border-radius: 10px;
+  padding: 0.55rem 0.65rem; cursor: pointer; color: var(--slate);
+}
+.nav-toggle svg { width: 24px; height: 24px; }
+
+/* Hero -------------------------------------------------------------------- */
+.hero {
+  position: relative; overflow: hidden;
+  color: var(--cream);
+  background:
+    radial-gradient(1100px 480px at 82% -8%, rgba(232, 163, 61, 0.55), transparent 60%),
+    linear-gradient(160deg, #d4691f 0%, var(--brand) 34%, #92400e 68%, var(--slate-deep) 118%);
+}
+.hero-inner {
+  position: relative; z-index: 2;
+  padding: clamp(3.5rem, 9vw, 6.5rem) 0 clamp(3rem, 7vw, 5rem);
+  max-width: 760px;
+}
+.hero h1 { color: #fff; margin-bottom: 0.5rem; text-wrap: balance; }
+.hero .tagline {
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.18em;
+  text-transform: uppercase; color: #ffe3c2; margin-bottom: 1rem;
+}
+.hero .hero-sub { font-size: 1.2rem; color: #fdeede; max-width: 620px; margin-bottom: 1.8rem; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 2.2rem; }
+
+.hero-badges { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 0; padding: 0; }
+.hero-badges li {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: rgba(34, 43, 51, 0.45);
+  border: 1px solid rgba(250, 245, 236, 0.35);
+  color: #fff; font-size: 0.88rem; font-weight: 600;
+  padding: 0.5rem 0.95rem; border-radius: 999px;
+}
+.hero-badges svg { width: 16px; height: 16px; color: var(--gold); }
+
+.hero-art { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hero-art svg { width: 100%; height: 100%; }
+
+/* Trust strip ------------------------------------------------------------- */
+.trust-strip { background: var(--slate-deep); color: var(--cream); }
+.trust-strip .container {
+  display: flex; flex-wrap: wrap; gap: 1rem 2.5rem;
+  align-items: center; justify-content: center;
+  padding-top: 1.1rem; padding-bottom: 1.1rem;
+}
+.trust-item { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; font-size: 0.98rem; }
+.trust-item svg { width: 20px; height: 20px; color: var(--gold); flex: none; }
+.trust-item a { color: var(--cream); }
+
+/* Cards ------------------------------------------------------------------- */
+.grid { display: grid; gap: 1.4rem; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.card {
+  background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 1.8rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.card h3 { margin-bottom: 0.5rem; }
+.card h3 a { color: var(--slate-deep); text-decoration: none; }
+.card h3 a:hover { color: var(--brand-btn); }
+.card p { color: #4a5560; margin-bottom: 1rem; }
+.card .card-link { font-weight: 700; }
+
+.icon-tile {
+  width: 56px; height: 56px; border-radius: 16px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: linear-gradient(140deg, var(--brand), var(--brand-deep));
+  color: #fff; margin-bottom: 1.1rem;
+  box-shadow: 0 6px 16px rgba(194, 87, 27, 0.35);
+}
+.icon-tile svg { width: 28px; height: 28px; }
+
+/* Testimonials ------------------------------------------------------------- */
+.testimonial { display: flex; flex-direction: column; }
+.stars { display: flex; gap: 0.15rem; margin-bottom: 0.9rem; color: var(--gold); }
+.stars svg { width: 18px; height: 18px; }
+.testimonial blockquote { margin: 0 0 1.2rem; font-size: 1.05rem; color: var(--slate); flex: 1; }
+.testimonial footer { display: flex; align-items: center; gap: 0.8rem; }
+.avatar {
+  width: 46px; height: 46px; border-radius: 50%; flex: none;
+  background: linear-gradient(140deg, var(--slate), var(--brand-btn));
+  color: var(--cream); display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 1.05rem;
+}
+.testimonial .who strong { display: block; color: var(--slate-deep); }
+.testimonial .who span { font-size: 0.9rem; color: #6b7683; }
+
+/* FAQ ---------------------------------------------------------------------- */
+.faq-list { max-width: 800px; margin: 0 auto; display: grid; gap: 0.8rem; }
+.faq-item {
+  background: #fff; border: 1px solid var(--line);
+  border-radius: 12px; overflow: hidden;
+}
+.faq-item summary {
+  list-style: none; cursor: pointer;
+  padding: 1.15rem 1.4rem; font-weight: 700; color: var(--slate-deep);
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary .faq-icon { flex: none; width: 22px; height: 22px; color: var(--brand-btn); transition: transform 0.2s ease; }
+.faq-item[open] summary .faq-icon { transform: rotate(45deg); }
+.faq-item .faq-answer { padding: 0 1.4rem 1.3rem; color: #4a5560; }
+
+/* Areas --------------------------------------------------------------------- */
+.area-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.area-chip {
+  display: flex; align-items: center; gap: 0.7rem;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  padding: 1rem 1.1rem; text-decoration: none; color: var(--slate-deep);
+  font-weight: 700; box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.area-chip:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: var(--brand-deep); }
+.area-chip svg { width: 22px; height: 22px; color: var(--brand-btn); flex: none; }
+.area-card p { color: #4a5560; }
+.area-card h3 { display: flex; align-items: center; gap: 0.6rem; }
+.area-card h3 svg { width: 24px; height: 24px; color: var(--brand-btn); }
+
+/* Steps / process ------------------------------------------------------------ */
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.step {
+  position: relative; background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 1.6rem 1.4rem 1.4rem; box-shadow: var(--shadow-sm);
+}
+.step::before {
+  counter-increment: step; content: counter(step);
+  position: absolute; top: -18px; left: 1.2rem;
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--brand-btn); color: var(--cream);
+  font-weight: 800; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 12px rgba(168, 72, 21, 0.4);
+}
+.step h3 { font-size: 1.12rem; margin-top: 0.4rem; }
+.step p { color: #4a5560; font-size: 0.98rem; margin: 0; }
+
+/* Checklist ------------------------------------------------------------------ */
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.checklist li { display: flex; gap: 0.75rem; align-items: flex-start; }
+.checklist svg { width: 22px; height: 22px; flex: none; color: var(--brand-btn); margin-top: 0.2rem; }
+
+/* Two-column split ------------------------------------------------------------ */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.split .media-card {
+  background: linear-gradient(150deg, var(--slate), var(--brand-deep));
+  border-radius: var(--radius); padding: 2.5rem; color: var(--cream);
+  box-shadow: var(--shadow); position: relative; overflow: hidden;
+}
+.split .media-card h3 { color: #fff; }
+.split .media-card p { color: #f3e6d4; }
+.media-card .big-stat { font-family: var(--font-display); font-size: 3rem; color: var(--gold); font-weight: 700; line-height: 1; }
+
+/* CTA band --------------------------------------------------------------------- */
+.cta-band {
+  position: relative; overflow: hidden;
+  background: linear-gradient(140deg, var(--brand-deep), var(--brand) 55%, #d4691f);
+  color: var(--cream); text-align: center;
+}
+.cta-band .container { position: relative; z-index: 2; padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.cta-band h2 { color: #fff; margin-bottom: 0.5rem; }
+.cta-band p { color: #fdeede; font-size: 1.15rem; max-width: 640px; margin: 0 auto 1.8rem; }
+.cta-band .hero-ctas { justify-content: center; margin-bottom: 0; }
+.cta-band .deco { position: absolute; inset: 0; z-index: 1; opacity: 0.25; }
+.cta-band .deco svg { width: 100%; height: 100%; }
+
+/* Forms ------------------------------------------------------------------------ */
+.form-section { background: var(--slate-deep); color: var(--cream); }
+.form-section h2 { color: #fff; }
+.form-section .section-head p { color: #cfd6dd; }
+.form-wrap {
+  background: var(--cream); border-radius: 18px; padding: clamp(1.5rem, 4vw, 2.8rem);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  color: var(--slate);
+}
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.field { display: flex; flex-direction: column; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 700; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--slate-deep); }
+.field label .req { color: var(--brand-btn); }
+.field input, .field select, .field textarea {
+  font: inherit; color: var(--ink);
+  border: 2px solid var(--line); border-radius: 10px;
+  padding: 0.8rem 1rem; background: #fff; width: 100%;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.field textarea { min-height: 120px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--brand-btn);
+  box-shadow: 0 0 0 3px rgba(194, 87, 27, 0.18);
+}
+.field input[aria-invalid="true"], .field select[aria-invalid="true"] { border-color: var(--error); }
+.field-error {
+  display: none; font-size: 0.86rem; color: var(--error);
+  font-weight: 600; margin-top: 0.35rem;
+}
+.field-error.visible { display: block; }
+.form-note { font-size: 0.9rem; color: #6b7683; margin-top: 1rem; }
+.form-note a { color: var(--brand-btn); }
+
+.form-success {
+  display: none; text-align: center; padding: 2.5rem 1.5rem;
+}
+.form-success.visible { display: block; }
+.form-success .success-icon {
+  width: 76px; height: 76px; margin: 0 auto 1.2rem; border-radius: 50%;
+  background: linear-gradient(140deg, var(--brand), var(--brand-deep));
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  box-shadow: 0 10px 26px rgba(194, 87, 27, 0.4);
+}
+.form-success .success-icon svg { width: 38px; height: 38px; }
+.form-success h3 { font-size: 1.6rem; }
+.form-success p { color: #4a5560; max-width: 520px; margin: 0 auto 1rem; }
+.demo-pill {
+  display: inline-block; font-size: 0.78rem; font-weight: 800;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  background: #f7ecdb; color: var(--brand-btn);
+  border: 1px dashed var(--brand-btn);
+  padding: 0.35rem 0.9rem; border-radius: 999px; margin-bottom: 1rem;
+}
+
+/* Contact sidebar --------------------------------------------------------------- */
+.contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.2rem; }
+.contact-list li { display: flex; gap: 1rem; align-items: flex-start; }
+.contact-list .icon-tile { margin: 0; width: 48px; height: 48px; border-radius: 12px; flex: none; }
+.contact-list .icon-tile svg { width: 24px; height: 24px; }
+.contact-list strong { display: block; color: var(--slate-deep); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.contact-list a, .contact-list span.val { font-size: 1.08rem; font-weight: 600; color: var(--slate); text-decoration: none; }
+.contact-list a:hover { color: var(--brand-btn); }
+
+/* Page hero (interior) ------------------------------------------------------------ */
+.page-hero {
+  background: linear-gradient(160deg, var(--slate) 0%, var(--slate-deep) 70%);
+  color: var(--cream); position: relative; overflow: hidden;
+}
+.page-hero .container { position: relative; z-index: 2; padding-top: 3.2rem; padding-bottom: 3.2rem; max-width: 820px; }
+.page-hero h1 { color: #fff; }
+.page-hero p { color: #d9dee4; font-size: 1.15rem; max-width: 640px; }
+.page-hero .deco { position: absolute; inset: 0; opacity: 0.18; }
+.page-hero .deco svg { width: 100%; height: 100%; }
+.breadcrumb { font-size: 0.88rem; margin-bottom: 1rem; color: #aeb7c0; }
+.breadcrumb a { color: var(--cream); }
+
+/* Footer --------------------------------------------------------------------------- */
+.site-footer { background: var(--slate-deep); color: #c9d1d8; }
+.footer-grid {
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 2rem;
+  padding: 3.5rem 0 2.5rem;
+}
+.site-footer h3, .site-footer h4 { color: #fff; font-family: var(--font-body); font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1rem; }
+.footer-brand p { font-size: 0.95rem; }
+.footer-brand .logo-text { color: #fff; }
+.footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+.footer-links a { color: #c9d1d8; text-decoration: none; font-size: 0.96rem; }
+.footer-links a:hover { color: var(--gold); }
+.footer-contact { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; font-size: 0.96rem; }
+.footer-contact a { color: #fff; text-decoration: none; font-weight: 600; }
+.footer-contact a:hover { color: var(--gold); }
+.footer-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; list-style: none; padding: 0; }
+.footer-badges li {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+  border: 1px solid rgba(250,245,236,0.3); border-radius: 999px;
+  padding: 0.35rem 0.8rem; color: var(--cream);
+}
+.footer-bottom {
+  border-top: 1px solid rgba(250,245,236,0.14);
+  padding: 1.2rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem;
+  align-items: center; justify-content: space-between; font-size: 0.88rem; color: #9aa4ad;
+}
+
+/* Emergency ribbon ------------------------------------------------------------------- */
+.ribbon {
+  background: var(--brand-btn); color: #fff; text-align: center;
+  font-weight: 700; padding: 0.65rem 1rem; font-size: 0.98rem;
+}
+.ribbon a { color: #fff; }
+
+/* Utility ------------------------------------------------------------------------------ */
+.text-center { text-align: center; }
+.mt-2 { margin-top: 2rem; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Responsive ----------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .area-grid { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); gap: 1.6rem 1.2rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle { display: inline-flex; }
+  .main-nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    background: var(--cream); flex-direction: column; align-items: stretch;
+    padding: 0.8rem 4%; border-bottom: 1px solid var(--line);
+    box-shadow: 0 18px 30px rgba(47, 58, 68, 0.15); margin: 0;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 0.8rem 0.9rem; }
+  .header-inner .btn-phone { display: none; }
+  .header-inner { position: relative; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  body { font-size: 1rem; }
+  .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+  .area-grid { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .hero-ctas .btn { width: 100%; }
+  .logo-text { font-size: 1.15rem; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .cta-band .hero-ctas .btn { width: 100%; }
+}
+
+/* Electrician-site extras ------------------------------------------------- */
+.mt-1 { margin-top: 1rem; }
+.fine-note {
+  max-width: 720px; margin: 2rem auto 0; font-size: 0.9rem; color: #5b6673;
+  border-left: 3px solid var(--gold); padding-left: 1rem;
+}
+.check-list { list-style: none; margin: 0; padding: 0; }
+.check-list li {
+  position: relative; padding-left: 1.9rem; margin-bottom: 0.7rem;
+}
+.check-list li::before {
+  content: ""; position: absolute; left: 0; top: 0.32rem;
+  width: 1.1rem; height: 0.6rem;
+  border-left: 3px solid var(--brand-btn); border-bottom: 3px solid var(--brand-btn);
+  transform: rotate(-45deg); border-radius: 1px;
+}
+.cta-card { background: var(--slate-deep); color: var(--cream); border: none; }
+.cta-card h3 { color: #fff; }
+.cta-card p { color: #d8dee6; }
+.split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Buckeye Bright Electric",
+  "description": "Residential electrician serving Columbus, OH: panel upgrades, EV charger installation, troubleshooting, lighting, surge protection.",
+  "telephone": "+1-614-555-0142",
+  "email": "hello@buckeyebrightelectric.com",
+  "url": "https://buckeyebrightelectric.com/",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1876 W Henderson Rd",
+    "addressLocality": "Columbus",
+    "addressRegion": "OH",
+    "postalCode": "43220",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Columbus, OH"
+    },
+    {
+      "@type": "City",
+      "name": "Dublin, OH"
+    },
+    {
+      "@type": "City",
+      "name": "Westerville, OH"
+    },
+    {
+      "@type": "City",
+      "name": "Grove City, OH"
+    },
+    {
+      "@type": "City",
+      "name": "Reynoldsburg, OH"
+    },
+    {
+      "@type": "City",
+      "name": "Hilliard, OH"
+    },
+    {
+      "@type": "City",
+      "name": "Upper Arlington, OH"
+    },
+    {
+      "@type": "City",
+      "name": "Worthington, OH"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "14:00"
+    }
+  ]
+}
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment with Buckeye Bright Electric in Columbus, OH?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Just give us a call at (614) 555-0142 or fill out the online form on our site, and we'll set up a convenient time for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Buckeye Bright Electric charge for electrical services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our pricing is transparent and we discuss rates before any work starts; the final cost can vary depending on the job details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas does Buckeye Bright Electric serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide electrical services throughout Columbus, OH and the surrounding neighborhoods."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can I expect a response from Buckeye Bright Electric after I reach out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We respond promptly, usually within the same business day; exact times can vary."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Buckeye Bright Electric offer free estimates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we provide no\u2011cost estimates to help you understand the work required; the estimate amount can vary with the project scope."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://buckeyebrightelectric.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Electrician in Columbus, OH",
+      "item": "https://buckeyebrightelectric.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://buckeyebrightelectric.com/favicon.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="ribbon">
+    Fast, Friendly Electrical Help in Columbus &mdash; Call now: <a href="tel:+16145550142">(614) 555-0142</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Buckeye Bright Electric &mdash; home">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="10" fill="#f5a623"/><path d="M26 10L14 28h8l-2 10 12-18h-8z" fill="#1f2a3d"/></svg>
+        <span class="logo-text">Buckeye Bright Electric<small>Columbus, OH</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="services.html">Services</a>
+        <a href="panel-upgrades.html">Panel Upgrades</a>
+        <a href="ev-charger-installation.html">EV Chargers</a>
+        <a href="areas.html">Areas</a>
+        <a href="about.html">About</a>
+        <a href="quote.html" class="nav-quote">Get a Quote</a>      </nav>
+      <a href="tel:+16145550142" class="btn btn-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        (614) 555-0142
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+          <g stroke="#fbf8f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.25">
+            <path d="M980 80l-90 150h55l-18 110 115-170h-55z"/>
+            <path d="M180 150l-50 85h30l-10 62 65-97h-30z"/>
+          </g>
+          <circle cx="1000" cy="160" r="105" fill="#f5a623" opacity="0.28"/>
+          <circle cx="1000" cy="160" r="68" fill="#fbf8f0" opacity="0.20"/>
+          <path d="M0 470 Q 300 370 600 450 T 1200 420 V600 H0 Z" fill="#b45309" opacity="0.30"/>
+          <path d="M0 520 Q 350 430 700 505 T 1200 485 V600 H0 Z" fill="#16212f" opacity="0.45"/>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="hero-inner">
+          <p class="tagline">Bright Ideas. Safe Homes. Fair Prices.</p>
+          <h1>Your Local Electrician in Columbus, Ohio</h1>
+          <p class="hero-sub">From panel upgrades to EV chargers, Buckeye Bright Electric keeps Columbus homes powered safely &mdash; with upfront pricing and same-day appointments.</p>
+          <div class="hero-ctas">
+            <a href="quote.html" class="btn btn-primary btn-lg">Get a Free Quote</a>
+            <a href="tel:+16145550142" class="btn btn-outline btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+              (614) 555-0142
+            </a>
+          </div>
+          <ul class="hero-badges">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Upfront Flat-Rate Pricing</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Same-Day Appointments</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Satisfaction Guarantee</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container">
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Mon&ndash;Fri 8am&ndash;6pm, Sat 9am&ndash;2pm</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>Fast Response for Urgent Issues</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Serving Greater Columbus</span>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">What We Do</span>
+          <h2 id="services-heading">Full-Service Electrical Work for Columbus Homes</h2>
+          <p class="lead">One local team for everything behind your outlets &mdash; repairs, upgrades, and installs done neatly and priced before we start.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 7h4M10 11h4M10 15h4"/></svg></span>
+            <h3><a href="panel-upgrades.html">Panel Upgrades</a></h3>
+            <p>Outdated panels struggle with modern loads. We install safe, properly sized 200-amp panels for Columbus homes.</p>
+            <a class="card-link" href="panel-upgrades.html">Panel upgrade details</a>
+          </article>
+          <article class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7V3M15 7V3M7 7h10v5a5 5 0 0 1-10 0zM12 17v4"/></svg></span>
+            <h3><a href="ev-charger-installation.html">EV Charger Installation</a></h3>
+            <p>Charge overnight in your own garage. We install Level 2 home EV chargers sized for your panel and your car.</p>
+            <a class="card-link" href="ev-charger-installation.html">EV charger details</a>
+          </article>
+          <article class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3z"/></svg></span>
+            <h3><a href="services.html#troubleshooting">Troubleshooting &amp; Repairs</a></h3>
+            <p>Flickering lights, dead outlets, mystery breakers &mdash; we track down the problem and fix it right the first time.</p>
+            <a class="card-link" href="services.html#troubleshooting">Learn more</a>
+          </article>
+          <article class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v4l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 16l-5-9V3M8 21h8"/></svg></span>
+            <h3><a href="services.html#lighting">Lighting &amp; Ceiling Fans</a></h3>
+            <p>Recessed lighting, new fixtures, and ceiling fans installed neatly, with tidy workmanship throughout.</p>
+            <a class="card-link" href="services.html#lighting">Learn more</a>
+          </article>
+          <article class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4 8l4-4 4 4M4 16l4 4 4-4M18 5l3 3-3 3M18 13l3 3-3 3"/></svg></span>
+            <h3><a href="services.html#surge">Whole-Home Surge Protection</a></h3>
+            <p>Ohio storms and power surges can fry electronics. A panel-mounted protector guards your whole home.</p>
+            <a class="card-link" href="services.html#surge">Learn more</a>
+          </article>
+          <article class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span>
+            <h3><a href="services.html#outlets">Outlet &amp; Switch Upgrades</a></h3>
+            <p>GFCI outlets, dimmers, and USB combos brought up to modern standards &mdash; neat, safe, and up to date.</p>
+            <a class="card-link" href="services.html#outlets">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="why-heading">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Why Buckeye Bright</span>
+          <h2 id="why-heading">Columbus Neighbors for Everything Electrical</h2>
+          <p>Columbus homes are a mix of eras &mdash; century-old brick in German Village, bungalows in Clintonville, and new builds stretching toward Dublin. We know the wiring each era hides, and we know what Ohio winters ask of a home: space heaters, block-heater plugs, and a panel that can handle it all.</p>
+          <p>We keep things simple: a free quote, a firm price before work starts, shoe covers at the door, and a walkthrough when we&rsquo;re done. No mystery line items, no upsell script &mdash; just the work your home actually needs.</p>
+          <a href="about.html" class="btn btn-outline-dark mt-2">Our Story</a>
+        </div>
+        <div class="media-card" aria-label="Service highlights">
+          <span style="font-size:2.6rem;line-height:1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></span>
+          <p class="big-stat">24/7</p>
+          <h3>Urgent issues get priority</h3>
+          <p>Sparking outlets, burning smells, or a panel that&rsquo;s tripping constantly can&rsquo;t wait. We keep same-day slots open every day so electrical emergencies in the Columbus area get handled fast &mdash; call before you touch anything.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="areas-heading">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Service Areas</span>
+          <h2 id="areas-heading">Proudly Serving Columbus &amp; Surrounding Suburbs</h2>
+          <p class="lead">Local appointments across the metro &mdash; from the Short North to the outer suburbs.</p>
+        </div>
+        <div class="area-grid">
+          <a class="area-chip" href="areas.html#columbus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Columbus</a>
+          <a class="area-chip" href="areas.html#dublin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Dublin</a>
+          <a class="area-chip" href="areas.html#westerville"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Westerville</a>
+          <a class="area-chip" href="areas.html#grove-city"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Grove City</a>
+          <a class="area-chip" href="areas.html#reynoldsburg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Reynoldsburg</a>
+          <a class="area-chip" href="areas.html#hilliard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Hilliard</a>
+          <a class="area-chip" href="areas.html#upper-arlington"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Upper Arlington</a>
+          <a class="area-chip" href="areas.html#worthington"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Worthington</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Good to Know</span>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How fast can you get to me?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <div class="faq-answer"><p>We offer same-day appointments across the Columbus metro for most jobs, and we keep priority slots open for urgent issues like sparking outlets or power loss.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How does your pricing work?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <div class="faq-answer"><p>You get a flat-rate quote before we start &mdash; no hourly meter running, no surprise line items. The price we agree on is the price you pay.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I do electrical work myself?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <div class="faq-answer"><p>Electrical work carries real shock and fire risk and often requires permits and inspections. It should be done by licensed electricians &mdash; and it&rsquo;s exactly the work we do every day.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you handle permits and inspections?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <div class="faq-answer"><p>Yes. For jobs that require them &mdash; like panel upgrades and new circuits &mdash; we pull the permits and coordinate inspections so the work is documented and compliant.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How much does an EV charger installation cost?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <div class="faq-answer"><p>It depends on your panel&rsquo;s available capacity and the run from panel to garage. Request a free quote and we&rsquo;ll assess your setup and give you a firm, flat-rate price.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section form-section" aria-labelledby="quote-heading">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow" style="color:var(--gold)">Fast Response</span>
+          <h2 id="quote-heading">Request Service in 60 Seconds</h2>
+          <p>Tell us what&rsquo;s going on and we&rsquo;ll call you back shortly &mdash; usually within the hour during business hours.</p>
+        </div>
+
+        <div class="form-wrap">
+          <form data-quote-form novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="q-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="q-name" name="name" autocomplete="name">
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="q-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                <input type="tel" id="q-phone" name="phone" autocomplete="tel">
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="q-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="q-email" name="email" autocomplete="email">
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="q-service">Service needed <span class="req" aria-hidden="true">*</span></label>
+                <select id="q-service" name="service">
+<option value="">Choose a service&hellip;</option>
+          <option>Panel Upgrades</option>
+          <option>EV Charger Installation</option>
+          <option>Troubleshooting & Repairs</option>
+          <option>Lighting & Ceiling Fans</option>
+          <option>Whole-Home Surge Protection</option>
+          <option>Outlet & Switch Upgrades</option>
+          <option>Other / Not sure</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field full">
+                <label for="q-message">How can we help?</label>
+                <textarea id="q-message" name="message"></textarea>
+                <span class="field-error" role="alert"></span>
+              </div>
+            </div>
+            <p style="margin-top:1.2rem"><button type="submit" class="btn btn-primary btn-lg">Request My Free Quote</button></p>
+            <p class="form-note">Prefer to talk? Call <a href="tel:+16145550142">(614) 555-0142</a> &mdash; we answer Mon&ndash;Fri 8am&ndash;6pm, Sat 9am&ndash;2pm.</p>
+          </form>
+          <div class="form-success" role="status">
+            <span class="demo-pill">Demo mode</span>
+            <span class="success-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+            <h3>Thanks, <span data-success-name>friend</span> &mdash; request received!</h3>
+            <p>We&rsquo;ve got your details and will call you back shortly. For an urgent electrical issue (sparking, burning smell, total power loss), call us right now at <a href="tel:+16145550142">(614) 555-0142</a> for the fastest help.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="deco" aria-hidden="true">
+        <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice">
+          <g stroke="#fbf8f0" stroke-width="2" fill="none" opacity="0.5">
+            <path d="M150 120l-60 105h38l-12 80 80-122h-38z"/>
+            <circle cx="1080" cy="90" r="140"/>
+          </g>
+        </svg>
+      </div>
+      <div class="container">
+        <h2 id="cta-heading">Need an Electrician in Columbus?</h2>
+        <p>Tell us what&rsquo;s going on and get a free, firm quote. Upfront pricing, tidy work, and a call-back within the hour during business hours.</p>
+        <div class="hero-ctas">
+          <a href="quote.html" class="btn btn-outline btn-lg">Get a Free Quote</a>
+          <a href="tel:+16145550142" class="btn btn-primary btn-lg" style="background:#fff;color:var(--deep);box-shadow:0 6px 18px rgba(0,0,0,0.25)">Call (614) 555-0142</a>
+        </div>
+      </div>
+    </section>
+
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I book an appointment with Buckeye Bright Electric in Columbus, OH?</summary>
+      <p>Just give us a call at (614) 555-0142 or fill out the online form on our site, and we&#x27;ll set up a convenient time for you.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>What does Buckeye Bright Electric charge for electrical services?</summary>
+      <p>Our pricing is transparent and we discuss rates before any work starts; the final cost can vary depending on the job details.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas does Buckeye Bright Electric serve?</summary>
+      <p>We provide electrical services throughout Columbus, OH and the surrounding neighborhoods.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly can I expect a response from Buckeye Bright Electric after I reach out?</summary>
+      <p>We respond promptly, usually within the same business day; exact times can vary.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Buckeye Bright Electric offer free estimates?</summary>
+      <p>Yes, we provide no‑cost estimates to help you understand the work required; the estimate amount can vary with the project scope.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Buckeye Bright Electric again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Columbus, OH</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Buckeye Bright Electric.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Columbus, OH</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Buckeye Bright Electric.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Columbus, OH</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="Buckeye Bright Electric &mdash; home">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="10" fill="#f5a623"/><path d="M26 10L14 28h8l-2 10 12-18h-8z" fill="#1f2a3d"/></svg>
+          <span class="logo-text">Buckeye Bright Electric<small>Columbus, OH</small></span>
+        </a>
+        <p>Residential electrical work done carefully and priced upfront &mdash; from panel upgrades to EV chargers, serving Columbus and its suburbs.</p>
+        <ul class="footer-badges">
+          <li>Upfront Flat-Rate Pricing</li>
+          <li>Same-Day Appointments</li>
+          <li>Satisfaction Guarantee</li>
+        </ul>
+      </div>
+      <nav aria-label="Footer services">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="panel-upgrades.html">Panel Upgrades</a></li>
+          <li><a href="ev-charger-installation.html">EV Charger Installation</a></li>
+          <li><a href="services.html#troubleshooting">Troubleshooting &amp; Repairs</a></li>
+          <li><a href="services.html#lighting">Lighting &amp; Ceiling Fans</a></li>
+          <li><a href="services.html#surge">Whole-Home Surge Protection</a></li>
+          <li><a href="services.html#outlets">Outlet &amp; Switch Upgrades</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer company">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="areas.html">Service Areas</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><a href="tel:+16145550142">(614) 555-0142</a></li>
+          <li><a href="mailto:hello@buckeyebrightelectric.com">hello@buckeyebrightelectric.com</a></li>
+          <li>1876 W Henderson Rd<br>Columbus, OH 43220</li>
+          <li>Mon&ndash;Fri: 8am&ndash;6pm<br>Sat: 9am&ndash;2pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Buckeye Bright Electric. All rights reserved.</span>
+      <span>Electrical work should be performed by licensed electricians. Verify credentials before hiring.</span>
+    </div>
+  </footer>
+
+  <script>/* ==========================================================================
+   Buckeye Bright Electric — shared site script
+   - Mobile navigation toggle
+   - Quote form validation + submission (FormSubmit or demo mode)
+   - Footer year
+   No external requests. Vanilla JS only.
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   QUOTE FORM ENDPOINT  <<<< BUYER: THIS IS THE ONE LINE YOU MUST CHANGE
+   --------------------------------------------------------------------------
+   This site's quote form is wired for FormSubmit (free, no account needed).
+   To start receiving quote requests, replace the value below:
+
+       const FORM_ENDPOINT = 'YOUR-EMAIL-HERE';
+
+   with your own FormSubmit AJAX endpoint, which looks like this:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   (swap in YOUR email address). Then submit the form once on the live site
+   and click the activation link FormSubmit emails you. Full walkthrough:
+   see README.md "Connecting the quote form".
+
+   Until you replace it, the form runs in DEMO MODE: it validates input and
+   shows the styled success message, but nothing is sent anywhere.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'YOUR-EMAIL-HERE';
+
+document.addEventListener('DOMContentLoaded', function () {
+  initMobileNav();
+  initQuoteForms();
+  initFooterYear();
+});
+
+/* Mobile navigation ------------------------------------------------------ */
+function initMobileNav() {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (!toggle || !nav) return;
+
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+}
+
+/* Footer year ------------------------------------------------------------ */
+function initFooterYear() {
+  document.querySelectorAll('[data-year]').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
+
+/* Quote forms ------------------------------------------------------------ */
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function initQuoteForms() {
+  document.querySelectorAll('form[data-quote-form]').forEach(function (form) {
+    var fields = {
+      name: form.querySelector('[name="name"]'),
+      phone: form.querySelector('[name="phone"]'),
+      email: form.querySelector('[name="email"]'),
+      service: form.querySelector('[name="service"]'),
+      message: form.querySelector('[name="message"]')
+    };
+
+    // Live-clear errors as the visitor fixes each field.
+    Object.keys(fields).forEach(function (key) {
+      var input = fields[key];
+      if (!input) return;
+      input.addEventListener('input', function () { clearError(input); });
+      input.addEventListener('change', function () { clearError(input); });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!validateForm(form, fields)) {
+        var firstBad = form.querySelector('[aria-invalid="true"]');
+        if (firstBad) firstBad.focus();
+        return;
+      }
+      submitForm(form, fields);
+    });
+  });
+}
+
+function setError(input, message) {
+  var field = input.closest('.field');
+  var err = field ? field.querySelector('.field-error') : null;
+  if (err) {
+    err.textContent = message;
+    err.classList.add('visible');
+  }
+  input.setAttribute('aria-invalid', 'true');
+}
+
+function clearError(input) {
+  var field = input.closest('.field');
+  var err = field ? field.querySelector('.field-error') : null;
+  if (err) err.classList.remove('visible');
+  input.removeAttribute('aria-invalid');
+}
+
+function digitsOnly(value) {
+  return (value || '').replace(/\D/g, '');
+}
+
+function validateForm(form, f) {
+  var ok = true;
+
+  var name = (f.name.value || '').trim();
+  if (name.length < 2) { setError(f.name, 'Please enter your full name.'); ok = false; }
+
+  var phoneDigits = digitsOnly(f.phone.value);
+  if (phoneDigits.length < 10) {
+    setError(f.phone, 'Please enter a valid 10-digit phone number.');
+    ok = false;
+  } else if (phoneDigits.length > 11) {
+    setError(f.phone, 'That phone number looks too long — please check it.');
+    ok = false;
+  }
+
+  var email = (f.email.value || '').trim();
+  if (!EMAIL_RE.test(email)) { setError(f.email, 'Please enter a valid email address.'); ok = false; }
+
+  if (!f.service.value) { setError(f.service, 'Please choose a service.'); ok = false; }
+
+  if (f.message && (f.message.value || '').length > 2000) {
+    setError(f.message, 'Please keep your message under 2,000 characters.');
+    ok = false;
+  }
+
+  return ok;
+}
+
+function formData(form) {
+  return {
+    name: form.querySelector('[name="name"]').value.trim(),
+    phone: form.querySelector('[name="phone"]').value.trim(),
+    email: form.querySelector('[name="email"]').value.trim(),
+    service: form.querySelector('[name="service"]').value,
+    message: (form.querySelector('[name="message"]').value || '').trim(),
+    _subject: 'New quote request — Buckeye Bright Electric website',
+    _template: 'table'
+  };
+}
+
+function submitForm(form, fields) {
+  var demoMode = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+  var button = form.querySelector('button[type="submit"]');
+  var originalLabel = button ? button.textContent : '';
+
+  if (button) {
+    button.disabled = true;
+    button.textContent = 'Sending…';
+  }
+
+  if (demoMode) {
+    // Demo mode: endpoint not connected yet. Validate passed, so show the
+    // styled success state without sending anything.
+    showSuccess(form, true, fields.name.value.trim().split(' ')[0]);
+    return;
+  }
+
+  fetch(FORM_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(formData(form))
+  })
+    .then(function (res) {
+      if (!res.ok) throw new Error('Request failed with status ' + res.status);
+      showSuccess(form, false, fields.name.value.trim().split(' ')[0]);
+    })
+    .catch(function () {
+      if (button) {
+        button.disabled = false;
+        button.textContent = originalLabel;
+      }
+      var note = form.querySelector('.form-note');
+      if (note) {
+        note.innerHTML = 'Something went wrong sending your request. ' +
+          'Please call us directly at <a href="tel:+16145550142">(614) 555-0142</a> and we\u2019ll help right away.';
+        note.style.color = '#b3261e';
+        note.style.fontWeight = '700';
+      }
+    });
+}
+
+function showSuccess(form, demoMode, firstName) {
+  var wrap = form.closest('.form-wrap') || form.parentElement;
+  var success = wrap ? wrap.querySelector('.form-success') : null;
+  if (!success) return;
+
+  var greeting = success.querySelector('[data-success-name]');
+  if (greeting && firstName) greeting.textContent = firstName;
+
+  var pill = success.querySelector('.demo-pill');
+  if (pill) pill.style.display = demoMode ? 'inline-block' : 'none';
+
+  form.style.display = 'none';
+  success.classList.add('visible');
+  success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+16145550142">Call (614) 555-0142</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

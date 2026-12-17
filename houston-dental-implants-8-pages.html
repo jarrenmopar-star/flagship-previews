@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Implants in Houston, TX | Space City Dental Implants</title>
+  <meta name="description" content="Space City Dental Implants offers implant consultations in Houston, TX. Learn about single implants and full-arch options. Book a free visit.">
+  <meta property="og:title" content="Dental Implants in Houston, TX | Space City Dental Implants">
+  <meta property="og:description" content="Houston's implant-focused practice for consultations, 3D imaging, and personalized written plans. Book a free visit.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.spacecitydentalimplants.com/">
+  <meta property="og:site_name" content="Space City Dental Implants">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <style>/* Space City Dental Implants — shared design tokens and components
+   Static site, no build step. Mobile-first, accessible contrast. */
+
+:root {
+  --navy-900: #0b2545;
+  --navy-800: #13315c;
+  --navy-700: #1d4270;
+  --teal-600: #0f766e;
+  --teal-500: #12907f;
+  --teal-100: #ccfbf1;
+  --teal-50:  #f0fdfa;
+  --slate-900: #1e293b;
+  --slate-600: #475569;
+  --slate-200: #e2e8f0;
+  --slate-100: #f1f5f9;
+  --slate-50:  #f8fafc;
+  --white: #ffffff;
+  --amber-500: #d97706;
+  --amber-700: #92400e;
+  --red-700: #b91c1c;
+  --red-50: #fef2f2;
+  --green-700: #15803d;
+  --green-50: #f0fdf4;
+  --radius: 0.75rem;
+  --shadow: 0 10px 30px rgba(11, 37, 69, 0.12);
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--slate-900);
+  background: var(--white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; height: auto; }
+a { color: var(--teal-600); }
+a:hover, a:focus-visible { color: var(--navy-800); }
+
+.container { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+/* Skip link */
+.skip-link {
+  position: absolute; left: -9999px; top: 0; z-index: 100;
+  background: var(--navy-900); color: var(--white);
+  padding: 0.75rem 1.25rem; border-radius: 0 0 var(--radius) 0;
+}
+.skip-link:focus { left: 0; }
+
+/* Header / nav */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--slate-200);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding-block: 0.7rem;
+}
+.brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+.brand-name { font-weight: 800; color: var(--navy-900); font-size: 1.05rem; line-height: 1.15; }
+.brand-name small { display: block; font-weight: 600; color: var(--teal-600); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.nav-toggle {
+  display: none; background: none; border: 1px solid var(--slate-200);
+  border-radius: 0.5rem; padding: 0.5rem 0.7rem; font-size: 1.1rem; cursor: pointer;
+  color: var(--navy-900);
+}
+.main-nav ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; align-items: center; }
+.main-nav a { text-decoration: none; color: var(--slate-900); font-weight: 600; font-size: 0.95rem; }
+.main-nav a:hover, .main-nav a:focus-visible { color: var(--teal-600); }
+.main-nav a[aria-current="page"] { color: var(--teal-600); border-bottom: 2px solid var(--teal-600); }
+
+/* Buttons */
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700;
+  padding: 0.8rem 1.5rem; border-radius: 999px; border: 2px solid transparent;
+  cursor: pointer; font-size: 1rem; transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-primary { background: var(--teal-600); color: var(--white); box-shadow: var(--shadow); }
+.btn-primary:hover, .btn-primary:focus-visible { background: var(--navy-800); color: var(--white); transform: translateY(-1px); }
+.btn-outline { border-color: var(--navy-800); color: var(--navy-900); background: var(--white); }
+.btn-outline:hover, .btn-outline:focus-visible { background: var(--navy-900); color: var(--white); }
+.btn-sm { padding: 0.55rem 1.05rem; font-size: 0.9rem; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(120deg, var(--navy-900) 0%, var(--navy-700) 55%, var(--teal-600) 100%);
+  color: var(--white);
+  padding: 4rem 0 3.5rem;
+  position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at 85% 20%, rgba(204, 251, 241, 0.18), transparent 45%);
+}
+.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0 0 1rem; max-width: 18ch; }
+.hero p.lead { font-size: 1.15rem; max-width: 42ch; color: #e6f4f1; }
+.hero .btn-outline { border-color: var(--white); color: var(--white); background: transparent; margin-left: 0.75rem; }
+.hero .btn-outline:hover { background: var(--white); color: var(--navy-900); }
+.hero-actions { margin-top: 1.75rem; position: relative; z-index: 1; }
+
+/* Page header (inner pages) */
+.page-head { background: var(--teal-50); border-bottom: 1px solid var(--slate-200); padding: 2.5rem 0; }
+.page-head h1 { margin: 0 0 0.5rem; color: var(--navy-900); font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.page-head p { margin: 0; color: var(--slate-600); max-width: 60ch; }
+
+/* Sections */
+.section { padding: 3.5rem 0; }
+.section-alt { background: var(--slate-50); }
+.section h2 { color: var(--navy-900); font-size: clamp(1.5rem, 3.2vw, 2.1rem); margin-top: 0; }
+.section p { color: var(--slate-600); }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem; }
+.card {
+  background: var(--white); border: 1px solid var(--slate-200);
+  border-radius: var(--radius); padding: 1.75rem; box-shadow: 0 2px 8px rgba(11,37,69,0.05);
+}
+.card h3 { margin: 0.75rem 0 0.5rem; color: var(--navy-900); font-size: 1.15rem; }
+.card p { margin: 0; font-size: 0.97rem; }
+.card-icon {
+  width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
+  background: var(--teal-100); color: var(--teal-600); flex-shrink: 0;
+}
+
+/* Two-column layouts */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin-top: 1.5rem; }
+
+/* Lists */
+.check-list { list-style: none; padding: 0; margin: 1.25rem 0 0; }
+.check-list li { padding: 0.55rem 0 0.55rem 2rem; position: relative; color: var(--slate-900); }
+.check-list li::before {
+  content: ""; position: absolute; left: 0; top: 0.75rem; width: 1.15rem; height: 1.15rem;
+  background: var(--teal-600);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* Steps */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2rem; counter-reset: step; }
+.step { background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius); padding: 1.5rem; position: relative; }
+.step::before {
+  counter-increment: step; content: counter(step);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.25rem; height: 2.25rem; border-radius: 999px;
+  background: var(--navy-900); color: var(--white); font-weight: 800; margin-bottom: 0.75rem;
+}
+.step h3 { margin: 0 0 0.5rem; color: var(--navy-900); font-size: 1.05rem; }
+.step p { margin: 0; font-size: 0.95rem; }
+
+/* Area grid */
+.area-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.75rem; }
+.area-card {
+  border: 1px solid var(--slate-200); border-radius: var(--radius);
+  padding: 1.25rem 1.4rem; background: var(--white); text-decoration: none;
+  display: block; transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+.area-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.area-card h3 { margin: 0 0 0.25rem; color: var(--navy-900); font-size: 1.05rem; }
+.area-card p { margin: 0; font-size: 0.92rem; color: var(--slate-600); }
+.area-card:hover h3 { color: var(--teal-600); }
+
+/* CTA band */
+.cta-band { background: var(--navy-900); color: var(--white); padding: 3rem 0; text-align: center; }
+.cta-band h2 { color: var(--white); margin-top: 0; }
+.cta-band p { color: #cbd5e1; max-width: 52ch; margin: 0 auto 1.5rem; }
+.cta-band .phone-link { color: var(--teal-100); font-weight: 800; font-size: 1.4rem; text-decoration: none; }
+.cta-band .phone-link:hover { color: var(--white); text-decoration: underline; }
+
+/* Footer */
+.site-footer { background: var(--navy-900); color: #cbd5e1; padding: 2.75rem 0 1.5rem; font-size: 0.92rem; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2rem; margin-bottom: 2rem; }
+.site-footer h3 { color: var(--white); font-size: 1rem; margin: 0 0 0.75rem; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li { margin-bottom: 0.45rem; }
+.site-footer a { color: #cbd5e1; text-decoration: none; }
+.site-footer a:hover, .site-footer a:focus-visible { color: var(--white); text-decoration: underline; }
+.disclaimer {
+  border-top: 1px solid rgba(255,255,255,0.15); padding-top: 1.25rem;
+  font-size: 0.82rem; color: #94a3b8; margin-top: 0.5rem;
+}
+.copyright { margin: 1rem 0 0; font-size: 0.82rem; color: #94a3b8; }
+
+/* Forms */
+.form-card {
+  background: var(--white); border: 1px solid var(--slate-200);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 2rem;
+}
+.field { margin-bottom: 1.1rem; }
+.field label { display: block; font-weight: 700; margin-bottom: 0.35rem; color: var(--navy-900); font-size: 0.95rem; }
+.field .hint { font-weight: 400; font-size: 0.82rem; color: var(--slate-600); margin-left: 0.4rem; }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 0.7rem 0.85rem; font-size: 1rem; font-family: inherit;
+  border: 2px solid var(--slate-200); border-radius: 0.55rem; background: var(--white);
+  color: var(--slate-900);
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: 3px solid rgba(18, 144, 127, 0.35); border-color: var(--teal-600);
+}
+.field input[aria-invalid="true"], .field select[aria-invalid="true"], .field textarea[aria-invalid="true"] {
+  border-color: var(--red-700); background: var(--red-50);
+}
+.field-error { display: none; color: var(--red-700); font-size: 0.85rem; font-weight: 600; margin-top: 0.3rem; }
+.field-error.show { display: block; }
+.radio-group, .checkbox-group { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.radio-chip { position: relative; }
+.radio-chip input { position: absolute; opacity: 0; width: 100%; height: 100%; cursor: pointer; }
+.radio-chip span {
+  display: inline-block; border: 2px solid var(--slate-200); border-radius: 999px;
+  padding: 0.55rem 1.1rem; font-weight: 600; font-size: 0.93rem; cursor: pointer; background: var(--white);
+}
+.radio-chip input:checked + span { border-color: var(--teal-600); background: var(--teal-50); color: var(--navy-900); }
+.radio-chip input:focus-visible + span { outline: 3px solid rgba(18,144,127,0.35); }
+.form-success {
+  display: none; background: var(--green-50); border: 2px solid var(--green-700);
+  border-radius: var(--radius); padding: 2rem; text-align: center;
+}
+.form-success.show { display: block; }
+.form-success h3 { color: var(--green-700); margin: 0 0 0.5rem; font-size: 1.4rem; }
+.form-success p { color: var(--slate-900); margin: 0.25rem 0; }
+.form-note { font-size: 0.85rem; color: var(--slate-600); margin-top: 1rem; }
+
+/* Inline disclaimer callout */
+.med-disclaimer {
+  background: #fffbeb; border: 1px solid #fcd34d; border-left: 5px solid var(--amber-500);
+  border-radius: 0.5rem; padding: 1rem 1.25rem; font-size: 0.9rem; color: var(--slate-900);
+  margin: 2rem 0;
+}
+.med-disclaimer strong { color: var(--amber-700); }
+
+/* FAQ */
+.faq { margin-top: 1.5rem; }
+.faq details { border: 1px solid var(--slate-200); border-radius: 0.6rem; margin-bottom: 0.75rem; background: var(--white); }
+.faq summary { cursor: pointer; padding: 1rem 1.25rem; font-weight: 700; color: var(--navy-900); }
+.faq summary:hover { color: var(--teal-600); }
+.faq details p { padding: 0 1.25rem 1.25rem; margin: 0; font-size: 0.96rem; color: var(--slate-600); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cards, .steps { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .area-grid { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .cards, .steps, .area-grid, .footer-grid { grid-template-columns: 1fr; }
+  .header-inner { flex-wrap: wrap; }
+  .nav-toggle { display: inline-block; }
+  .main-nav { display: none; width: 100%; }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; align-items: stretch; gap: 0; padding: 0.5rem 0; }
+  .main-nav li { border-top: 1px solid var(--slate-200); }
+  .main-nav a { display: block; padding: 0.75rem 0; }
+  .hero { padding: 2.75rem 0 2.5rem; }
+  .section { padding: 2.5rem 0; }
+  .form-card { padding: 1.4rem; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Space City Dental Implants",
+    "url": "https://www.spacecitydentalimplants.com/",
+    "telephone": "+1-555-010-0108",
+    "email": "info@spacecitydentalimplants.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4200 Main Street, Suite 250",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77002",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Houston", "Katy", "Sugar Land", "Pearland", "Spring", "The Woodlands", "Clear Lake"]
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Space City Dental Implants offer free consultations for dental implants?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (555) 010-0108 to schedule a consultation in Houston, TX, where we'll explain the process and answer your questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I schedule an appointment with Space City Dental Implants?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (555) 010-0108 or use the online form; our Houston, TX team will find a time that works for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Space City Dental Implants accept new patients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, new patients are welcome; reach out and we'll get your first visit on the calendar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What payment options are available?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We review payment and financing options with every patient before any treatment begins; details vary by plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is the office located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Space City Dental Implants serves patients in Houston, TX; see the contact page for our address and directions."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.spacecitydentalimplants.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dental Implants in Houston, TX",
+      "item": "https://www.spacecitydentalimplants.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://www.spacecitydentalimplants.com/index.html">
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://www.spacecitydentalimplants.com/favicon.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Space City Dental Implants — home">
+        <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#0b2545"/>
+          <path d="M32 10c-9 0-15 6-15 14 0 5 2 8 3.5 11.5.9 2.2 1.2 4.5 1.6 7 .3 2 1 6.5 3.4 6.5 2.6 0 2.1-6.2 2.6-9.4.2-1.4.5-2.6 3.9-2.6s3.7 1.2 3.9 2.6c.5 3.2 0 9.4 2.6 9.4 2.4 0 3.1-4.5 3.4-6.5.4-2.5.7-4.8 1.6-7C44.9 32 47 29 47 24c0-8-6-14-15-14z" fill="#ccfbf1"/>
+        </svg>
+        <span class="brand-name">Space City Dental Implants<small>Houston, Texas</small></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">&#9776;</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="areas.html">Areas</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="quote.html">Free Consultation</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="tel:+15550100108">(555) 010-0108</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="container">
+        <h1 id="hero-h">A Confident Smile Starts Here in Houston</h1>
+        <p class="lead">Space City Dental Implants is Houston's implant-focused practice for single-tooth and full-arch consultations. Meet the team, see your options, and decide at your own pace.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="quote.html">Request a Free Consultation</a>
+          <a class="btn btn-outline" href="services.html">Explore Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-h">
+      <div class="container">
+        <h2 id="why-h">Why Patients Choose Our Practice</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <h3>Implant-Focused, All Day</h3>
+            <p>Implants are all we do. Every visit is built around the questions, options, and planning that implant patients care about most.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </div>
+            <h3>Houston-Rooted Care</h3>
+            <p>Our office sits in the heart of Houston, welcoming patients from the Heights to Sugar Land and everywhere in between.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            </div>
+            <h3>Comfort-First Visits</h3>
+            <p>From your first hello to your final follow-up, we keep appointments calm, unhurried, and easy to understand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="svc-h">
+      <div class="container">
+        <h2 id="svc-h">Implant Topics We Cover</h2>
+        <p>Start with the topic closest to your situation — every path begins with a consultation visit.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Single Dental Implants</h3>
+            <p>Discuss replacing one missing tooth with an implant-based option during a relaxed, no-pressure consultation.</p>
+            <p style="margin-top:1rem"><a class="btn btn-outline btn-sm" href="services/single-implants.html">Learn More</a></p>
+          </article>
+          <article class="card">
+            <h3>Full-Arch Restoration</h3>
+            <p>Explore fixed full-arch solutions that many patients ask about when several teeth are missing.</p>
+            <p style="margin-top:1rem"><a class="btn btn-outline btn-sm" href="services/full-arch.html">Learn More</a></p>
+          </article>
+          <article class="card">
+            <h3>Consultations &amp; 3D Imaging</h3>
+            <p>Get a clear picture of your starting point with modern imaging and a personalized written plan.</p>
+            <p style="margin-top:1rem"><a class="btn btn-outline btn-sm" href="services.html">Learn More</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quick-h">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2 id="quick-h">Request Your Free Consultation</h2>
+            <p>Prefer a quick message over a phone call? Send the short form and the team will reach out within one business day. We welcome patients from the Houston Heights, Galleria, Medical Center, Katy, Sugar Land, Pearland, Spring, The Woodlands, and Clear Lake.</p>
+            <p><a class="btn btn-outline" href="areas.html">See All Areas We Serve</a></p>
+          </div>
+          <div class="form-card">
+            <!-- BUYER: this compact form sends through FormSubmit once you set FORM_ENDPOINT in assets/site.js. Replace YOUR-EMAIL-HERE there with your email, then click the activation email FormSubmit sends to that inbox. Until then the form runs in demo mode and shows a styled success message. -->
+            <form id="quote-form-compact" novalidate aria-label="Quick consultation request">
+              <div class="field">
+                <label for="qc-name">Full name</label>
+                <input type="text" id="qc-name" name="name" required autocomplete="name">
+                <p class="field-error" id="qc-name-err">Please enter your name.</p>
+              </div>
+              <div class="field">
+                <label for="qc-phone">Phone</label>
+                <input type="tel" id="qc-phone" name="phone" required autocomplete="tel">
+                <p class="field-error" id="qc-phone-err">Please enter a valid phone number.</p>
+              </div>
+              <div class="field">
+                <label for="qc-email">Email</label>
+                <input type="email" id="qc-email" name="email" required autocomplete="email">
+                <p class="field-error" id="qc-email-err">Please enter a valid email address.</p>
+              </div>
+              <div class="field">
+                <label for="qc-interest">I am interested in</label>
+                <select id="qc-interest" name="interest" required>
+                  <option value="">Select a topic…</option>
+                  <option value="single">Single dental implant</option>
+                  <option value="full-arch">Full-arch restoration</option>
+                  <option value="consult">General consultation</option>
+                  <option value="not-sure">Not sure yet</option>
+                </select>
+                <p class="field-error" id="qc-interest-err">Please choose a topic.</p>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%">Request My Free Consultation</button>
+              <p class="form-note">No obligation. We reply within one business day.</p>
+            </form>
+            <div class="form-success" id="quote-success-compact" tabindex="-1">
+              <h3>Request Received — Thank You</h3>
+              <p>Your consultation request is on its way to our team.</p>
+              <p>We will reach out within one business day. Prefer to talk now? Call <a href="tel:+15550100108">(555) 010-0108</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-h">
+      <div class="container">
+        <h2 id="cta-h">Curious About Implants? Start With a Conversation.</h2>
+        <p>Your first visit is a relaxed consultation: we listen, answer questions, and map out your options. There is no obligation and no pressure to decide on the spot.</p>
+        <p><a class="btn btn-primary" href="quote.html">Book Your Free Visit</a></p>
+        <p style="margin-top:1.25rem">or call <a class="phone-link" href="tel:+15550100108">(555) 010-0108</a></p>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Space City Dental Implants offer free consultations for dental implants?</summary>
+      <p>Yes — call (555) 010-0108 to schedule a consultation in Houston, TX, where we&#x27;ll explain the process and answer your questions.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I schedule an appointment with Space City Dental Implants?</summary>
+      <p>Call (555) 010-0108 or use the online form; our Houston, TX team will find a time that works for you.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Space City Dental Implants accept new patients?</summary>
+      <p>Yes, new patients are welcome; reach out and we&#x27;ll get your first visit on the calendar.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>What payment options are available?</summary>
+      <p>We review payment and financing options with every patient before any treatment begins; details vary by plan.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Where is the office located?</summary>
+      <p>Space City Dental Implants serves patients in Houston, TX; see the contact page for our address and directions.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Space City Dental Implants again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Houston, TX</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Space City Dental Implants.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Houston, TX</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Space City Dental Implants.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Houston, TX</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Space City Dental Implants</h3>
+          <p>Houston's implant-focused practice for consultations, 3D imaging, and personalized written plans.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="areas.html">Areas We Serve</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="quote.html">Free Consultation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul>
+            <li><a href="services/single-implants.html">Single Dental Implants</a></li>
+            <li><a href="services/full-arch.html">Full-Arch Restoration</a></li>
+            <li><a href="services.html">Consultations &amp; 3D Imaging</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>4200 Main Street, Suite 250<br>Houston, TX 77002</li>
+            <li><a href="tel:+15550100108">(555) 010-0108</a></li>
+            <li><a href="mailto:info@spacecitydentalimplants.com">info@spacecitydentalimplants.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer"><strong>Disclaimer:</strong> This site provides general information only, not medical advice. Consult a qualified dental professional.</p>
+      <p class="copyright">&copy; 2026 Space City Dental Implants. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>/* Space City Dental Implants — shared site JavaScript.
+   Mobile nav + quote/consult form validation + demo-mode success state.
+   BUYER: point FORM_ENDPOINT at your FormSubmit endpoint (see README). */
+
+// BUYER NOTE: point FORM_ENDPOINT at your FormSubmit endpoint before launch (see README).
+// Keep the YOUR-EMAIL-HERE token until then: demo mode shows the styled success state without sending email.
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/YOUR-EMAIL-HERE";
+const BUSINESS_EMAIL = "YOUR-EMAIL-HERE";
+
+function toggleNav() {
+  const nav = document.getElementById("main-nav");
+  const btn = document.getElementById("nav-toggle");
+  const open = nav.classList.toggle("open");
+  btn.setAttribute("aria-expanded", open ? "true" : "false");
+}
+
+function validateField(field) {
+  const input = field.querySelector("input, select, textarea");
+  const err = field.querySelector(".field-error");
+  if (!input) return true;
+  let ok = true;
+  const val = (input.value || "").trim();
+
+  if (input.required && val === "") ok = false;
+  if (ok && input.type === "email" && val !== "") {
+    ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+  }
+  if (ok && input.type === "tel" && val !== "") {
+    ok = /^[+()\-.\s\d]{7,}$/.test(val);
+  }
+
+  input.setAttribute("aria-invalid", ok ? "false" : "true");
+  if (err) err.classList.toggle("show", !ok);
+  return ok;
+}
+
+function setupQuoteForm(formId, successId) {
+  const form = document.getElementById(formId);
+  if (!form) return;
+  const success = document.getElementById(successId);
+
+  form.querySelectorAll(".field").forEach((field) => {
+    const input = field.querySelector("input, select, textarea");
+    if (input) {
+      input.addEventListener("blur", () => validateField(field));
+      input.addEventListener("input", () => {
+        if (input.getAttribute("aria-invalid") === "true") validateField(field);
+      });
+    }
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const fields = Array.from(form.querySelectorAll(".field"));
+    const results = fields.map(validateField);
+    const allValid = results.every(Boolean);
+    if (!allValid) {
+      const firstBad = form.querySelector('[aria-invalid="true"]');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    const data = new FormData(form);
+    data.append("_subject", "New implant consultation request — Space City Dental Implants");
+
+    const isDemo = FORM_ENDPOINT.indexOf("YOUR-EMAIL-HERE") !== -1;
+
+    function showSuccess() {
+      form.style.display = "none";
+      if (success) {
+        success.classList.add("show");
+        success.setAttribute("role", "status");
+        success.focus();
+      }
+    }
+
+    if (isDemo) {
+      // Demo mode: no endpoint configured yet. Show the styled success state.
+      setTimeout(showSuccess, 600);
+      return;
+    }
+
+    fetch(FORM_ENDPOINT, { method: "POST", body: data })
+      .then((res) => { if (!res.ok) throw new Error("send failed"); return res.json(); })
+      .then(showSuccess)
+      .catch(() => {
+        const fallback = form.querySelector(".form-note");
+        if (fallback) {
+          fallback.textContent = "Something went wrong sending your request. Please call us directly at (555) 010-0108 and we will help right away.";
+        }
+      });
+  });
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  const toggle = document.getElementById("nav-toggle");
+  if (toggle) toggle.addEventListener("click", toggleNav);
+  setupQuoteForm("quote-form-compact", "quote-success-compact");
+  setupQuoteForm("quote-form-full", "quote-success-full");
+});
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+15550100108">Call (555) 010-0108</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

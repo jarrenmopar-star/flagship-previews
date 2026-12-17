@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lone Star Pro Wash offers premier pressure washing in Dallas-Fort Worth. Get sparkling clean homes, driveways, roofs, and commercial spaces.">
+<title>Pressure Washing Dallas-Fort Worth | Lone Star Pro Wash</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lone Star Pro Wash">
+<meta property="og:title" content="Pressure Washing Dallas-Fort Worth | Lone Star Pro Wash">
+<meta property="og:description" content="Revitalize your home with expert pressure washing. Free estimates across the DFW metroplex. Clean Texas, one wash at a time.">
+<meta property="og:url" content="https://lonestarprowash.com/index.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>/* ============================================================
+   Lone Star Pro Wash — dfw-pressure-washing
+   Shared stylesheet. No external requests: system fonts only.
+   Palette: navy #0b3d66 | aqua #19b5c9 | white
+   ============================================================ */
+:root{
+  --navy:#0b3d66;
+  --navy-deep:#072c4b;
+  --navy-ink:#0f172a;
+  --aqua:#19b5c9;
+  --aqua-dark:#0b6d7d;
+  --aqua-light:#d9f4f8;
+  --white:#ffffff;
+  --offwhite:#f8fafc;
+  --slate:#334155;
+  --line:#e2e8f0;
+  --gold:#f5b942;
+  --success:#1d8a4f;
+  --error:#c0392b;
+  --radius:12px;
+  --shadow:0 10px 30px rgba(7,44,75,.12);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Helvetica Neue",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  color:var(--slate);
+  background:var(--white);
+  line-height:1.65;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:var(--aqua-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{color:var(--navy);line-height:1.2;font-weight:800;letter-spacing:-.5px}
+h1{font-size:clamp(2.1rem,4.5vw,3.4rem)}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:.6em}
+h3{font-size:1.25rem;margin-bottom:.4em}
+p{margin-bottom:1em}
+.lead{font-size:1.15rem;color:#475569}
+
+/* ---------- Header ---------- */
+.site-header{
+  background:var(--navy);
+  position:sticky;top:0;z-index:100;
+  box-shadow:0 2px 14px rgba(4,30,51,.35);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1140px;margin:0 auto;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand:hover{text-decoration:none}
+.brand-mark{width:44px;height:44px;flex:0 0 44px}
+.brand-name{font-weight:800;font-size:1.15rem;line-height:1.15}
+.brand-name small{display:block;font-weight:600;font-size:.68rem;letter-spacing:2.5px;color:var(--aqua);text-transform:uppercase}
+.main-nav{display:flex;align-items:center;gap:4px}
+.main-nav a{color:#dbe9f2;padding:10px 13px;border-radius:8px;font-weight:600;font-size:.95rem;white-space:nowrap}
+.main-nav a:hover{background:rgba(25,181,201,.15);color:#fff;text-decoration:none}
+.main-nav a.active{background:var(--aqua);color:var(--navy-ink)}
+.nav-toggle{display:none;background:none;border:2px solid var(--aqua);color:#fff;border-radius:8px;padding:8px 12px;font-size:1.1rem;cursor:pointer}
+.header-cta{display:flex;align-items:center;gap:14px}
+.phone-chip{display:flex;align-items:center;gap:8px;color:#fff;font-weight:800;font-size:1.05rem}
+.phone-chip svg{width:20px;height:20px}
+.phone-chip:hover{text-decoration:none;color:var(--aqua)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 30px;border-radius:999px;font-weight:800;font-size:1.02rem;
+  border:0;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;
+  text-align:center;line-height:1.2;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--aqua) 0%,#23cfe3 100%);color:var(--navy-ink);box-shadow:0 8px 22px rgba(25,181,201,.4)}
+.btn-primary:hover{box-shadow:0 12px 28px rgba(25,181,201,.55)}
+.btn-outline{background:transparent;color:#fff;border:2px solid #fff}
+.btn-outline:hover{border-color:var(--aqua);color:var(--aqua)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-deep)}
+.btn-block{width:100%}
+.btn svg{width:18px;height:18px;flex:0 0 18px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(25,181,201,.45),transparent 60%),
+    radial-gradient(900px 420px at -10% 110%,rgba(25,181,201,.28),transparent 55%),
+    linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 55%,#0e4a7d 100%);
+}
+.hero-inner{position:relative;z-index:2;padding:96px 24px 130px;max-width:1140px;margin:0 auto}
+.hero-kicker{display:inline-block;background:rgba(25,181,201,.18);border:1px solid rgba(25,181,201,.55);color:var(--aqua);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:22px}
+.hero h1{color:#fff;max-width:15ch;margin-bottom:.5em}
+.hero h1 .accent{color:var(--aqua)}
+.hero p.hero-sub{font-size:1.2rem;color:#cfe1ec;max-width:34em;margin-bottom:1.6em}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-badges{display:flex;gap:26px;flex-wrap:wrap;margin-top:44px}
+.hero-badge{display:flex;align-items:center;gap:10px;color:#eaf3f8;font-weight:700;font-size:.95rem}
+.hero-badge svg{width:30px;height:30px;flex:0 0 30px}
+.hero-wave{position:absolute;left:0;right:0;bottom:-1px;z-index:1;height:90px;width:100%}
+/* page hero (interior) */
+.page-hero{background:linear-gradient(150deg,var(--navy-deep),var(--navy) 60%,#0e4a7d);color:#fff;padding:64px 0 80px;position:relative;overflow:hidden}
+.page-hero h1{color:#fff;margin-bottom:.35em}
+.page-hero p{color:#cfe1ec;max-width:44em;font-size:1.1rem}
+.page-hero .breadcrumb{font-size:.85rem;color:var(--aqua);margin-bottom:14px;font-weight:600;letter-spacing:.5px}
+.page-hero .breadcrumb a{color:#9fdbe4}
+
+/* ---------- Sections ---------- */
+.section{padding:80px 0}
+.section-alt{background:var(--offwhite)}
+.section-title{text-align:center;max-width:38em;margin:0 auto 3rem}
+.eyebrow{display:inline-block;color:var(--aqua-dark);font-weight:800;font-size:.8rem;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:12px}
+
+/* ---------- Cards / grids ---------- */
+.grid{display:grid;gap:26px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow);transition:transform .15s ease}
+.card:hover{transform:translateY(-4px)}
+.card-icon{width:60px;height:60px;border-radius:16px;background:linear-gradient(135deg,var(--aqua-light),#fff);display:flex;align-items:center;justify-content:center;margin-bottom:18px;border:1px solid #cdeef3}
+.card-icon svg{width:32px;height:32px}
+.card h3{margin-bottom:.35em}
+.card p{font-size:.98rem;margin-bottom:0}
+.card .card-link{display:inline-block;margin-top:14px;font-weight:700}
+
+/* ---------- Split (image-free media) ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.media-panel{position:relative;border-radius:20px;overflow:hidden;min-height:420px;background:linear-gradient(160deg,var(--navy) 0%,var(--aqua-dark) 100%);display:flex;align-items:flex-end;box-shadow:var(--shadow)}
+.media-panel .panel-art{position:absolute;inset:0;opacity:.9}
+.media-panel .panel-caption{position:relative;z-index:2;color:#fff;padding:30px;background:linear-gradient(transparent,rgba(4,30,51,.75));width:100%}
+.media-panel .panel-caption strong{font-size:1.4rem;display:block}
+.check-list{list-style:none;margin:1.4em 0}
+.check-list li{position:relative;padding:8px 0 8px 38px;font-weight:600;color:var(--navy)}
+.check-list li::before{content:"";position:absolute;left:0;top:9px;width:24px;height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%2319b5c9'/%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+
+/* ---------- Stats band ---------- */
+.stats-band{background:var(--navy);color:#fff;padding:56px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stat-num{font-size:2.6rem;font-weight:800;color:var(--aqua);line-height:1.1}
+.stat-label{font-weight:600;color:#cfe1ec;font-size:.95rem}
+
+/* ---------- Testimonials ---------- */
+.testimonial{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow)}
+.stars{display:inline-flex;align-items:center;gap:3px;margin-bottom:14px;background:var(--navy);border-radius:999px;padding:7px 13px}
+.stars svg{width:18px;height:18px}
+.testimonial blockquote{font-style:italic;color:#3d4f59;margin-bottom:16px}
+.testimonial footer{font-weight:700;color:var(--navy);font-size:.95rem}
+.testimonial footer span{display:block;font-weight:500;color:var(--slate);font-size:.85rem}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:760px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);margin-bottom:14px;background:#fff;overflow:hidden}
+.faq-q{width:100%;background:none;border:0;text-align:left;padding:20px 24px;font-size:1.05rem;font-weight:700;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:var(--font)}
+.faq-q .faq-icon{flex:0 0 26px;width:26px;height:26px;transition:transform .2s}
+.faq-item.open .faq-q .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease}
+.faq-a p{padding:0 24px 22px;margin:0}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  position:relative;overflow:hidden;color:#fff;text-align:center;padding:84px 24px;
+  background:
+    radial-gradient(900px 400px at 50% -20%,rgba(25,181,201,.5),transparent 60%),
+    linear-gradient(150deg,var(--navy-deep),var(--navy) 55%,#0e4a7d);
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#cfe1ec;max-width:34em;margin:0 auto 1.8em;font-size:1.1rem}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* ---------- Forms ---------- */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:38px}
+.form-card h2,.form-card h3{margin-bottom:.3em}
+.form-card>p{color:var(--slate);margin-bottom:1.4em}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;color:var(--navy);margin-bottom:7px;font-size:.95rem}
+.field label .req{color:var(--error)}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border:2px solid var(--line);border-radius:10px;
+  font-size:1rem;font-family:var(--font);color:#24343e;background:#fbfdfd;transition:border-color .15s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);background:#fff}
+.field textarea{min-height:130px;resize:vertical}
+.field .error-msg{display:none;color:var(--error);font-size:.85rem;font-weight:600;margin-top:6px}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--error);background:#fff7f6}
+.field.invalid .error-msg{display:block}
+.form-note{font-size:.85rem;color:#8a9aa3;margin-top:14px;text-align:center}
+.form-success{display:none;text-align:center;padding:44px 20px}
+.form-success.show{display:block}
+.form-success .ok-ring{width:84px;height:84px;margin:0 auto 20px}
+.form-success h3{font-size:1.6rem;margin-bottom:.4em}
+.form-success p{max-width:32em;margin:0 auto 1.2em}
+.form-fields.hidden{display:none}
+
+/* ---------- Areas ---------- */
+.area-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.area-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;text-align:center;box-shadow:var(--shadow);transition:transform .15s}
+.area-card:hover{transform:translateY(-4px)}
+.area-card svg{width:34px;height:34px;margin:0 auto 12px}
+.area-card h3{font-size:1.05rem;margin-bottom:.2em}
+.area-card p{font-size:.88rem;margin:0;color:var(--slate)}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:step}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px 30px;box-shadow:var(--shadow)}
+.step-num{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--aqua),var(--aqua-dark));color:#fff;font-weight:800;font-size:1.4rem;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--navy-ink);color:#a9bec9;padding:64px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px}
+.footer-brand .brand-name{color:#fff}
+.footer-brand p{font-size:.93rem;margin-top:14px}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:16px;letter-spacing:.5px}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:10px}
+.footer-links a{color:#a9bec9;font-size:.95rem}
+.footer-links a:hover{color:var(--aqua)}
+.footer-contact{list-style:none;font-size:.95rem}
+.footer-contact li{display:flex;gap:10px;margin-bottom:12px;align-items:flex-start}
+.footer-contact svg{width:18px;height:18px;flex:0 0 18px;margin-top:3px}
+.footer-contact a{color:#a9bec9}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:22px 24px;text-align:center;font-size:.85rem;color:#7d939f;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1140px;margin:0 auto}
+
+/* ---------- Misc ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.tag-row{display:flex;gap:10px;flex-wrap:wrap;margin:1em 0}
+.tag{background:var(--aqua-light);color:var(--navy);font-weight:700;font-size:.85rem;padding:7px 16px;border-radius:999px}
+.prose ul{margin:0 0 1.2em 1.4em}
+.prose li{margin-bottom:.5em}
+.badge-strip{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.badge-pill{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 20px;font-weight:700;color:var(--navy);font-size:.92rem;box-shadow:0 4px 12px rgba(7,44,75,.07)}
+.badge-pill svg{width:20px;height:20px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--aqua);color:var(--navy-ink);padding:10px 16px;font-weight:700;z-index:200}
+.skip-link:focus{left:8px;top:8px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .area-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:36px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy-deep);
+    flex-direction:column;align-items:stretch;padding:12px 20px 20px;gap:2px;
+    box-shadow:0 18px 30px rgba(4,30,51,.45);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:13px 10px;font-size:1rem}
+  .header-cta .phone-chip{display:none}
+  .hero-inner{padding:70px 24px 110px}
+  .section{padding:60px 0}
+  .two-col{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:28px}
+  .form-card{padding:28px 22px}
+}
+@media (max-width:480px){
+  body{font-size:16px}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .area-grid{grid-template-columns:1fr 1fr}
+  .hero-actions .btn{width:100%}
+  .cta-actions .btn{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .header-bar{padding:12px 16px}
+  .brand-name{font-size:1rem}
+  .media-panel{min-height:300px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Lone Star Pro Wash",
+  "description": "Pressure washing company serving Dallas-Fort Worth, Texas: house washing, driveway cleaning, roof soft washing, and commercial pressure washing.",
+  "telephone": "(214) 555-0147",
+  "email": "hello@lonestarprowash.com",
+  "url": "https://lonestarprowash.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2410 W Mockingbird Ln",
+    "addressLocality": "Dallas",
+    "addressRegion": "TX",
+    "postalCode": "75209",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Dallas"}, {"@type": "City", "name": "Fort Worth"},
+    {"@type": "City", "name": "Plano"}, {"@type": "City", "name": "Irving"},
+    {"@type": "City", "name": "Allen"}, {"@type": "City", "name": "Garland"},
+    {"@type": "City", "name": "Richardson"}, {"@type": "City", "name": "Arlington"},
+    {"@type": "City", "name": "Lewisville"}, {"@type": "City", "name": "Mesquite"}
+  ],
+  "openingHours": "Mo-Sa 08:00-18:00"
+}
+</script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book a pressure washing service with Lone Star Pro Wash?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can call (214) 555-0147 or use our online form to schedule a convenient time for your Dallas-Fort Worth, TX property."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will I know the cost before the job starts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our pricing is transparent, and we provide a detailed estimate up front so you can see what you\u2019ll be charged, with final costs that may vary based on the scope of work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas around Dallas-Fort Worth, TX do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lone Star Pro Wash serves the entire Dallas-Fort Worth, TX metro area and surrounding neighborhoods; just let us know your address and we\u2019ll confirm availability."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly will someone reply to my request?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We aim to respond to all inquiries promptly, typically within a day or so, but response times can vary depending on demand."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer free estimates for new customers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we provide a complimentary estimate so you can assess your options before any work begins."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://lonestarprowash.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pressure Washing Dallas",
+      "item": "https://lonestarprowash.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://lonestarprowash.com/index.html">
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://lonestarprowash.com/favicon.svg">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="index.html" aria-label="Lone Star Pro Wash — home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#19b5c9"/><path d="M24 7c6.5 8 11.5 13.8 11.5 20.7A11.5 11.5 0 1 1 12.5 27.7C12.5 20.8 17.5 15 24 7z" fill="#ffffff"/><path d="M19 29.5a5.5 5.5 0 0 0 5 5.6" stroke="#0b3d66" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+      <span class="brand-name">Lone Star Pro Wash<small>Dallas&ndash;Fort Worth</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="residential-pressure-washing.html">Residential</a>
+      <a href="commercial-pressure-washing.html">Commercial</a>
+      <a href="areas.html">Areas</a>
+      <a href="about.html">About</a>
+      <a href="quote.html">Get a Quote</a>
+    </nav>
+    <div class="header-cta">
+      <a class="phone-chip" href="tel:+12145550147">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>
+        (214) 555-0147
+      </a>
+      <a class="btn btn-primary" href="quote.html" style="padding:11px 22px;font-size:.92rem">Get a Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-inner">
+      <span class="hero-kicker">Dallas&ndash;Fort Worth Pressure Washing</span>
+      <h1>Revitalize Your Home with <span class="accent">Expert Pressure Washing</span></h1>
+      <p class="hero-sub">From decks to driveways, our Texas&#8209;powered crews deliver sparkling clean results that protect your investment. Schedule a free estimate today.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="quote.html">Get My Free Quote</a>
+        <a class="btn btn-outline" href="services.html">View Services</a>
+      </div>
+      <div class="hero-badges">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          Licensed &amp; Insured
+        </div>
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          Local DFW Favorite
+        </div>
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          15+ Years of Clean
+        </div>
+      </div>
+    </div>
+    <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,90 480,0 720,35 C960,70 1200,20 1440,55 L1440,90 L0,90 Z" fill="#ffffff"/></svg>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">What We Clean</span>
+        <h2 id="services-title">Full-Service Pressure Washing for Every Surface</h2>
+        <p class="lead">Gentle where it counts, powerful where it matters. Every job starts with a free, no&#8209;obligation estimate.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 24L24 8l16 16"/><path d="M12 21v19h24V21"/><path d="M20 40v-10h8v10"/><path d="M34 6c1.8 2.2 3.2 3.9 3.2 5.8a3.2 3.2 0 1 1-6.4 0C30.8 9.9 32.2 8.2 34 6z" fill="#19b5c9" stroke="none"/></svg></div>
+          <h3>House Washing</h3>
+          <p>Gentle yet powerful, our high&#8209;pressure wash removes grime, mold, and stains, restoring your home&rsquo;s curb appeal.</p>
+          <a class="card-link" href="services.html#house-washing">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="14" width="32" height="26" rx="2"/><path d="M8 23h32M8 31h32M18 14v26M30 14v26"/><path d="M34 6c1.8 2.2 3.2 3.9 3.2 5.8a3.2 3.2 0 1 1-6.4 0C30.8 9.9 32.2 8.2 34 6z" fill="#19b5c9" stroke="none"/></svg></div>
+          <h3>Driveway &amp; Concrete Cleaning</h3>
+          <p>We blast away oil stains, mildew, and road dust, leaving concrete smooth, bright, and safe for family and pets.</p>
+          <a class="card-link" href="services.html#driveway-concrete">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 30L24 12l18 18"/><path d="M10 30h28"/><path d="M18 22l-3-6M24 18l-1.5-6M30 22l1.5-6" stroke="#19b5c9"/></svg></div>
+          <h3>Roof Soft Washing</h3>
+          <p>Safely clean your roof with low&#8209;pressure, eco&#8209;friendly solutions that eliminate algae without damaging shingles.</p>
+          <a class="card-link" href="services.html#roof-soft-washing">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="8" width="28" height="32" rx="2"/><path d="M16 14h16M16 20h16M16 26h10"/><path d="M6 40h36"/><path d="M36 30c1.8 2.2 3.2 3.9 3.2 5.8a3.2 3.2 0 1 1-6.4 0c0-1.9 1.4-3.6 3.2-5.8z" fill="#19b5c9" stroke="none"/></svg></div>
+          <h3>Commercial Pressure Washing</h3>
+          <p>We handle everything from office lobbies to warehouses, keeping your business front pristine for clients.</p>
+          <a class="card-link" href="services.html#commercial">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14v26M18 14v26M28 14v26M38 14v26M6 20h38M6 30h38"/><path d="M24 4c1.5 1.8 2.6 3.1 2.6 4.6a2.6 2.6 0 1 1-5.2 0C21.4 7.1 22.5 5.8 24 4z" fill="#19b5c9" stroke="none"/></svg></div>
+          <h3>Fence &amp; Deck Washing</h3>
+          <p>Revive outdoor living with thorough deck and fence cleaning that eliminates mold and preserves wood.</p>
+          <a class="card-link" href="services.html#fence-deck">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16h36l-4 10H10z"/><path d="M14 26v10M24 26v12M34 26v10"/><path d="M40 8c1.5 1.8 2.6 3.1 2.6 4.6a2.6 2.6 0 1 1-5.2 0C37.4 11.1 38.5 9.8 40 8z" fill="#19b5c9" stroke="none"/></svg></div>
+          <h3>Gutter Cleaning</h3>
+          <p>Clear debris and prevent water damage with our professional gutter cleaning service.</p>
+          <a class="card-link" href="services.html#gutter-cleaning">Learn more &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-band" aria-label="Company facts">
+    <div class="wrap">
+      <div class="stats">
+        <div><div class="stat-num">15+</div><div class="stat-label">Years of cleaning experience</div></div>
+        <div><div class="stat-num">8</div><div class="stat-label">DFW suburbs served &amp; counting</div></div>
+        <div><div class="stat-num">2&ndash;4 hrs</div><div class="stat-label">Typical residential job time</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT TEASER -->
+  <section class="section" aria-labelledby="why-title">
+    <div class="wrap split">
+      <div class="media-panel" role="img" aria-label="Stylized illustration of a pressure washer cleaning a home exterior">
+        <svg class="panel-art" viewBox="0 0 500 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e4a7d"/><stop offset="1" stop-color="#0b3d66"/></linearGradient>
+            <linearGradient id="spray" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#19b5c9" stop-opacity=".9"/><stop offset="1" stop-color="#19b5c9" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect width="500" height="420" fill="url(#sky)"/>
+          <rect x="60" y="180" width="280" height="180" rx="6" fill="#dfe9ee"/>
+          <rect x="60" y="180" width="120" height="180" rx="6" fill="#ffffff" opacity=".55"/>
+          <polygon points="40,185 200,95 360,185" fill="#123c5f"/>
+          <rect x="170" y="260" width="60" height="100" rx="4" fill="#0b3d66"/>
+          <rect x="90" y="220" width="70" height="55" rx="4" fill="#9fc6d8"/>
+          <rect x="250" y="220" width="70" height="55" rx="4" fill="#9fc6d8"/>
+          <rect x="380" y="120" width="26" height="240" rx="13" fill="#041e33" opacity=".6"/>
+          <polygon points="380,200 470,170 470,230" fill="url(#spray)"/>
+          <g fill="#19b5c9" opacity=".85">
+            <circle cx="440" cy="185" r="4"/><circle cx="460" cy="205" r="3"/><circle cx="445" cy="220" r="4"/><circle cx="470" cy="190" r="2.5"/><circle cx="455" cy="172" r="3"/>
+          </g>
+          <ellipse cx="120" cy="390" rx="180" ry="14" fill="#041e33" opacity=".35"/>
+        </svg>
+        <div class="panel-caption"><strong>Before &amp; after, in hours</strong>Most homes look brand new the same day we visit.</div>
+      </div>
+      <div>
+        <span class="eyebrow">Why Lone Star Pro Wash</span>
+        <h2 id="why-title">A Local Crew That Treats Your Home Like Family</h2>
+        <p>Lone Star Pro Wash is a locally owned and operated company dedicated to protecting homes and businesses across Dallas&#8209;Fort Worth. We&rsquo;re fully licensed and insured, and our crew uses the latest technology to deliver spotless results.</p>
+        <ul class="check-list">
+          <li>Free, no&#8209;obligation estimates &mdash; no hidden fees</li>
+          <li>Eco&#8209;friendly, biodegradable cleaning solutions</li>
+          <li>Safe for pets, plants, kids, and landscaping</li>
+          <li>Licensed &amp; insured on every project</li>
+        </ul>
+        <a class="btn btn-navy" href="about.html">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESIDENTIAL / COMMERCIAL -->
+  <section class="section section-alt" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">Who We Serve</span>
+        <h2 id="who-title">Homes and Businesses Across the Metroplex</h2>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 24L24 8l16 16"/><path d="M12 21v19h24V21"/><path d="M20 40v-10h8v10"/></svg></div>
+          <h3>Residential</h3>
+          <p>House washing, driveways, roofs, fences, decks, and gutters &mdash; everything your home&rsquo;s exterior needs to look its best and stay protected from Texas weather.</p>
+          <a class="card-link" href="residential-pressure-washing.html">Residential services &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 48 48" fill="none" stroke="#0b3d66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="8" width="28" height="32" rx="2"/><path d="M16 14h16M16 20h16M16 26h10"/><path d="M6 40h36"/></svg></div>
+          <h3>Commercial</h3>
+          <p>From office lobbies to warehouses, we keep your business front pristine for clients &mdash; with flexible scheduling that won&rsquo;t interrupt your workday.</p>
+          <a class="card-link" href="commercial-pressure-washing.html">Commercial services &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section class="section" aria-labelledby="areas-title">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">Service Area</span>
+        <h2 id="areas-title">Proudly Serving These DFW Suburbs</h2>
+        <p class="lead">Don&rsquo;t see your town? If you&rsquo;re in the Dallas&#8209;Fort Worth metroplex, give us a call &mdash; we likely serve you too.</p>
+      </div>
+      <div class="area-grid">
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Plano</h3></div>
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Irving</h3></div>
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Allen</h3></div>
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Garland</h3></div>
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Richardson</h3></div>
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Arlington</h3></div>
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Lewisville</h3></div>
+        <div class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><h3>Mesquite</h3></div>
+      </div>
+      <div style="text-align:center;margin-top:32px"><a class="btn btn-navy" href="areas.html">See All Service Areas</a></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section-alt" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">Customer Reviews</span>
+        <h2 id="reviews-title">Neighbors Who Love the Shine</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="testimonial">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg>
+          </div>
+          <blockquote>&ldquo;Lone Star Pro Wash transformed our driveway. The crew was friendly, professional, and finished ahead of schedule. Highly recommend!&rdquo;</blockquote>
+          <footer>Sarah L.<span>Plano, TX</span></footer>
+        </article>
+        <article class="testimonial">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg>
+          </div>
+          <blockquote>&ldquo;Their roof cleaning left my home looking brand new. I love how thorough and gentle they were. Great service!&rdquo;</blockquote>
+          <footer>Mike R.<span>Arlington, TX</span></footer>
+        </article>
+        <article class="testimonial">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#f5b942"/></svg>
+          </div>
+          <blockquote>&ldquo;We hired them for our office lobby and were impressed by the speed and attention to detail. Will use again.&rdquo;</blockquote>
+          <footer>Jenna P.<span>Lewisville, TX</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPACT QUOTE FORM -->
+  <section class="section" aria-labelledby="quote-title">
+    <div class="wrap" style="max-width:820px">
+      <div class="form-card">
+        <form class="quote-form" novalidate>
+          <h2 id="quote-title">Get Your Free Quote</h2>
+          <p>Tell us about your project &mdash; we&rsquo;ll respond with a free, no&#8209;obligation estimate, usually within one business day.</p>
+          <div class="form-fields">
+            <div class="grid grid-2" style="gap:0 18px">
+              <div class="field">
+                <label for="q-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="q-name" name="name" data-label="Full name" required autocomplete="name">
+                <span class="error-msg" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="q-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                <input type="tel" id="q-phone" name="phone" data-label="Phone" required autocomplete="tel">
+                <span class="error-msg" role="alert"></span>
+              </div>
+            </div>
+            <div class="grid grid-2" style="gap:0 18px">
+              <div class="field">
+                <label for="q-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="q-email" name="email" data-label="Email" required autocomplete="email">
+                <span class="error-msg" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="q-service">Service Needed <span class="req" aria-hidden="true">*</span></label>
+                <select id="q-service" name="service" data-label="Service" required>
+                  <option value="">Select a service&hellip;</option>
+                  <option>House Washing</option>
+                  <option>Driveway &amp; Concrete Cleaning</option>
+                  <option>Roof Soft Washing</option>
+                  <option>Commercial Pressure Washing</option>
+                  <option>Fence &amp; Deck Washing</option>
+                  <option>Gutter Cleaning</option>
+                  <option>Something Else</option>
+                </select>
+                <span class="error-msg" role="alert"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="q-message">Tell Us About Your Project</label>
+              <textarea id="q-message" name="message" data-label="Project details" style="min-height:90px"></textarea>
+              <span class="error-msg" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Request My Free Estimate</button>
+            <p class="submit-error" style="display:none;color:var(--error);font-weight:600;margin-top:12px">Something went wrong sending your request. Please call us at <a href="tel:+12145550147">(214) 555-0147</a>.</p>
+            <p class="form-note">No spam, ever. We only use your info to prepare your estimate.</p>
+          </div>
+        </form>
+        <div class="form-success" role="status">
+          <svg class="ok-ring" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="40" fill="#d9f4f8"/><circle cx="42" cy="42" r="40" fill="none" stroke="#19b5c9" stroke-width="3"/><path d="M27 43l10 10 20-22" fill="none" stroke="#0b6d7d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Request received &mdash; thank you!</h3>
+          <p>We&rsquo;ve got your details and will be in touch shortly with your free estimate. Need us sooner? Call <a href="tel:+12145550147">(214) 555-0147</a>.</p>
+          <p class="demo-note" style="display:none;color:#8a9aa3;font-size:.9rem">Demo mode: the form endpoint isn&rsquo;t connected yet, so this request wasn&rsquo;t emailed. The site owner connects it in one step &mdash; see the README.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Ready for a Fresh Look?</h2>
+      <p>Book your free estimate now and experience the Lone Star Pro Wash difference.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="quote.html">Get My Free Quote</a>
+        <a class="btn btn-outline" href="tel:+12145550147">Call (214) 555-0147</a>
+      </div>
+    </div>
+  </section>
+
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I book a pressure washing service with Lone Star Pro Wash?</summary>
+      <p>You can call (214) 555-0147 or use our online form to schedule a convenient time for your Dallas-Fort Worth, TX property.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Will I know the cost before the job starts?</summary>
+      <p>Our pricing is transparent, and we provide a detailed estimate up front so you can see what you’ll be charged, with final costs that may vary based on the scope of work.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas around Dallas-Fort Worth, TX do you serve?</summary>
+      <p>Lone Star Pro Wash serves the entire Dallas-Fort Worth, TX metro area and surrounding neighborhoods; just let us know your address and we’ll confirm availability.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly will someone reply to my request?</summary>
+      <p>We aim to respond to all inquiries promptly, typically within a day or so, but response times can vary depending on demand.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Do you offer free estimates for new customers?</summary>
+      <p>Yes, we provide a complimentary estimate so you can assess your options before any work begins.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Lone Star Pro Wash — home">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#19b5c9"/><path d="M24 7c6.5 8 11.5 13.8 11.5 20.7A11.5 11.5 0 1 1 12.5 27.7C12.5 20.8 17.5 15 24 7z" fill="#ffffff"/><path d="M19 29.5a5.5 5.5 0 0 0 5 5.6" stroke="#0b3d66" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+          <span class="brand-name">Lone Star Pro Wash<small>Dallas&ndash;Fort Worth</small></span>
+        </a>
+        <p>Clean Texas, one wash at a time. Locally owned pressure washing for homes and businesses across the DFW metroplex.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html#house-washing">House Washing</a></li>
+          <li><a href="services.html#driveway-concrete">Driveway &amp; Concrete Cleaning</a></li>
+          <li><a href="services.html#roof-soft-washing">Roof Soft Washing</a></li>
+          <li><a href="services.html#commercial">Commercial Pressure Washing</a></li>
+          <li><a href="services.html#fence-deck">Fence &amp; Deck Washing</a></li>
+          <li><a href="services.html#gutter-cleaning">Gutter Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="residential-pressure-washing.html">Residential</a></li>
+          <li><a href="commercial-pressure-washing.html">Commercial</a></li>
+          <li><a href="areas.html">Service Areas</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>2410 W Mockingbird Ln<br>Dallas, TX 75209</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+12145550147">(214) 555-0147</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg><a href="mailto:hello@lonestarprowash.com">hello@lonestarprowash.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#19b5c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Mon&ndash;Sat: 8am&ndash;6pm</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span class="js-year">2026</span> Lone Star Pro Wash. All rights reserved.</span>
+    <span>Dallas&ndash;Fort Worth, TX</span>
+  </div>
+</footer>
+
+<script>/* ============================================================
+   Lone Star Pro Wash — dfw-pressure-washing
+   Shared front-end behavior: mobile nav, FAQ accordion,
+   quote-form validation + submission.
+   No external requests: this is the only JS on the site.
+   ============================================================ */
+
+/*
+ * BUYER: replace YOUR-EMAIL-HERE below with the email address where
+ * quote requests should land, e.g. const FORM_ENDPOINT =
+ * 'https://formsubmit.co/YOUR-EMAIL-HERE';
+ * Then open the URL once in a browser and click FormSubmit's
+ * activation link in the confirmation email they send. Until you
+ * replace it, the form runs in demo mode (shows the success state
+ * without sending anything).
+ */
+const FORM_ENDPOINT = 'https://formsubmit.co/YOUR-EMAIL-HERE';
+
+(function () {
+  'use strict';
+
+  /* ---------- Mobile nav toggle ---------- */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') nav.classList.remove('open');
+    });
+  }
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function (item) {
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    if (!btn || !panel) return;
+    btn.addEventListener('click', function () {
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function (other) {
+        other.classList.remove('open');
+        var p = other.querySelector('.faq-a');
+        if (p) p.style.maxHeight = null;
+        var b = other.querySelector('.faq-q');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* ---------- Quote form validation + submit ---------- */
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  // US phone: 10 digits, optional formatting (allow leading +1)
+  var PHONE_RE = /^\+?1?[-.\s()]*\d{3}[-.\s()]*\d{3}[-.\s()]*\d{4}$/;
+
+  function fieldWrap(el) {
+    return el.closest('.field');
+  }
+
+  function setError(el, message) {
+    var wrap = fieldWrap(el);
+    if (!wrap) return;
+    wrap.classList.add('invalid');
+    var msg = wrap.querySelector('.error-msg');
+    if (msg) msg.textContent = message;
+    el.setAttribute('aria-invalid', 'true');
+  }
+
+  function clearError(el) {
+    var wrap = fieldWrap(el);
+    if (!wrap) return;
+    wrap.classList.remove('invalid');
+    el.removeAttribute('aria-invalid');
+  }
+
+  function validateField(el) {
+    var val = (el.value || '').trim();
+    var label = (el.getAttribute('data-label') || 'This field').trim();
+
+    if (el.required && !val) {
+      setError(el, label + ' is required.');
+      return false;
+    }
+    if (!val) {
+      clearError(el);
+      return true; // optional and empty
+    }
+    if (el.type === 'email' && !EMAIL_RE.test(val)) {
+      setError(el, 'Please enter a valid email address.');
+      return false;
+    }
+    if (el.name === 'phone' && !PHONE_RE.test(val)) {
+      setError(el, 'Please enter a valid 10-digit US phone number.');
+      return false;
+    }
+    clearError(el);
+    return true;
+  }
+
+  function validateForm(form) {
+    var fields = form.querySelectorAll('input[required], select[required], textarea[required]');
+    var firstBad = null;
+    var ok = true;
+    fields.forEach(function (el) {
+      if (!validateField(el)) {
+        ok = false;
+        if (!firstBad) firstBad = el;
+      }
+    });
+    if (firstBad) firstBad.focus();
+    return ok;
+  }
+
+  function showSuccess(form) {
+    var fields = form.querySelector('.form-fields');
+    var success = form.parentElement.querySelector('.form-success') ||
+                  form.querySelector('.form-success');
+    if (fields) fields.classList.add('hidden');
+    if (success) success.classList.add('show');
+    var okBtn = form.querySelector('button[type="submit"]');
+    if (okBtn) okBtn.disabled = true;
+    var title = form.querySelector('h2, h3');
+    if (title) title.style.display = 'none';
+    window.scrollTo({ top: form.getBoundingClientRect().top + window.scrollY - 120, behavior: 'smooth' });
+  }
+
+  var forms = document.querySelectorAll('form.quote-form');
+  forms.forEach(function (form) {
+    // live re-validation on blur / input
+    form.querySelectorAll('input, select, textarea').forEach(function (el) {
+      el.addEventListener('blur', function () { validateField(el); });
+      el.addEventListener('input', function () {
+        if (fieldWrap(el).classList.contains('invalid')) validateField(el);
+      });
+      el.addEventListener('change', function () {
+        if (fieldWrap(el).classList.contains('invalid')) validateField(el);
+      });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!validateForm(form)) return;
+
+      var btn = form.querySelector('button[type="submit"]');
+      var originalText = btn ? btn.textContent : '';
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Sending\u2026';
+      }
+
+      var isDemo = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+
+      function done() {
+        showSuccess(form);
+        var note = form.parentElement.querySelector('.form-success .demo-note');
+        if (note && isDemo) note.style.display = 'block';
+      }
+
+      if (isDemo) {
+        // Demo mode: no endpoint configured. Simulate a send so the
+        // buyer can preview the success state before wiring FormSubmit.
+        setTimeout(done, 700);
+        return;
+      }
+
+      var data = {
+        name: form.querySelector('[name="name"]').value.trim(),
+        phone: form.querySelector('[name="phone"]').value.trim(),
+        email: form.querySelector('[name="email"]').value.trim(),
+        service: form.querySelector('[name="service"]').value,
+        message: form.querySelector('[name="message"]').value.trim(),
+        _subject: 'New Quote Request — Lone Star Pro Wash',
+        _template: 'table'
+      };
+
+      fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Request failed');
+          done();
+        })
+        .catch(function () {
+          if (btn) {
+            btn.disabled = false;
+            btn.textContent = originalText;
+          }
+          var wrap = fieldWrap(form.querySelector('[name="name"]'));
+          var fallback = form.querySelector('.submit-error');
+          if (fallback) fallback.style.display = 'block';
+        });
+    });
+  });
+
+  /* ---------- Footer year ---------- */
+  var yearSpans = document.querySelectorAll('.js-year');
+  yearSpans.forEach(function (s) {
+    s.textContent = new Date().getFullYear();
+  });
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+12145550147">Call (214) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>
