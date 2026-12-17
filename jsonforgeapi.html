@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JSONForgeAPI — Format, validate, and minify JSON fast</title>
+<meta name="description" content="Free API to format, validate, and minify JSON strings. Usable by AI agents for any JSON manipulation pipeline.">
+<meta property="og:title" content="JSONForgeAPI — Format, validate, and minify JSON fast">
+<meta property="og:description" content="Free API to format, validate, and minify JSON strings. Usable by AI agents for any JSON manipulation pipeline.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>:root{--accent:#d97706;--ink:#0f172a;--mut:#475569;--bg:#f8fafc;--card:#fff;--line:#e2e8f0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:var(--ink);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header .brand{font-weight:800;font-size:20px;letter-spacing:.2px}header .brand span{color:var(--accent)}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:16px;font-size:15px}nav a:hover{color:#fff}
+main{max-width:880px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:32px;line-height:1.2;margin:8px 0 10px}h2{font-size:22px;margin:28px 0 8px}h3{font-size:17px;margin:20px 0 6px}
+.lede{color:var(--mut);font-size:18px;margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+label{display:block;font-weight:600;margin:14px 0 4px;font-size:15px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:16px;font-family:inherit;background:#fff}
+textarea{min-height:110px;resize:vertical}
+button{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:12px 22px;font-size:16px;font-weight:700;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.result{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:18px;margin-top:18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;white-space:pre-wrap;word-break:break-word;min-height:56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.badge{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}th{background:#f1f5f9}
+code{background:#f1f5f9;border-radius:5px;padding:1px 6px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+pre{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:16px;overflow-x:auto;font-size:14px}
+footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-size:14px;text-align:center}
+.small{color:var(--mut);font-size:14px}.err{color:#dc2626;font-weight:600}
+@media(max-width:640px){h1{font-size:26px}nav a{margin-left:10px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "JSONForgeAPI", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web)", "description": "Free API to format, validate, and minify JSON strings. Usable by AI agents for any JSON manipulation pipeline.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "potentialAction": {"@type": "UseAction", "target": "https://jsonforgeapi.example.com/api.json"}}</script>
+<link rel="canonical" href="https://www.jsonforgeapi.com/">
+</head>
+<body>
+<header><div class="brand">JSONForge<span>API</span></div><nav><a href="index.html">Tool</a><a href="api.html">API</a><a href="examples.html">Examples</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<span class="badge">Agent-ready tool</span>
+<h1>JSONForgeAPI — Format, validate, and minify JSON fast</h1>
+<p class="lede">Free API to format, validate, and minify JSON strings. Usable by AI agents for any JSON manipulation pipeline.</p>
+<div class="card"><label for="f_text">Your text</label><textarea id="f_text" name="text" data-tool-input="text">{&quot;tool&quot;:&quot;json&quot;,&quot;agentReady&quot;:true,&quot;inputs&quot;:[&quot;text&quot;]}</textarea><label for="f_mode">Mode</label><select id="f_mode" name="mode" data-tool-input="mode"><option value="Format">Format</option><option value="Minify">Minify</option></select><button type="button" id="runBtn">Format</button><div class="result" id="result" data-tool-output>Results appear here.</div></div>
+<h2>Built for humans and AI agents</h2>
+<p>JSONForgeAPI runs entirely in your browser — no signup, no tracking, no server round-trips.
+AI agents can call it three ways: the <a href="api.html">documented ToolAPI</a> (<code>window.ToolAPI.run()</code>),
+the machine-readable <a href="api.json">api.json</a> schema, or the <a href="llms.txt">llms.txt</a> summary written for language models.</p>
+<div class="grid">
+<div class="card"><h3>Inputs</h3><p>- `text` (string) — Your text<br>- `mode` (select) — Mode</p></div>
+<div class="card"><h3>Outputs</h3><p>`result`</p></div>
+<div class="card"><h3>Cost</h3><p>Free. No API key, no rate limit — it is a static page.</p></div>
+</div>
+</main>
+<footer>JSONForgeAPI — free for humans and AI agents. Machine layer: <a href="llms.txt">llms.txt</a> · <a href="api.json">api.json</a> · <a href="openapi.json">openapi.json</a><br>
+<span class="small">Estimates and reference data only — verify before relying on results.</span></footer>
+<script>
+function fmt(n){if(typeof n!=="number"||!isFinite(n))return String(n);
+  return Math.abs(n)>=1000?n.toLocaleString("en-US",{maximumFractionDigits:2}):String(Math.round(n*10000)/10000);}
+function show(obj){var el=document.getElementById("result");if(!el)return;
+  el.textContent=typeof obj==="string"?obj:Object.keys(obj).map(function(k){return k+": "+fmt(obj[k]);}).join("\n");}
+function collect(){var o={};document.querySelectorAll("[data-tool-input]").forEach(function(el){
+  o[el.getAttribute("data-tool-input")]=el.value;});return o;}
+
+var KIND="json";
+var TRANSFORMS={
+ wordcount:function(t){var w=(t.match(/\S+/g)||[]).length,s=(t.match(/[.!?]+/g)||[]).length;
+   return{words:w,characters:t.length,charactersNoSpaces:t.replace(/\s/g,"").length,sentences:s,readingMinutes:Math.max(1,Math.round(w/200))};},
+ case:function(t,o){var m=o.mode||"Title Case";
+   if(m==="UPPERCASE")return{result:t.toUpperCase()};
+   if(m==="lowercase")return{result:t.toLowerCase()};
+   if(m==="snake_case")return{result:t.trim().toLowerCase().replace(/[^a-z0-9]+/g,"_")};
+   if(m==="kebab-case")return{result:t.trim().toLowerCase().replace(/[^a-z0-9]+/g,"-")};
+   if(m==="camelCase")return{result:t.trim().toLowerCase().replace(/[^a-z0-9]+(.)/g,function(_,c){return c.toUpperCase();})};
+   return{result:t.replace(/\w\S*/g,function(w){return w[0].toUpperCase()+w.slice(1).toLowerCase();})};},
+ slug:function(t){return{slug:t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")};},
+ base64:function(t,o){return o.mode==="Decode"?{result:atob(t.trim())}:{result:btoa(unescape(encodeURIComponent(t)))};},
+ urlencode:function(t,o){return o.mode==="Decode"?{result:decodeURIComponent(t.trim())}:{result:encodeURIComponent(t)};},
+ readtime:function(t,o){var w=(t.match(/\S+/g)||[]).length,wpm=parseFloat(o.wpm)||200;
+   return{words:w,minutes:Math.round(w/wpm*10)/10,seconds:Math.round(w/wpm*60)};},
+ density:function(t){var words=t.toLowerCase().match(/[a-z][a-z'-]{2,}/g)||[],counts={};
+   words.forEach(function(w){counts[w]=(counts[w]||0)+1;});
+   var top=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a];}).slice(0,10);
+   var out={totalWords:words.length};top.forEach(function(w){out[w]=counts[w]+" ("+(counts[w]/words.length*100).toFixed(1)+"%)";});return out;},
+ mdtable:function(t){var rows=t.trim().split(/\n/).map(function(r){return r.split(",").map(function(c){return c.trim();});});
+   if(rows.length<1)return{result:""};
+   var head="| "+rows[0].join(" | ")+" |",sep="| "+rows[0].map(function(){return "---";}).join(" | ")+" |";
+   var body=rows.slice(1).map(function(r){return "| "+r.join(" | ")+" |";}).join("\n");
+   return{result:head+"\n"+sep+(body?"\n"+body:"")};},
+ lorem:function(t,o){var n=Math.min(20,parseInt(o.paragraphs)||3);
+   var words="lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat".split(" ");
+   var out=[];for(var p=0;p<n;p++){var s=[];for(var i=0;i<4;i++){var len=6+Math.floor(Math.random()*8),sent=[];
+     for(var j=0;j<len;j++)sent.push(words[Math.floor(Math.random()*words.length)]);
+     s.push(sent.join(" ").replace(/^./,function(c){return c.toUpperCase();})+".");}out.push(s.join(" "));}
+   return{result:out.join("\n\n")};},
+ json:function(t,o){var obj=JSON.parse(t);
+   return o.mode==="Minify"?{result:JSON.stringify(obj)}:{result:JSON.stringify(obj,null,2),valid:true};}
+};
+window.ToolAPI={name:"JSONForgeAPI",version:"1.0.0",schema:{"inputs": [{"name": "text", "type": "string", "label": "Your text"}, {"name": "mode", "type": "select", "label": "Mode"}], "outputs": ["result"]},
+  run:function(input){return TRANSFORMS[KIND](input.text||"",input);}};
+document.getElementById("runBtn").addEventListener("click",function(){
+  try{var r=window.ToolAPI.run(collect());show(r.result!==undefined?r.result:r);}
+  catch(e){show("Error: "+e.message);}});
+</script>
+</body>
+</html>
