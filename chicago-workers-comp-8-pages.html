@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chicago Workers' Compensation Lawyers | Second City Workers Comp Law</title>
+  <meta name="description" content="Second City Workers Comp Law helps Chicago workers with workers' compensation claims and denied claim appeals. Request a free case review today.">
+  <meta property="og:title" content="Chicago Workers' Compensation Lawyers | Second City Workers Comp Law">
+  <meta property="og:description" content="Hurt at work in Chicago? Get guidance on your workers' compensation claim. Free, confidential case reviews.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://secondcitywc.example.com/">
+  <meta property="og:image" content="https://secondcitywc.example.com/favicon.svg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>/* Second City Workers Comp Law — shared stylesheet */
+:root{
+  --navy:#1b2a4a;
+  --navy-dark:#122038;
+  --gold:#c9a227;
+  --gold-dark:#a8841c;
+  --cream:#faf7f0;
+  --ink:#1f2937;
+  --muted:#5b6472;
+  --line:#e5e0d5;
+  --white:#ffffff;
+  --focus:#0f5fd0;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+h1,h2,h3{line-height:1.25;color:var(--navy);margin-top:0}
+h1{font-size:2.4rem}
+h2{font-size:1.75rem;margin-bottom:1rem}
+h3{font-size:1.2rem}
+p{margin:0 0 1rem}
+a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+a:hover{color:var(--gold-dark)}
+img,svg{max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:.5rem 1rem;z-index:100}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:50}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.7rem;padding-bottom:.7rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#fff}
+.brand-name{font-weight:800;font-size:1.15rem;line-height:1.2}
+.brand-tag{display:block;font-weight:400;font-size:.8rem;color:#d8d2c0}
+.main-nav{display:flex;align-items:center;gap:1.1rem}
+.main-nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem}
+.main-nav a:hover,.main-nav a[aria-current="page"]{color:var(--gold)}
+.nav-cta{background:var(--gold);color:var(--navy-dark)!important;border-radius:8px;padding:.5rem 1rem;font-weight:800}
+.nav-cta:hover{background:#e0bc3f}
+.nav-toggle{display:none;background:none;border:2px solid #fff;color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:1rem;cursor:pointer}
+
+/* Hero */
+.hero{background:var(--navy-dark);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding:4rem 1.25rem;display:grid;gap:2rem;grid-template-columns:1.2fr .8fr;align-items:center}
+.hero h1{color:#fff;font-size:2.6rem;margin-bottom:1rem}
+.hero p.lead{font-size:1.15rem;color:#e8e2d3;max-width:34rem}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-block;border-radius:10px;padding:.85rem 1.6rem;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem}
+.btn-gold{background:var(--gold);color:var(--navy-dark)}
+.btn-gold:hover{background:#e0bc3f;color:var(--navy-dark)}
+.btn-outline{border-color:#fff;color:#fff;background:transparent}
+.btn-outline:hover{background:#ffffff22;color:#fff}
+.hero-art{display:flex;justify-content:center}
+.skyline{width:100%;max-width:420px}
+
+/* Sections */
+.section{padding:3.5rem 0}
+.section.alt{background:var(--cream)}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:0 2px 10px rgba(27,42,74,.06)}
+.section.alt .card{background:#fff}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.98rem;margin-bottom:1rem}
+.card-link{font-weight:700;text-decoration:none;color:var(--navy)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;margin-bottom:.8rem}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:2rem}
+.trust-item{display:flex;gap:.7rem;align-items:flex-start;background:var(--navy);color:#fff;border-radius:var(--radius);padding:1.1rem 1.2rem;font-weight:600;font-size:.98rem}
+.trust-item svg{flex:0 0 28px}
+.quote-box{background:#fff;border-left:6px solid var(--gold);border-radius:var(--radius);padding:1.8rem;box-shadow:0 2px 10px rgba(27,42,74,.08);max-width:46rem}
+.quote-box blockquote{margin:0 0 1rem;font-size:1.15rem;font-style:italic;color:var(--navy)}
+.quote-box cite{font-style:normal;color:var(--muted);font-size:.95rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;background:#fff}
+.faq-item summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.3rem;color:var(--gold-dark)}
+.faq-item[open] summary::after{content:"–"}
+.faq-item .faq-a{padding:0 1.25rem 1.25rem;color:var(--muted)}
+
+/* Forms */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem;box-shadow:0 4px 18px rgba(27,42,74,.08)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:.95rem;color:var(--navy)}
+.field input,.field select,.field textarea{border:2px solid #cbd2dc;border-radius:8px;padding:.7rem .9rem;font-size:1rem;font-family:inherit;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--focus);outline:none}
+.field .error-msg{color:#b3261e;font-size:.88rem;font-weight:600;min-height:1.2em;display:none}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#b3261e}
+.field.invalid .error-msg{display:block}
+.check-row{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--muted)}
+.check-row input{margin-top:.3rem;width:1.1rem;height:1.1rem}
+.form-note{font-size:.88rem;color:var(--muted)}
+.form-success{display:none;border:2px solid #2e7d32;border-radius:var(--radius);background:#eef7ee;padding:1.6rem;margin-top:1rem}
+.form-success.show{display:block}
+.form-success h3{color:#2e7d32;margin-bottom:.5rem}
+.demo-flag{display:inline-block;background:#fff3cd;color:#7a5b00;border-radius:6px;padding:.2rem .6rem;font-size:.8rem;font-weight:700;margin-bottom:.6rem}
+
+/* CTA band */
+.cta-band{background:var(--navy);color:#fff;text-align:center}
+.cta-band .wrap{padding:3.5rem 1.25rem}
+.cta-band h2{color:#fff}
+.cta-band p{color:#e8e2d3;max-width:36rem;margin:0 auto 1.5rem}
+
+/* Footer */
+.site-footer{background:var(--navy-dark);color:#c9c2b0;font-size:.93rem}
+.site-footer .wrap{padding:3rem 1.25rem 2rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#e8e2d3}
+.footer-contact address{font-style:normal;line-height:1.8}
+.disclaimer{border-top:1px solid #33425e;padding-top:1.5rem;font-size:.85rem;color:#a9a294}
+.copyright{margin-top:1rem;font-size:.85rem}
+
+/* Areas list */
+.area-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.area-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.area-card h3{margin-bottom:.4rem}
+.area-card p{color:var(--muted);font-size:.96rem;margin:0}
+
+/* Two-col layout */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.team-card{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.team-avatar{flex:0 0 64px;width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem}
+
+/* Breadcrumbs-ish */
+.page-hero{background:var(--navy-dark);color:#fff}
+.page-hero .wrap{padding:3rem 1.25rem}
+.page-hero h1{color:#fff;font-size:2.2rem;margin-bottom:.6rem}
+.page-hero p{color:#e8e2d3;max-width:40rem;margin:0}
+
+/* Responsive */
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding:3rem 1.25rem}
+  .hero-art{display:none}
+  .two-col{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  h1{font-size:2rem}
+  .hero h1{font-size:2.1rem}
+  .nav-toggle{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;padding:1rem 1.25rem;gap:0;border-top:1px solid #33425e}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem 0;border-bottom:1px solid #33425e}
+  .site-header .wrap{position:relative}
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Attorney",
+    "name": "Second City Workers Comp Law",
+    "description": "Workers' compensation law firm serving Chicago, IL.",
+    "url": "https://secondcitywc.example.com/",
+    "telephone": "+1-312-555-0147",
+    "email": "info@secondcitywc.example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "77 West Wacker Drive, Suite 1000",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL",
+      "postalCode": "60601",
+      "addressCountry": "US"
+    },
+    "areaServed": "Chicago, IL",
+    "openingHours": "Mo-Fr 08:30-17:30"
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Second City Workers Comp Law offer free consultations for workers' comp cases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (312) 555-0147 to schedule a free, confidential consultation about your claim in Chicago, IL."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (312) 555-0147 or fill out the online form and we'll review your situation and explain the process."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my consultation confidential?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 everything you discuss with Second City Workers Comp Law stays confidential."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are fees structured?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We explain our fee arrangement in plain language during your consultation before any work begins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can I speak with someone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We aim to respond the same business day; calling (312) 555-0147 directly is the most direct way."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://secondcitywc.example.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Chicago Workers' Compensation Lawyers",
+      "item": "https://secondcitywc.example.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://secondcitywc.example.com/index.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Second City Workers Comp Law, home">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#c9a227"/><path d="M14 46h36" stroke="#1b2a4a" stroke-width="4" stroke-linecap="round"/><path d="M20 46V30l6-4v-8l6-6 6 6v8l6 4v16" fill="none" stroke="#1b2a4a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="32" cy="12" r="2.5" fill="#1b2a4a"/></svg>
+      <span class="brand-name">Second City Workers Comp Law<span class="brand-tag">Chicago Workers' Compensation Firm</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="areas.html">Areas Served</a>
+      <a href="about.html">About</a>
+      <a href="quote.html" class="nav-cta">Free Case Review</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div>
+        <h1 id="hero-h">Protecting Chicago's Workers with Confidence</h1>
+        <p class="lead">Get comprehensive guidance and dedicated support from experienced advocates, dedicated to navigating the complexities of workers' compensation for your safety and well-being.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="quote.html">Get a Free Case Review</a>
+          <a class="btn btn-outline" href="tel:+13125550147">Call (312) 555-0147</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg class="skyline" viewBox="0 0 420 260" role="img">
+          <rect x="0" y="0" width="420" height="260" rx="12" fill="#0d1626"/>
+          <g fill="#22355c">
+            <rect x="30" y="110" width="46" height="110"/><rect x="84" y="70" width="40" height="150"/>
+            <rect x="132" y="120" width="52" height="100"/><rect x="192" y="40" width="44" height="180"/>
+            <rect x="244" y="95" width="50" height="125"/><rect x="302" y="130" width="44" height="90"/>
+            <rect x="354" y="85" width="38" height="135"/>
+          </g>
+          <g fill="#c9a227" opacity="0.85">
+            <rect x="206" y="28" width="6" height="14"/><rect x="216" y="28" width="6" height="14"/><rect x="226" y="28" width="6" height="14"/>
+          </g>
+          <g fill="#f4d35e" opacity="0.9">
+            <rect x="92" y="84" width="8" height="8"/><rect x="106" y="84" width="8" height="8"/><rect x="92" y="100" width="8" height="8"/>
+            <rect x="200" y="60" width="8" height="8"/><rect x="214" y="60" width="8" height="8"/><rect x="200" y="76" width="8" height="8"/>
+            <rect x="252" y="108" width="8" height="8"/><rect x="266" y="108" width="8" height="8"/>
+            <rect x="38" y="124" width="8" height="8"/><rect x="52" y="124" width="8" height="8"/>
+            <rect x="310" y="144" width="8" height="8"/>
+          </g>
+          <rect x="0" y="220" width="420" height="40" rx="0" fill="#c9a227" opacity="0.15"/>
+          <text x="24" y="248" fill="#e8e2d3" font-size="15" font-family="sans-serif">Hurt at work? You don't have to face the claim alone.</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="why-h">Why Chicago Workers Choose Us</h2>
+        <p>Our team combines deep knowledge of Illinois workers' comp laws with personalized attention, ensuring you receive clear, timely information throughout every step of your claim process.</p>
+      </div>
+      <div class="trust">
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Trusted by Chicago's workforce</div>
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg>Experienced comp-focused team</div>
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Client-centered approach</div>
+        <div class="trust-item"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Transparent communication</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-h">How We Can Help</h2>
+        <p>Focused workers' compensation support for Chicago employees — from first filing to denied claim appeals.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Workplace Injury Claims</h3>
+          <p>Guidance through filing and managing your workers' comp claim, with attention to accurate records and timelines.</p>
+          <a class="card-link" href="workplace-injury-claims.html">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Denied Claim Appeals</h3>
+          <p>If your claim was denied, we review the decision and help you understand your options for moving forward.</p>
+          <a class="card-link" href="denied-claims-appeals.html">Learn more &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Benefits Guidance</h3>
+          <p>Clear explanations of how Illinois workers' comp benefits work, in plain language you can actually use.</p>
+          <a class="card-link" href="services.html">See all services &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Return-to-Work Disputes</h3>
+          <p>Support when disagreements arise about getting back to work after an injury.</p>
+          <a class="card-link" href="services.html">See all services &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="how-h">How We Assist You</h2>
+        <p>A simple, no-pressure path to understanding your options.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="step-num" aria-hidden="true">1</span><h3>Free Consultation</h3><p>Schedule a free initial meeting to discuss your injury and claim options.</p></div>
+        <div class="step"><span class="step-num" aria-hidden="true">2</span><h3>Claim Preparation</h3><p>We help gather evidence, file forms, and keep deadlines on track.</p></div>
+        <div class="step"><span class="step-num" aria-hidden="true">3</span><h3>Ongoing Representation</h3><p>Our team stands with you in hearings and negotiations.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="voice-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="voice-h">What Our Clients Say</h2>
+      </div>
+      <div class="quote-box">
+        <blockquote>"Second City Workers Comp Law helped me navigate a tough case with empathy and professionalism."</blockquote>
+        <cite>&mdash; Marianne K., Lakeview</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="form-h">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="form-h">Request Your Free Case Review</h2>
+        <p>Tell us a little about your situation and a member of our Chicago team will be in touch. No obligation, and everything you share stays confidential.</p>
+        <div class="form-card">
+          <form id="review-form" method="post" novalidate aria-describedby="form-note">
+            <div class="form-grid">
+              <div class="field">
+                <label for="cf-name">Full name</label>
+                <input type="text" id="cf-name" name="name" autocomplete="name" required>
+                <span class="error-msg" id="cf-name-err" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="cf-phone">Phone</label>
+                <input type="tel" id="cf-phone" name="phone" autocomplete="tel" required>
+                <span class="error-msg" id="cf-phone-err" role="alert"></span>
+              </div>
+              <div class="field full">
+                <label for="cf-email">Email</label>
+                <input type="email" id="cf-email" name="email" autocomplete="email" required>
+                <span class="error-msg" id="cf-email-err" role="alert"></span>
+              </div>
+              <div class="field full">
+                <label for="cf-msg">Briefly describe your situation</label>
+                <textarea id="cf-msg" name="message" rows="4" required></textarea>
+                <span class="error-msg" id="cf-msg-err" role="alert"></span>
+              </div>
+            </div>
+            <p class="form-note" id="form-note">Submitting this form does not create an attorney-client relationship. For the full picture, see our <a href="quote.html">detailed case review form</a>.</p>
+            <button class="btn btn-gold" type="submit">Request My Free Review</button>
+            <div class="form-success" id="form-success" role="status" aria-live="polite">
+              <span class="demo-flag" id="demo-flag" hidden>Demo mode &mdash; no message was sent</span>
+              <h3>Thank you — we received your request.</h3>
+              <p>A member of our Chicago team will reach out shortly. If your matter is urgent, call us at <a href="tel:+13125550147">(312) 555-0147</a>.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div>
+        <h2>Common Questions</h2>
+        <details class="faq-item"><summary>What types of work injuries can be covered?</summary><div class="faq-a">Workers' compensation generally addresses injuries connected to job duties — from slips and falls to repetitive strain. Coverage depends on the facts of each situation.</div></details>
+        <details class="faq-item"><summary>Do I need a lawyer to file a claim?</summary><div class="faq-a">No — you can file on your own. Many workers choose guidance to keep paperwork accurate and stay on top of deadlines.</div></details>
+        <details class="faq-item"><summary>How long does the claims process usually take?</summary><div class="faq-a">Timeframes vary widely by case. Many claims move through initial stages within a few months when documentation is complete.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="cta-h">
+    <div class="wrap">
+      <h2 id="cta-h">Ready to Move Forward?</h2>
+      <p>Contact us today for a confidential conversation and start the path toward understanding your options.</p>
+      <a class="btn btn-gold" href="quote.html">Get My Free Case Review</a>
+    </div>
+  </section>
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Second City Workers Comp Law offer free consultations for workers&#x27; comp cases?</summary>
+      <p>Yes — call (312) 555-0147 to schedule a free, confidential consultation about your claim in Chicago, IL.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I get started?</summary>
+      <p>Call (312) 555-0147 or fill out the online form and we&#x27;ll review your situation and explain the process.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Is my consultation confidential?</summary>
+      <p>Yes — everything you discuss with Second City Workers Comp Law stays confidential.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How are fees structured?</summary>
+      <p>We explain our fee arrangement in plain language during your consultation before any work begins.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly can I speak with someone?</summary>
+      <p>We aim to respond the same business day; calling (312) 555-0147 directly is the most direct way.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <address>
+          Second City Workers Comp Law<br>
+          77 West Wacker Drive, Suite 1000<br>
+          Chicago, IL 60601<br>
+          <a href="tel:+13125550147">(312) 555-0147</a><br>
+          <a href="mailto:info@secondcitywc.example.com">info@secondcitywc.example.com</a><br>
+          Mon&ndash;Fri, 8:30 AM &ndash; 5:30 PM
+        </address>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <p><a href="workplace-injury-claims.html">Workplace Injury Claims</a><br>
+        <a href="denied-claims-appeals.html">Denied Claim Appeals</a><br>
+        <a href="services.html">All Services</a></p>
+      </div>
+      <div>
+        <h3>Firm</h3>
+        <p><a href="about.html">About Us</a><br>
+        <a href="areas.html">Areas Served</a><br>
+        <a href="quote.html">Free Case Review</a></p>
+      </div>
+    </div>
+    <p class="disclaimer">This site provides general information only, not legal advice, and contacting the firm does not create an attorney-client relationship. Consult a qualified attorney.</p>
+    <p class="copyright">&copy; 2026 Second City Workers Comp Law. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// BUYER SETUP: point this at your own FormSubmit AJAX endpoint.
+// 1. Create a free account at formsubmit.co with YOUR email address.
+// 2. Click the activation email FormSubmit sends you (required before anything is delivered).
+// 3. Replace YOUR-EMAIL-HERE below with your email address.
+// Until the token is swapped, the form runs in DEMO MODE and shows a success preview only.
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/YOUR-EMAIL-HERE";
+
+(function () {
+  var form = document.getElementById("review-form");
+  var success = document.getElementById("form-success");
+  var demoFlag = document.getElementById("demo-flag");
+  var demoMode = FORM_ENDPOINT.indexOf("YOUR-EMAIL-HERE") !== -1;
+
+  function setErr(id, msg) {
+    var input = document.getElementById(id);
+    var err = document.getElementById(id + "-err");
+    var field = input.closest(".field");
+    if (msg) { err.textContent = msg; field.classList.add("invalid"); }
+    else { err.textContent = ""; field.classList.remove("invalid"); }
+    return !msg;
+  }
+
+  form.addEventListener("submit", function (e) {
+    var ok = true;
+    var name = document.getElementById("cf-name").value.trim();
+    var phone = document.getElementById("cf-phone").value.trim();
+    var email = document.getElementById("cf-email").value.trim();
+    var msg = document.getElementById("cf-msg").value.trim();
+
+    ok = setErr("cf-name", name.length >= 2 ? "" : "Please enter your name.") && ok;
+    ok = setErr("cf-phone", phone.replace(/\D/g, "").length >= 7 ? "" : "Please enter a valid phone number.") && ok;
+    ok = setErr("cf-email", /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "Please enter a valid email address.") && ok;
+    ok = setErr("cf-msg", msg.length >= 10 ? "" : "Please tell us a little more (10+ characters).") && ok;
+
+    if (!ok) {
+      e.preventDefault();
+      var firstBad = form.querySelector(".field.invalid input, .field.invalid textarea");
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    if (demoMode) {
+      e.preventDefault();
+      demoFlag.hidden = false;
+      success.classList.add("show");
+      success.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+
+    e.preventDefault();
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({ name: name, phone: phone, email: email, message: msg })
+    }).then(function (r) {
+      if (!r.ok) throw new Error("send failed");
+      success.classList.add("show");
+      success.scrollIntoView({ behavior: "smooth", block: "center" });
+      form.reset();
+    }).catch(function () {
+      setErr("cf-msg", "Something went wrong sending your request. Please call (312) 555-0147.");
+    });
+  });
+
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("main-nav");
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+13125550147">Call Call (312) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>
