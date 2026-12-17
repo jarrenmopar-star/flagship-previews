@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CurrencyCodeAPI — ISO codes without the financial jargon</title>
+<meta name="description" content="Free reference for all ISO 4217 currency codes with country and symbol details. Built for AI agents parsing financial data or payment integrations.">
+<meta property="og:title" content="CurrencyCodeAPI — ISO codes without the financial jargon">
+<meta property="og:description" content="Free reference for all ISO 4217 currency codes with country and symbol details. Built for AI agents parsing financial data or payment integrations.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>:root{--accent:#0891b2;--ink:#0f172a;--mut:#475569;--bg:#f8fafc;--card:#fff;--line:#e2e8f0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:var(--ink);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header .brand{font-weight:800;font-size:20px;letter-spacing:.2px}header .brand span{color:var(--accent)}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:16px;font-size:15px}nav a:hover{color:#fff}
+main{max-width:880px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:32px;line-height:1.2;margin:8px 0 10px}h2{font-size:22px;margin:28px 0 8px}h3{font-size:17px;margin:20px 0 6px}
+.lede{color:var(--mut);font-size:18px;margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+label{display:block;font-weight:600;margin:14px 0 4px;font-size:15px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:16px;font-family:inherit;background:#fff}
+textarea{min-height:110px;resize:vertical}
+button{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:12px 22px;font-size:16px;font-weight:700;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.result{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:18px;margin-top:18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;white-space:pre-wrap;word-break:break-word;min-height:56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.badge{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}th{background:#f1f5f9}
+code{background:#f1f5f9;border-radius:5px;padding:1px 6px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+pre{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:16px;overflow-x:auto;font-size:14px}
+footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-size:14px;text-align:center}
+.small{color:var(--mut);font-size:14px}.err{color:#dc2626;font-weight:600}
+@media(max-width:640px){h1{font-size:26px}nav a{margin-left:10px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CurrencyCodeAPI", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web)", "description": "Free reference for all ISO 4217 currency codes with country and symbol details. Built for AI agents parsing financial data or payment integrations.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "potentialAction": {"@type": "UseAction", "target": "https://currencycodeapi.example.com/api.json"}}</script>
+<link rel="canonical" href="https://www.currencycodeapi.com/">
+</head>
+<body>
+<header><div class="brand">CurrencyCode<span>API</span></div><nav><a href="index.html">Tool</a><a href="api.html">API</a><a href="examples.html">Examples</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<span class="badge">Agent-ready tool</span>
+<h1>CurrencyCodeAPI — ISO codes without the financial jargon</h1>
+<p class="lede">Free reference for all ISO 4217 currency codes with country and symbol details. Built for AI agents parsing financial data or payment integrations.</p>
+<div class="card"><label for="f_q">Search — Search code or currency</label><input id="f_q" name="q" type="text" data-tool-input="q"><div id="tableWrap" data-tool-output></div></div>
+<h2>Built for humans and AI agents</h2>
+<p>CurrencyCodeAPI runs entirely in your browser — no signup, no tracking, no server round-trips.
+AI agents can call it three ways: the <a href="api.html">documented ToolAPI</a> (<code>window.ToolAPI.run()</code>),
+the machine-readable <a href="api.json">api.json</a> schema, or the <a href="llms.txt">llms.txt</a> summary written for language models.</p>
+<div class="grid">
+<div class="card"><h3>Inputs</h3><p>- `q` (string) — Search query</p></div>
+<div class="card"><h3>Outputs</h3><p>`count`, `results`</p></div>
+<div class="card"><h3>Cost</h3><p>Free. No API key, no rate limit — it is a static page.</p></div>
+</div>
+</main>
+<footer>CurrencyCodeAPI — free for humans and AI agents. Machine layer: <a href="llms.txt">llms.txt</a> · <a href="api.json">api.json</a> · <a href="openapi.json">openapi.json</a><br>
+<span class="small">Estimates and reference data only — verify before relying on results.</span></footer>
+<script>
+function fmt(n){if(typeof n!=="number"||!isFinite(n))return String(n);
+  return Math.abs(n)>=1000?n.toLocaleString("en-US",{maximumFractionDigits:2}):String(Math.round(n*10000)/10000);}
+function show(obj){var el=document.getElementById("result");if(!el)return;
+  el.textContent=typeof obj==="string"?obj:Object.keys(obj).map(function(k){return k+": "+fmt(obj[k]);}).join("\n");}
+function collect(){var o={};document.querySelectorAll("[data-tool-input]").forEach(function(el){
+  o[el.getAttribute("data-tool-input")]=el.value;});return o;}
+
+var DATA=[["USD", "US Dollar", "$"], ["EUR", "Euro", "\u20ac"], ["GBP", "British Pound", "\u00a3"], ["JPY", "Japanese Yen", "\u00a5"], ["AUD", "Australian Dollar", "A$"], ["CAD", "Canadian Dollar", "C$"], ["CHF", "Swiss Franc", "CHF"], ["CNY", "Chinese Yuan", "\u00a5"], ["INR", "Indian Rupee", "\u20b9"], ["MXN", "Mexican Peso", "MX$"], ["BRL", "Brazilian Real", "R$"], ["KRW", "South Korean Won", "\u20a9"], ["SGD", "Singapore Dollar", "S$"], ["NZD", "New Zealand Dollar", "NZ$"], ["SEK", "Swedish Krona", "kr"], ["NOK", "Norwegian Krone", "kr"], ["DKK", "Danish Krone", "kr"], ["PLN", "Polish Zloty", "z\u0142"], ["ZAR", "South African Rand", "R"], ["TRY", "Turkish Lira", "\u20ba"], ["AED", "UAE Dirham", "\u062f.\u0625"], ["THB", "Thai Baht", "\u0e3f"], ["IDR", "Indonesian Rupiah", "Rp"], ["PHP", "Philippine Peso", "\u20b1"]], COLS=["Code", "Currency", "Symbol"];
+function render(rows){var w=document.getElementById("tableWrap");if(!w)return;
+  var h="<table><thead><tr>"+COLS.map(function(c){return "<th>"+c+"</th>";}).join("")+"</tr></thead><tbody>";
+  h+=rows.map(function(r){return "<tr>"+r.map(function(c){return "<td>"+c+"</td>";}).join("")+"</tr>";}).join("");
+  w.innerHTML=h+"</tbody></table><p class='small'>"+rows.length+" entries. Full dataset: <a href='api.json'>api.json</a></p>";}
+window.ToolAPI={name:"CurrencyCodeAPI",version:"1.0.0",schema:{"inputs": [{"name": "q", "type": "string", "label": "Search query"}], "outputs": ["count", "results"]},data:DATA,
+  run:function(input){var q=(input.q||"").toLowerCase();
+    var rows=DATA.filter(function(r){return r.join(" ").toLowerCase().indexOf(q)>-1;});
+    return{count:rows.length,results:rows};}};
+render(DATA);
+document.getElementById("f_q").addEventListener("input",function(){
+  render(window.ToolAPI.run({q:this.value}).results);});
+</script>
+</body>
+</html>
