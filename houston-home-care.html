@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In-Home Senior Care in Houston, TX | Bayou Home Senior Care</title>
+  <meta name="description" content="Bayou Home Senior Care brings compassionate in-home care to Houston families — personal care, companionship, and respite. Free in-home assessment.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="In-Home Senior Care in Houston, TX | Bayou Home Senior Care">
+  <meta property="og:description" content="Compassionate in-home senior care across Houston — personal care, companionship, and respite. Request your free in-home assessment.">
+  <meta property="og:url" content="https://bayouhomecare.com/index.html">
+  <meta property="og:image" content="https://bayouhomecare.com/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://bayouhomecare.com/index.html">
+  <style>/* Bayou Home Senior Care — design tokens + global styles
+   Warm trust palette. All text pairs meet WCAG AA (4.5:1). */
+:root {
+  --teal-900: #0a3a39;
+  --teal-800: #0e5e5c;
+  --teal-700: #14706d;
+  --gold-600: #c07f1e;
+  --gold-500: #e8a33d;
+  --gold-100: #f9ecd2;
+  --cream: #fbf7ef;
+  --cream-2: #f4eddd;
+  --ink: #1f2a2a;
+  --ink-soft: #415252;
+  --white: #ffffff;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(10, 58, 57, .10);
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; font-family: var(--font); color: var(--ink); background: var(--cream);
+  line-height: 1.65; -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; height: auto; }
+a { color: var(--teal-800); }
+a:hover { color: var(--teal-700); }
+:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 2px; border-radius: 4px; }
+
+.container { width: min(1120px, 92%); margin-inline: auto; }
+.section { padding: 4rem 0; }
+.section-alt { background: var(--cream-2); }
+h1, h2, h3 { line-height: 1.2; color: var(--teal-900); margin: 0 0 .6em; }
+h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+h3 { font-size: 1.25rem; }
+p.lead { font-size: 1.15rem; color: var(--ink-soft); max-width: 44em; }
+.eyebrow {
+  display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--teal-700); margin-bottom: .5rem;
+}
+
+/* Skip link + header */
+.skip-link {
+  position: absolute; left: -9999px; top: 0; background: var(--teal-900); color: #fff;
+  padding: .75rem 1.25rem; z-index: 200; border-radius: 0 0 8px 0;
+}
+.skip-link:focus { left: 0; }
+.site-header {
+  background: var(--white); border-bottom: 3px solid var(--gold-500);
+  position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 12px rgba(10,58,57,.06);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 0; }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--teal-900); }
+.brand-text { font-size: 1.2rem; font-weight: 600; }
+.brand-text strong { display: block; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--teal-700); }
+#primary-nav ul { display: flex; align-items: center; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+#primary-nav a:not(.btn) { text-decoration: none; color: var(--ink); font-weight: 600; padding: .4rem .2rem; }
+#primary-nav a:not(.btn):hover { color: var(--teal-700); }
+#primary-nav a[aria-current="page"] { color: var(--teal-800); border-bottom: 3px solid var(--gold-500); }
+.nav-toggle { display: none; background: none; border: 2px solid var(--teal-800); border-radius: 8px; padding: .45rem .6rem; cursor: pointer; }
+.nav-toggle span { display: block; width: 24px; height: 3px; background: var(--teal-800); margin: 5px 0; border-radius: 2px; }
+
+/* Buttons */
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700; cursor: pointer;
+  padding: .85rem 1.7rem; border-radius: 999px; border: 2px solid transparent;
+  transition: transform .12s ease, box-shadow .12s ease; text-align: center;
+}
+.btn-primary { background: var(--teal-800); color: #fff; box-shadow: 0 6px 18px rgba(14,94,92,.28); }
+.btn-primary:hover { background: var(--teal-900); color: #fff; transform: translateY(-2px); }
+.btn-gold { background: var(--gold-500); color: var(--teal-900); }
+.btn-gold:hover { background: var(--gold-600); color: #fff; transform: translateY(-2px); }
+.btn-outline { background: transparent; color: var(--teal-800); border-color: var(--teal-800); }
+.btn-outline:hover { background: var(--teal-800); color: #fff; }
+.btn-light { background: #fff; color: var(--teal-900); }
+.btn-light:hover { background: var(--gold-100); color: var(--teal-900); }
+
+/* Hero */
+.hero {
+  position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(135deg, var(--teal-900) 0%, var(--teal-800) 60%, #14655f 100%);
+  padding: 4.5rem 0 5.5rem;
+}
+.hero h1 { color: #fff; max-width: 16em; }
+.hero .lead { color: #e9f3f1; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
+.hero-art { position: relative; min-height: 300px; }
+.hero-art svg { width: 100%; height: auto; display: block; }
+.hero-wave { position: absolute; bottom: -1px; left: 0; width: 100%; display: block; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.75rem; }
+.hero-note { margin-top: 1rem; font-size: .95rem; color: #d7e8e5; }
+.hero-note a { color: #fff; font-weight: 700; }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+.card {
+  background: var(--white); border-radius: var(--radius); padding: 1.75rem;
+  box-shadow: var(--shadow); border-top: 5px solid var(--gold-500);
+  display: flex; flex-direction: column; gap: .6rem;
+}
+.card h3 { margin-bottom: .2rem; }
+.card p { color: var(--ink-soft); margin: 0 0 .5rem; flex-grow: 1; }
+.card .btn { align-self: flex-start; margin-top: .5rem; }
+.card-icon {
+  width: 54px; height: 54px; border-radius: 50%; background: var(--gold-100);
+  display: flex; align-items: center; justify-content: center; margin-bottom: .4rem;
+}
+
+/* Trust band */
+.trust-band { background: var(--teal-900); color: #fff; padding: 2.75rem 0; }
+.trust-band h2 { color: #fff; }
+.trust-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; list-style: none; padding: 0; margin: 1.5rem 0 0; }
+.trust-list li { display: flex; gap: .75rem; align-items: flex-start; }
+.trust-list svg { flex: 0 0 28px; margin-top: .15rem; }
+.trust-list span { color: #e9f3f1; }
+
+/* Steps */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-top: 2rem; counter-reset: step; }
+.step { background: var(--white); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); position: relative; }
+.step::before {
+  counter-increment: step; content: counter(step);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 50%; background: var(--teal-800);
+  color: #fff; font-weight: 800; font-size: 1.25rem; margin-bottom: .75rem;
+}
+
+/* Testimonials */
+.testimonial { background: var(--white); border-radius: var(--radius); padding: 1.75rem; box-shadow: var(--shadow); border-left: 6px solid var(--teal-700); }
+.testimonial blockquote { margin: 0 0 .75rem; font-style: italic; color: var(--ink-soft); }
+.testimonial cite { font-style: normal; font-weight: 700; color: var(--teal-900); }
+.stars { color: var(--gold-600); letter-spacing: .15em; margin-bottom: .5rem; }
+
+/* Checklist */
+.checklist { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: .7rem; }
+.checklist li { display: flex; gap: .7rem; align-items: flex-start; color: var(--ink-soft); }
+.checklist svg { flex: 0 0 24px; margin-top: .2rem; }
+
+/* FAQ */
+.faq details { background: var(--white); border-radius: 10px; margin-bottom: .8rem; box-shadow: var(--shadow); }
+.faq summary { padding: 1.1rem 1.4rem; font-weight: 700; color: var(--teal-900); cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; float: right; font-size: 1.4rem; color: var(--gold-600); }
+.faq details[open] summary::after { content: "–"; }
+.faq .faq-body { padding: 0 1.4rem 1.3rem; color: var(--ink-soft); }
+
+/* Areas */
+.area-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.area-card { background: var(--white); border-radius: var(--radius); padding: 1.4rem; box-shadow: var(--shadow); border-top: 4px solid var(--teal-700); }
+.area-card h3 { margin-bottom: .3rem; }
+.area-card p { color: var(--ink-soft); margin: 0; font-size: .97rem; }
+
+/* Forms */
+.form-card { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 2rem; max-width: 760px; margin-inline: auto; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.form-field { display: flex; flex-direction: column; gap: .35rem; }
+.form-field.full { grid-column: 1 / -1; }
+.form-field label { font-weight: 700; color: var(--teal-900); font-size: .95rem; }
+.form-field label .req { color: #a33b1f; }
+.form-field input, .form-field select, .form-field textarea {
+  font: inherit; padding: .75rem .9rem; border: 2px solid #d9d2c0; border-radius: 10px;
+  background: var(--cream); color: var(--ink); width: 100%;
+}
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+  outline: none; border-color: var(--teal-700); box-shadow: 0 0 0 3px rgba(20,112,109,.18);
+}
+.field-error { color: #a33b1f; font-size: .88rem; font-weight: 600; min-height: 1.2em; }
+.form-field.invalid input, .form-field.invalid select, .form-field.invalid textarea { border-color: #a33b1f; }
+.radio-row { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: .4rem 0; }
+.radio-row label { font-weight: 400; display: flex; gap: .5rem; align-items: center; cursor: pointer; }
+.consent { display: flex; gap: .6rem; align-items: flex-start; font-size: .95rem; color: var(--ink-soft); }
+.consent input { width: 1.25rem; height: 1.25rem; margin-top: .2rem; }
+.form-success {
+  background: #eef7ee; border: 2px solid var(--teal-700); border-radius: var(--radius);
+  padding: 2.5rem 2rem; text-align: center; max-width: 760px; margin-inline: auto;
+}
+.form-success h2 { color: var(--teal-900); }
+.form-success svg { margin-bottom: 1rem; }
+.form-privacy { font-size: .88rem; color: var(--ink-soft); margin-top: 1rem; }
+
+/* CTA band */
+.cta-band {
+  background: linear-gradient(120deg, var(--gold-500), var(--gold-600));
+  color: var(--teal-900); padding: 3.5rem 0; text-align: center;
+}
+.cta-band h2 { color: var(--teal-900); }
+.cta-band p { max-width: 40em; margin: 0 auto 1.5rem; font-size: 1.1rem; }
+.cta-band .btn { margin: .25rem; }
+
+/* Disclaimer */
+.disclaimer {
+  border-left: 5px solid var(--gold-600); background: var(--gold-100);
+  padding: 1rem 1.25rem; border-radius: 0 10px 10px 0; color: var(--ink-soft);
+  font-size: .95rem; margin: 2.5rem 0 0;
+}
+.disclaimer strong { color: var(--teal-900); }
+
+/* Footer */
+.site-footer { background: var(--teal-900); color: #d7e8e5; padding: 3rem 0 1.5rem; margin-top: 0; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; }
+.site-footer h3 { color: #fff; font-size: 1.05rem; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+.site-footer a { color: #d7e8e5; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.18); margin-top: 2rem; padding-top: 1.25rem; font-size: .88rem; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; }
+.footer-bottom .disclaimer-mini { max-width: 46em; }
+
+/* Page hero (inner pages) */
+.page-hero { background: linear-gradient(135deg, var(--teal-900), var(--teal-800)); color: #fff; padding: 3.25rem 0; }
+.page-hero h1 { color: #fff; margin-bottom: .4rem; }
+.page-hero .lead { color: #e9f3f1; margin: 0; }
+.breadcrumb { font-size: .9rem; margin-bottom: 1rem; color: #cfe3df; }
+.breadcrumb a { color: #fff; }
+
+/* Two-column content */
+.split { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3rem; align-items: start; }
+
+/* Contact cards on quote page */
+.contact-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin: 2.5rem 0; }
+.contact-card { background: var(--white); border-radius: var(--radius); padding: 1.4rem; box-shadow: var(--shadow); text-align: center; }
+.contact-card a.big { font-size: 1.2rem; font-weight: 800; text-decoration: none; color: var(--teal-800); }
+
+@media (max-width: 860px) {
+  .hero-grid, .split { grid-template-columns: 1fr; }
+  .hero-art { order: -1; min-height: 0; max-width: 420px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .nav-toggle { display: block; }
+  #primary-nav { display: none; width: 100%; }
+  #primary-nav.open { display: block; }
+  #primary-nav ul { flex-direction: column; align-items: stretch; gap: 0; padding: .5rem 0 1rem; }
+  #primary-nav li { border-top: 1px solid var(--cream-2); }
+  #primary-nav a:not(.btn) { display: block; padding: .7rem .2rem; }
+  #primary-nav .btn { margin-top: .8rem; }
+  .header-inner { flex-wrap: wrap; }
+  .section { padding: 2.75rem 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Bayou Home Senior Care",
+    "description": "In-home senior care services in Houston, Texas: personal care assistance, companionship and homemaking, and respite care.",
+    "url": "https://bayouhomecare.com/",
+    "telephone": "+1-713-555-0134",
+    "email": "hello@bayouhomecare.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2100 Travis Street, Suite 400",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77002",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      "Houston, TX", "Katy, TX", "Sugar Land, TX", "The Woodlands, TX",
+      "Pearland, TX", "Spring, TX", "Cypress, TX", "Pasadena, TX"
+    ],
+    "openingHours": "Mo-Fr 08:00-18:00",
+    "priceRange": "Free assessment"
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I arrange in-home care with Bayou Home Senior Care?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (713) 555-0134 for a free in-home assessment in Houston, TX; we'll discuss your needs and build a care plan around them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing handled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide a written service agreement with clear hourly rates before care begins; costs vary by schedule and needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I meet the caregiver first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 we arrange introductions before care starts so you and your family feel comfortable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can care begin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start dates vary based on scheduling; call (713) 555-0134 and we'll find the earliest opening that works for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas does Bayou Home Senior Care serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bayou Home Senior Care provides in-home care across Houston, TX and nearby neighborhoods."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://bayouhomecare.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "In",
+      "item": "https://bayouhomecare.com/index.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bayou Home Senior Care — home">
+        <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path d="M24 42S8 30.5 8 18.6C8 11.9 13.2 7 19.4 7c2.5 0 4.6 1.5 4.6 1.5S26.1 7 28.6 7C34.8 7 40 11.9 40 18.6 40 30.5 24 42 24 42z" fill="#e8a33d"/>
+          <path d="M24 34V22m0 0l-7 6m7-6l7 6" stroke="#0e5e5c" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M24 15l-9 8h18l-9-8z" fill="#0e5e5c"/>
+        </svg>
+        <span class="brand-text">Bayou Home<strong>Senior Care</strong></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="areas.html">Our Areas</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="btn btn-primary" href="quote.html">Free Assessment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow" style="color:#e8a33d">Houston's In-Home Care Team</p>
+          <h1>Helping Houston Seniors Live Well at Home</h1>
+          <p class="lead">When Mom or Dad needs a little extra help, you want someone kind, steady, and trustworthy at their side. Bayou Home Senior Care pairs your family with carefully matched caregivers — for daily routines, good company, or a much-needed break.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-gold" href="quote.html">Request a Free Assessment</a>
+            <a class="btn btn-light" href="services.html">Explore Our Services</a>
+          </div>
+          <p class="hero-note">Prefer to talk it through? Call us at <a href="tel:+17135550134">(713) 555-0134</a> — a real person answers.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 420 330" focusable="false">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f9ecd2" stop-opacity="0.28"/>
+                <stop offset="1" stop-color="#f9ecd2" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="420" height="330" fill="url(#sky)" rx="18"/>
+            <circle cx="330" cy="70" r="34" fill="#e8a33d" opacity="0.9"/>
+            <path d="M90 250 q40 -90 110 -90 q30 -40 20 -90" stroke="#0a3a39" stroke-width="14" fill="none" stroke-linecap="round"/>
+            <path d="M200 160 q-70 -30 -120 10 M200 160 q70 -40 120 -10 M200 160 q-10 -60 40 -80" stroke="#0a3a39" stroke-width="9" fill="none" stroke-linecap="round"/>
+            <ellipse cx="170" cy="150" rx="90" ry="46" fill="#14706d" opacity="0.55"/>
+            <ellipse cx="260" cy="140" rx="80" ry="40" fill="#14706d" opacity="0.45"/>
+            <path d="M40 235 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#e8a33d" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+            <path d="M40 258 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#e8a33d" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.55"/>
+            <path d="M150 235 l60 -48 60 48 z" fill="#fbf7ef"/>
+            <path d="M150 235 l60 -48 60 48" stroke="#0a3a39" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <rect x="168" y="235" width="104" height="52" fill="#fbf7ef"/>
+            <rect x="168" y="235" width="104" height="52" fill="none" stroke="#0a3a39" stroke-width="5"/>
+            <rect x="198" y="255" width="24" height="32" fill="#0e5e5c"/>
+          </svg>
+        </div>
+      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 40 Q 120 10 240 40 T 480 40 T 720 40 T 960 40 T 1200 40 T 1440 40 V70 H0 Z" fill="#fbf7ef"/>
+      </svg>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">What We Do</p>
+        <h2>Care That Fits Your Family's Life</h2>
+        <p class="lead">Every family is different. Start with the kind of help you need most — we'll build the rest around a free in-home assessment.</p>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9C.6 8.6 2.6 5 6 5c2 0 3.4 1.1 4 2.2h4C14.6 6.1 16 5 18 5c3.4 0 5.4 3.6 3.5 7-2.5 4.4-9.5 9-9.5 9z" fill="#0e5e5c" opacity="0.85"/></svg>
+            </div>
+            <h3>Personal Care Assistance</h3>
+            <p>A steady, respectful hand with the day-to-day: bathing, dressing, grooming, and moving safely around the house.</p>
+            <a class="btn btn-outline" href="personal-care-assistance.html">Learn More</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="#0e5e5c" opacity="0.85"/><circle cx="17" cy="10" r="2.8" fill="#0e5e5c" opacity="0.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c.3-2.5 2.3-4.5 5-4.5 1.4 0 2.6.5 3.5 1.4" stroke="#0e5e5c" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Companionship &amp; Homemaking</h3>
+            <p>Warm conversation, shared meals, light housekeeping, laundry, and errands — the little things that make home feel like home.</p>
+            <a class="btn btn-outline" href="companionship-homemaking.html">Learn More</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 3v9m0 0l-3.5-3.5M12 12l3.5-3.5" stroke="#0e5e5c" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M4 15v3a2 2 0 002 2h12a2 2 0 002-2v-3" stroke="#0e5e5c" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Respite Care</h3>
+            <p>Caring for a loved one around the clock is a lot. Take a real break — errands, rest, or a weekend away — while we step in.</p>
+            <a class="btn btn-outline" href="services.html">Learn More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-band">
+      <div class="container">
+        <p class="eyebrow" style="color:#e8a33d">Why Families Choose Us</p>
+        <h2>Care You Can Count On, From People You Can Trust</h2>
+        <ul class="trust-list">
+          <li>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9.3-8 11-4.5-1.7-8-6-8-11V5l8-3z" fill="none" stroke="#e8a33d" stroke-width="2"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#e8a33d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><strong>Thoroughly vetted caregivers</strong> — background-checked, reference-verified, and trained before their first visit.</span>
+          </li>
+          <li>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#e8a33d" stroke-width="2"/><path d="M12 7v5l3.5 2" stroke="#e8a33d" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            <span><strong>Consistent schedules</strong> — the same familiar face shows up, on time, visit after visit.</span>
+          </li>
+          <li>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 01-9 9H4l2-3a9 9 0 1115-6z" fill="none" stroke="#e8a33d" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="12" r="1.2" fill="#e8a33d"/><circle cx="13" cy="12" r="1.2" fill="#e8a33d"/><circle cx="17" cy="12" r="1.2" fill="#e8a33d"/></svg>
+            <span><strong>Family updates after every visit</strong> — you'll always know how the day went.</span>
+          </li>
+          <li>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.8-9.2C.5 8.2 2.4 4.5 6 4.5c2 0 3.6 1.1 4.2 2.6h3.6C14.4 5.6 16 4.5 18 4.5c3.6 0 5.5 3.7 3.8 7.3C19.5 16.3 12 21 12 21z" fill="none" stroke="#e8a33d" stroke-width="2"/></svg>
+            <span><strong>Care matched to personality</strong> — we pair caregivers with your loved one's interests and routines.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">How It Works</p>
+        <h2>Getting Started Is Simple</h2>
+        <div class="steps">
+          <div class="step">
+            <h3>Free In-Home Assessment</h3>
+            <p>We visit, listen, and learn about your loved one's routines, preferences, and the help that would matter most.</p>
+          </div>
+          <div class="step">
+            <h3>A Plan Built Around Them</h3>
+            <p>Together we shape a care plan that fits their day — from a few hours a week to full days.</p>
+          </div>
+          <div class="step">
+            <h3>Meet Their Caregiver</h3>
+            <p>We match your family with a caregiver whose experience and personality fit — and introduce everyone before day one.</p>
+          </div>
+          <div class="step">
+            <h3>Ongoing Check-Ins</h3>
+            <p>We stay in touch, adjust the plan as needs change, and keep you updated after every visit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">Kind Words</p>
+        <h2>Families Across Houston Trust Us</h2>
+        <div class="card-grid">
+          <figure class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"After Dad's caregiver Rosa started coming, he actually looks forward to her visits. She cooks with him, they talk Astros — it's like having family around."</blockquote>
+            <cite>Margaret T. — The Heights</cite>
+          </figure>
+          <figure class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"The team kept me in the loop every single day my mom was with them. As someone juggling work and kids, that peace of mind meant everything."</blockquote>
+            <cite>Daniel R. — Katy</cite>
+          </figure>
+          <figure class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"We started with a few mornings a week for my grandmother. A year later, the same caregiver still comes — she knows every one of her stories."</blockquote>
+            <cite>Priya S. — Sugar Land</cite>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="assessment">
+      <div class="container">
+        <p class="eyebrow" style="text-align:center; display:block;">Get Started</p>
+        <h2 style="text-align:center;">Request Your Free In-Home Assessment</h2>
+        <p class="lead" style="text-align:center; margin-inline:auto;">Tell us a little about your family's needs. We'll call within one business day to schedule a free, no-pressure visit.</p>
+        <div class="form-card" style="margin-top:2rem;">
+          <form data-assessment-form novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="idx-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="idx-name" name="name" required autocomplete="name" aria-describedby="idx-name-err">
+                <span class="field-error" id="idx-name-err" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="idx-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                <input type="tel" id="idx-phone" name="phone" required autocomplete="tel" aria-describedby="idx-phone-err">
+                <span class="field-error" id="idx-phone-err" role="alert"></span>
+              </div>
+              <div class="form-field full">
+                <label for="idx-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="idx-email" name="email" required autocomplete="email" aria-describedby="idx-email-err">
+                <span class="field-error" id="idx-email-err" role="alert"></span>
+              </div>
+              <div class="form-field full">
+                <label for="idx-service">What kind of help are you looking for? <span class="req" aria-hidden="true">*</span></label>
+                <select id="idx-service" name="service_needed" required aria-describedby="idx-service-err">
+                  <option value="">Select a service…</option>
+                  <option value="Personal Care Assistance">Personal Care Assistance</option>
+                  <option value="Companionship & Homemaking">Companionship &amp; Homemaking</option>
+                  <option value="Respite Care">Respite Care</option>
+                  <option value="Not sure yet">Not sure yet — help me decide</option>
+                </select>
+                <span class="field-error" id="idx-service-err" role="alert"></span>
+              </div>
+              <div class="form-field full">
+                <label for="idx-msg">Anything we should know?</label>
+                <textarea id="idx-msg" name="message" rows="3" aria-describedby="idx-msg-hint"></textarea>
+                <span class="field-error" id="idx-msg-hint">Optional — a sentence or two about schedules or routines helps us prepare.</span>
+              </div>
+            </div>
+            <p><button type="submit" class="btn btn-primary" style="width:100%;">Request My Free Assessment</button></p>
+            <p class="form-privacy">We'll only use your details to arrange your assessment. We never sell your information.</p>
+            <p class="field-error" data-form-status role="alert" style="text-align:center;"></p>
+          </form>
+        </div>
+        <aside class="disclaimer" aria-label="Disclaimer">
+          <strong>Please note:</strong> This site provides general information only, not medical advice. Consult a qualified professional about care decisions.
+        </aside>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I arrange in-home care with Bayou Home Senior Care?</summary>
+      <p>Call (713) 555-0134 for a free in-home assessment in Houston, TX; we&#x27;ll discuss your needs and build a care plan around them.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing handled?</summary>
+      <p>We provide a written service agreement with clear hourly rates before care begins; costs vary by schedule and needs.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Can I meet the caregiver first?</summary>
+      <p>Yes — we arrange introductions before care starts so you and your family feel comfortable.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly can care begin?</summary>
+      <p>Start dates vary based on scheduling; call (713) 555-0134 and we&#x27;ll find the earliest opening that works for you.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas does Bayou Home Senior Care serve?</summary>
+      <p>Bayou Home Senior Care provides in-home care across Houston, TX and nearby neighborhoods.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Bayou Home Senior Care</h3>
+          <p>Compassionate in-home care for Houston-area seniors and the families who love them.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="personal-care-assistance.html">Personal Care Assistance</a></li>
+            <li><a href="companionship-homemaking.html">Companionship &amp; Homemaking</a></li>
+            <li><a href="areas.html">Our Areas</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="quote.html">Free Assessment</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+17135550134">(713) 555-0134</a></li>
+            <li><a href="mailto:hello@bayouhomecare.com">hello@bayouhomecare.com</a></li>
+            <li>2100 Travis Street, Suite 400<br>Houston, TX 77002</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Bayou Home Senior Care. All rights reserved.</span>
+        <span class="disclaimer-mini">This site provides general information only, not medical advice. Consult a qualified professional about care decisions.</span>
+      </div>
+    </div>
+  </footer>
+  <script>/* Bayou Home Senior Care — assessment request form logic.
+   Swap YOUR-EMAIL-HERE below with the email address that should receive
+   assessment requests, then open the activation email FormSubmit sends to
+   that inbox and click its activation link. Until then the form runs in
+   demo mode: it validates input and shows a styled success state without
+   sending anything. */
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/YOUR-EMAIL-HERE";
+
+(function () {
+  "use strict";
+
+  function $(sel, ctx) { return (ctx || document).querySelector(sel); }
+  function $all(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+
+  // Mobile nav toggle
+  var toggle = $(".nav-toggle");
+  var nav = $("#primary-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  function setError(field, message) {
+    var err = field.querySelector(".field-error");
+    if (err) err.textContent = message || "";
+    field.classList.toggle("invalid", !!message);
+    var input = field.querySelector("input, select, textarea");
+    if (input && message) input.setAttribute("aria-invalid", "true");
+    else if (input) input.removeAttribute("aria-invalid");
+  }
+
+  function validateForm(form) {
+    var ok = true;
+    $all(".form-field", form).forEach(function (field) {
+      var input = field.querySelector("input, select, textarea");
+      if (!input) return;
+      var name = input.name;
+      var val = (input.value || "").trim();
+      var msg = "";
+
+      var required = input.hasAttribute("required") || input.getAttribute("data-required") === "true";
+      if (required && !val) {
+        msg = "This field is required.";
+      } else if (val && name === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) {
+        msg = "Enter a valid email address.";
+      } else if (val && name === "phone" && !/^[\d\s().\-+x]{7,}$/.test(val)) {
+        msg = "Enter a valid phone number.";
+      }
+      setError(field, msg);
+      if (msg) ok = false;
+    });
+
+    // Consent checkbox on the full form
+    var consent = form.querySelector('input[name="consent"]');
+    if (consent) {
+      var cerr = form.querySelector('[data-consent-error]');
+      if (!consent.checked) {
+        ok = false;
+        if (cerr) cerr.textContent = "Please confirm you agree to be contacted.";
+      } else if (cerr) {
+        cerr.textContent = "";
+      }
+    }
+    return ok;
+  }
+
+  function showSuccess(form) {
+    var name = ((form.querySelector('[name="name"]') || {}).value || "").trim();
+    var first = name ? name.split(/\s+/)[0] : "there";
+    var wrap = form.closest(".form-card") || form.parentElement;
+    var success = document.createElement("div");
+    success.className = "form-success";
+    success.setAttribute("role", "status");
+    success.setAttribute("aria-live", "polite");
+    success.innerHTML =
+      '<svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Success checkmark">' +
+      '<circle cx="32" cy="32" r="30" fill="#0e5e5c"/>' +
+      '<path d="M20 33l8 8 16-17" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+      "</svg>" +
+      "<h2>Thank you, " + first.replace(/[<>&"]/g, "") + ".</h2>" +
+      "<p>Your assessment request has been received. A care coordinator from " +
+      "Bayou Home Senior Care will call you within one business day.</p>" +
+      "<p>If you need us sooner, call <a href=\"tel:+17135550134\">(713) 555-0134</a>.</p>";
+    wrap.parentNode.insertBefore(success, wrap);
+    wrap.style.display = "none";
+    success.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  function submitForm(form) {
+    var btn = form.querySelector('button[type="submit"]');
+    var demoMode = FORM_ENDPOINT.indexOf("YOUR-EMAIL-HERE") !== -1;
+    var data = {};
+    $all("[name]", form).forEach(function (el) {
+      if (el.type === "checkbox") data[el.name] = el.checked ? "Yes" : "No";
+      else if (el.type === "radio") { if (el.checked) data[el.name] = el.value; }
+      else data[el.name] = (el.value || "").trim();
+    });
+    data._subject = "New free assessment request — Bayou Home Senior Care";
+
+    if (demoMode) {
+      // No live inbox configured yet: confirm validation, then show success.
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = "Sending\u2026";
+      }
+      setTimeout(function () { showSuccess(form); }, 700);
+      return;
+    }
+
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = "Sending\u2026";
+    }
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function (res) {
+      if (!res.ok) throw new Error("submission failed");
+      showSuccess(form);
+    }).catch(function () {
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = "Request My Free Assessment";
+      }
+      var live = form.querySelector("[data-form-status]");
+      if (live) live.textContent = "Something went wrong sending your request. Please call (713) 555-0134 and we will help you right away.";
+    });
+  }
+
+  $all("form[data-assessment-form]").forEach(function (form) {
+    // Live error clearing while typing
+    $all("input, select, textarea", form).forEach(function (el) {
+      el.addEventListener("input", function () {
+        var field = el.closest(".form-field");
+        if (field && field.classList.contains("invalid")) setError(field, "");
+      });
+    });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var live = form.querySelector("[data-form-status]");
+      if (live) live.textContent = "";
+      if (validateForm(form)) submitForm(form);
+      else {
+        var firstBad = form.querySelector(".form-field.invalid input, .form-field.invalid select, .form-field.invalid textarea");
+        if (firstBad) firstBad.focus();
+      }
+    });
+  });
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+17135550134">Call (713) 555-0134</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Senior Living Guidance in Miami | Palmetto Senior Placement Advisors</title>
+  <meta name="description" content="Free senior living guidance in Miami. Local advisors help families explore assisted living, memory care & independent living. No cost, no pressure.">
+  <meta property="og:title" content="Palmetto Senior Placement Advisors — Free Senior Living Guidance in Miami">
+  <meta property="og:description" content="Local advisors help Miami families explore assisted living, memory care & independent living. Free, with zero pressure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://palmettoseniorplacement.com/">
+  <meta property="og:image" content="https://palmettoseniorplacement.com/images/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>/* Palmetto Senior Placement Advisors — shared design system */
+:root{
+  --teal-950:#0b3a47;
+  --teal-800:#0e4a5a;
+  --teal-600:#146c7d;
+  --teal-100:#dceef1;
+  --cream:#fbf7ef;
+  --sand:#f3ead9;
+  --ink:#22303a;
+  --muted:#55636e;
+  --accent:#c0563a;
+  --accent-dark:#9c4227;
+  --gold:#e9b44c;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(11,58,71,.10);
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.65;font-size:1.05rem;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--serif);color:var(--teal-950);line-height:1.25;margin:0 0 .6em}
+h1{font-size:clamp(2rem,4.5vw,3rem)}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+a{color:var(--teal-600)}
+a:hover{color:var(--accent-dark)}
+img,svg{max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+
+/* Skip link */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--teal-950);color:#fff;padding:.75rem 1.25rem;z-index:200;border-radius:0 0 8px 0}
+.skip-link:focus{left:0}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(251,247,239,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e6dcc6}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--teal-950)}
+.brand-mark{width:44px;height:44px;flex:0 0 44px}
+.brand-name{font-family:var(--serif);font-weight:700;font-size:1.05rem;line-height:1.2}
+.brand-sub{font-size:.78rem;color:var(--muted);line-height:1.2}
+.nav-toggle{display:none;background:none;border:2px solid var(--teal-800);border-radius:8px;color:var(--teal-800);padding:.45rem .7rem;font-size:1rem;cursor:pointer}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center}
+.main-nav a{text-decoration:none;color:var(--ink);font-weight:600;padding:.55rem .8rem;border-radius:8px}
+.main-nav a:hover{background:var(--sand)}
+.main-nav a[aria-current="page"]{color:var(--teal-800);background:var(--teal-100)}
+.nav-cta{background:var(--teal-800);color:#fff!important}
+.nav-cta:hover{background:var(--teal-950)!important}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,var(--teal-950) 0%,var(--teal-800) 70%,#0f5566 100%);color:#fff;padding:3.5rem 0 4.5rem;position:relative;overflow:hidden}
+.hero h1{color:#fff;max-width:16em}
+.hero p.lead{color:#eaf4f5;font-size:1.2rem;max-width:36em}
+.hero-scene{position:absolute;right:-40px;bottom:-10px;width:min(420px,45vw);opacity:.28;pointer-events:none}
+.btn-row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:.9rem 1.6rem;border-radius:999px;transition:transform .15s ease,background .15s ease;cursor:pointer;border:none;font-size:1.02rem}
+.btn-primary{background:var(--gold);color:#3a2a08}
+.btn-primary:hover{background:#f3c46e;color:#3a2a08;transform:translateY(-2px)}
+.btn-ghost{border:2px solid #fff;color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.btn-teal{background:var(--teal-800);color:#fff}
+.btn-teal:hover{background:var(--teal-950);color:#fff}
+.trust-row{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:2rem;list-style:none;padding:0}
+.trust-row li{display:flex;align-items:center;gap:.5rem;color:#eaf4f5;font-weight:600}
+.trust-row svg{flex:0 0 22px}
+
+/* Sections */
+.section{padding:3.5rem 0}
+.section-alt{background:var(--white)}
+.section-sand{background:var(--sand)}
+.center{text-align:center}
+.lede{font-size:1.15rem;color:var(--muted);max-width:44em}
+.center .lede{margin-left:auto;margin-right:auto}
+
+/* Cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;margin-top:2rem}
+.card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.8rem;border-top:5px solid var(--teal-600)}
+.card h3{margin-top:0}
+.card .card-link{font-weight:700;color:var(--accent-dark);text-decoration:none}
+.card .card-link:hover{text-decoration:underline}
+.icon-chip{width:52px;height:52px;border-radius:14px;background:var(--teal-100);display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;margin-top:2rem;list-style:none;padding:0}
+.steps li{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.8rem;position:relative}
+.steps .step-num{font-family:var(--serif);font-size:2.4rem;color:var(--accent);font-weight:700;line-height:1}
+
+/* Testimonials */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;margin-top:2rem}
+blockquote{background:#fff;border-left:6px solid var(--gold);border-radius:0 var(--radius) var(--radius) 0;box-shadow:var(--shadow);padding:1.5rem 1.8rem;margin:0}
+blockquote p{font-style:italic;margin-bottom:.6rem}
+blockquote footer{color:var(--muted);font-size:.92rem;font-style:normal}
+
+/* FAQ */
+.faq{max-width:46em;margin:2rem auto 0}
+.faq details{background:#fff;border:1px solid #e6dcc6;border-radius:10px;margin-bottom:.8rem;padding:1.1rem 1.3rem}
+.faq summary{font-weight:700;color:var(--teal-950);cursor:pointer;font-size:1.05rem}
+.faq summary::marker{color:var(--accent)}
+.faq details p{margin:.8rem 0 0;color:var(--ink)}
+
+/* CTA band */
+.cta-band{background:var(--teal-950);color:#fff;padding:3.5rem 0;text-align:center;border-radius:0}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d7e8ea;max-width:38em;margin:0 auto 1.5rem}
+
+/* Forms */
+.form-shell{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:2.2rem;max-width:640px}
+.form-shell.center-shell{margin:2rem auto 0}
+.field{margin-bottom:1.2rem}
+.field label{display:block;font-weight:700;margin-bottom:.35rem;color:var(--teal-950)}
+.field .hint{font-size:.88rem;color:var(--muted);font-weight:400;display:block;margin-top:.2rem}
+.field input,.field select,.field textarea{width:100%;padding:.8rem .95rem;border:2px solid #c9c2b2;border-radius:10px;font-size:1rem;font-family:var(--sans);background:#fffdf8;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid var(--teal-100);border-color:var(--teal-600)}
+.field-error{color:var(--accent-dark);font-size:.92rem;font-weight:600;margin-top:.35rem;display:none}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--accent-dark)}
+.field.invalid .field-error{display:block}
+.form-error-summary{display:none;background:#fbeee8;border:2px solid var(--accent-dark);color:var(--accent-dark);border-radius:10px;padding:1rem 1.2rem;margin-bottom:1.4rem;font-weight:700}
+.form-error-summary.show{display:block}
+.form-success{display:none;background:#eef7ee;border:2px solid #2e7d32;border-radius:var(--radius);padding:2rem;text-align:center}
+.form-success.show{display:block}
+.form-success h3{color:#1b5e20;margin-top:0}
+.form-success .demo-note{font-size:.85rem;color:var(--muted);margin-top:1rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+
+/* Areas */
+.area-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;margin-top:2rem;list-style:none;padding:0}
+.area-grid li{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:1.2rem 1.4rem}
+.area-grid strong{color:var(--teal-950);display:block;margin-bottom:.25rem}
+.area-grid span{color:var(--muted);font-size:.95rem}
+
+/* Advisor / about */
+.advisor-card{display:flex;gap:1.8rem;align-items:flex-start;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:2rem;margin-top:2rem;flex-wrap:wrap}
+.advisor-portrait{width:150px;height:150px;border-radius:50%;flex:0 0 150px;background:var(--teal-100);display:flex;align-items:center;justify-content:center}
+.value-list{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1.1rem}
+.value-list li{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:1.4rem 1.6rem;border-left:6px solid var(--teal-600)}
+
+/* Disclaimer */
+.disclaimer{background:#fdf6e8;border:1px solid var(--gold);border-radius:10px;padding:1rem 1.3rem;font-size:.92rem;color:#5c4a1a;margin:2.5rem 0 0}
+.footer-disclaimer{font-size:.88rem;color:#b9cdd1}
+
+/* Footer */
+.site-footer{background:var(--teal-950);color:#d7e8ea;padding:3rem 0 2rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.site-footer h3{color:#fff;font-size:1.1rem}
+.site-footer a{color:#eaf4f5}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.9rem}
+
+/* Breadcrumb-ish page hero */
+.page-hero{background:linear-gradient(180deg,var(--teal-950),var(--teal-800));color:#fff;padding:2.8rem 0}
+.page-hero h1{color:#fff;margin-bottom:.4rem}
+.page-hero p{color:#d7e8ea;max-width:44em;margin:0}
+
+@media (max-width:760px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);border-bottom:1px solid #e6dcc6;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.8rem 1.25rem 1.2rem}
+  .main-nav a{display:block}
+  .site-header{position:sticky}
+  .header-inner{position:relative}
+  .form-row{grid-template-columns:1fr}
+  .hero-scene{display:none}
+  .advisor-card{flex-direction:column;align-items:center;text-align:center}
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Palmetto Senior Placement Advisors",
+    "description": "Free senior living placement guidance for families in Miami-Dade County, Florida.",
+    "url": "https://palmettoseniorplacement.com/",
+    "telephone": "+1-305-555-0142",
+    "email": "hello@palmettoseniorplacement.com",
+    "priceRange": "Free consultation",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2500 Coral Way, Suite 305",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "postalCode": "33145",
+      "addressCountry": "US"
+    },
+    "areaServed": { "@type": "AdministrativeArea", "name": "Miami-Dade County, FL" },
+    "openingHours": "Mo-Fr 09:00-17:00"
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does a senior placement advisor do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We learn about your loved one's needs, budget, and preferences, then introduce you to Miami, FL communities that may be a good fit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a cost for your service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our guidance is typically free to families \u2014 call Call (305) 555-0142 and we'll explain exactly how our service works."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we get started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call Call (305) 555-0142 or fill out the online form; we'll schedule a conversation to understand what you're looking for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you only recommend certain communities?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We present options based on your needs and preferences, and you always make the final decision."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas do you cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Palmetto Senior Placement Advisors helps families across Miami, FL and nearby communities."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://palmettoseniorplacement.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Senior Living Guidance in Miami",
+      "item": "https://palmettoseniorplacement.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://palmettoseniorplacement.com/index.html">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Palmetto Senior Placement Advisors — home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#0e4a5a"/>
+          <g fill="#e9b44c">
+            <path d="M32 12c-2 6-2 12 0 18 2-6 2-12 0-18z"/>
+            <path d="M20 18c3 5 8 9 12 11-5-1-10-5-12-11z"/>
+            <path d="M44 18c-3 5-8 9-12 11 5-1 10-5 12-11z"/>
+          </g>
+          <path d="M32 30v16" stroke="#fbf7ef" stroke-width="4" stroke-linecap="round"/>
+          <path d="M32 46c-6 0-10 3-12 6h24c-2-3-6-6-12-6z" fill="#fbf7ef"/>
+        </svg>
+        <span><span class="brand-name">Palmetto Senior Placement Advisors</span><br><span class="brand-sub">Free senior living guidance · Miami, FL</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="areas.html">Areas Served</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="nav-cta" href="quote.html">Free Consultation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero-scene" viewBox="0 0 420 300" aria-hidden="true">
+        <circle cx="330" cy="60" r="46" fill="#e9b44c"/>
+        <g fill="#146c7d">
+          <rect x="60" y="150" width="60" height="130" rx="6"/>
+          <rect x="130" y="120" width="70" height="160" rx="6"/>
+          <rect x="210" y="160" width="55" height="120" rx="6"/>
+        </g>
+        <g fill="#d7e8ea" opacity=".8">
+          <rect x="72" y="165" width="14" height="14"/><rect x="94" y="165" width="14" height="14"/>
+          <rect x="72" y="190" width="14" height="14"/><rect x="94" y="190" width="14" height="14"/>
+          <rect x="144" y="136" width="14" height="14"/><rect x="166" y="136" width="14" height="14"/>
+          <rect x="144" y="162" width="14" height="14"/><rect x="166" y="162" width="14" height="14"/>
+          <rect x="222" y="176" width="12" height="12"/><rect x="242" y="176" width="12" height="12"/>
+        </g>
+        <g stroke="#0b3a47" stroke-width="8" stroke-linecap="round">
+          <path d="M330 280 C 328 230, 332 200, 330 170"/>
+        </g>
+        <g fill="#0e4a5a">
+          <path d="M330 170c-30-6-55 4-66 22 24-4 46 0 66 22 20-22 42-26 66-22-11-18-36-28-66-22z"/>
+          <path d="M330 165c-14-24-14-48-4-66 8 22 8 44 4 66z"/>
+        </g>
+        <rect x="0" y="280" width="420" height="20" fill="#0b3a47"/>
+      </svg>
+      <div class="wrap">
+        <h1 id="hero-title">Helping Miami families find the right senior living fit</h1>
+        <p class="lead">Free, one-on-one guidance from local advisors who know Miami-Dade's senior living communities — and take the time to understand your family.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="quote.html">Request a free consultation</a>
+          <a class="btn btn-ghost" href="#how-it-works">How it works</a>
+        </div>
+        <ul class="trust-row">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e9b44c" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Free for families — always</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e9b44c" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Local Miami-Dade advisors</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e9b44c" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>No-pressure conversations</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="center">
+          <h2 id="how-title">How our free advisory service works</h2>
+          <p class="lede">Finding the right community starts with a conversation, not a sales pitch. Here's what working with us looks like.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <div class="step-num" aria-hidden="true">1</div>
+            <h3>We listen</h3>
+            <p>We start with a relaxed conversation about your family's situation, preferences, and what's most important to you.</p>
+          </li>
+          <li>
+            <div class="step-num" aria-hidden="true">2</div>
+            <h3>We match</h3>
+            <p>Based on what we learn, we introduce you to a short list of Miami-Dade communities that may be worth a closer look.</p>
+          </li>
+          <li>
+            <div class="step-num" aria-hidden="true">3</div>
+            <h3>You explore</h3>
+            <p>We help coordinate visits and are available to answer questions as you compare your options and make your decision.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="center">
+          <h2 id="services-title">Guidance for every stage of the search</h2>
+          <p class="lede">We help families explore the main types of senior living communities in the Miami area.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="icon-chip" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e4a5a" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></div>
+            <h3>Assisted Living Placement</h3>
+            <p>Supportive communities for older adults who want help with daily routines while keeping their independence.</p>
+            <a class="card-link" href="assisted-living.html">Learn more →</a>
+          </article>
+          <article class="card">
+            <div class="icon-chip" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e4a5a" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C.9 8.9 2.4 5.5 5.5 5c2-.3 4 .7 6.5 3 2.5-2.3 4.5-3.3 6.5-3 3.1.5 4.6 3.9 3 7-2.5 4.5-9.5 9-9.5 9z"/></svg></div>
+            <h3>Memory Care Placement</h3>
+            <p>Guidance for families exploring secure, structured communities designed for residents with memory-related needs.</p>
+            <a class="card-link" href="memory-care.html">Learn more →</a>
+          </article>
+          <article class="card">
+            <div class="icon-chip" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e4a5a" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+            <h3>Independent Living Guidance</h3>
+            <p>Active communities for seniors who want a maintenance-free lifestyle with social opportunities.</p>
+            <a class="card-link" href="services.html">Learn more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" aria-labelledby="stories-title">
+      <div class="wrap">
+        <div class="center">
+          <h2 id="stories-title">Families we've helped</h2>
+          <p class="lede">Illustrative examples of the conversations we have every week.</p>
+        </div>
+        <div class="quotes">
+          <blockquote>
+            <p>"Elena listened to what mattered to our family and introduced us to three communities near my mom. It felt like talking to a friend who happened to know everything."</p>
+            <footer>— Maria, Coral Gables <em>(illustrative)</em></footer>
+          </blockquote>
+          <blockquote>
+            <p>"We had no idea where to start. Palmetto explained the whole process in plain language and never rushed us. We're grateful we found them."</p>
+            <footer>— James, Kendall <em>(illustrative)</em></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="center">
+          <h2 id="faq-title">Common questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is your service really free for families?</summary>
+            <p>Nothing. Our consultation and placement guidance are completely free for families. Communities we work with cover our fee when a family chooses one of them — you never pay us.</p>
+          </details>
+          <details>
+            <summary>How quickly can we talk to an advisor?</summary>
+            <p>We typically reach out within one business day. From there, we schedule a relaxed conversation — in person, by phone, or by video — whatever is easiest for you.</p>
+          </details>
+          <details>
+            <summary>Do you decide which community we choose?</summary>
+            <p>No. We introduce families to communities that may fit their situation and help arrange tours, but the final decision is always yours.</p>
+          </details>
+          <details>
+            <summary>Which areas do you serve?</summary>
+            <p>Yes. We serve all of Miami-Dade County — from Miami Beach to Homestead — and nearby parts of Broward County.</p>
+          </details>
+          <details>
+            <summary>Can we talk even if we're not ready to decide yet?</summary>
+            <p>Of course. Many families start researching months ahead. We'll share general information about how the process works so you're ready when the time comes.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="consult-title">
+      <div class="wrap">
+        <div class="form-shell center-shell">
+          <!--
+            FORM CONNECTION — BUYER STEP:
+            1. Open js/main.js and replace YOUR-EMAIL-HERE with your email address.
+            2. Submit this form once; FormSubmit will email you an activation link — click it.
+            3. After activation, every submission lands in your inbox. See README.md for details.
+          -->
+          <h2 id="consult-title">Request your free consultation</h2>
+          <p>Tell us a little about your situation and an advisor will reach out within one business day.</p>
+          <div class="form-error-summary" role="alert" aria-live="assertive"></div>
+          <form class="consult-form" action="#" method="post" novalidate>
+            <div class="field" data-validate="required">
+              <label for="idx-name">Your full name</label>
+              <input type="text" id="idx-name" name="name" autocomplete="name">
+              <p class="field-error" id="idx-name-err"></p>
+            </div>
+            <div class="form-row">
+              <div class="field" data-validate="phone">
+                <label for="idx-phone">Phone number</label>
+                <input type="tel" id="idx-phone" name="phone" autocomplete="tel">
+                <p class="field-error" id="idx-phone-err"></p>
+              </div>
+              <div class="field" data-validate="email">
+                <label for="idx-email">Email address</label>
+                <input type="email" id="idx-email" name="email" autocomplete="email">
+                <p class="field-error" id="idx-email-err"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="idx-care">What type of community are you exploring?</label>
+              <select id="idx-care" name="care_type">
+                <option value="Not sure yet">Not sure yet</option>
+                <option value="Assisted living">Assisted living</option>
+                <option value="Memory care">Memory care</option>
+                <option value="Independent living">Independent living</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="idx-msg">Anything you'd like us to know? <span class="hint">(optional)</span></label>
+              <textarea id="idx-msg" name="message" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-teal">Request my free consultation</button>
+          </form>
+          <div class="form-success" role="status">
+            <h3>Request received.</h3>
+            <p>Thank you. Your request has been received — a Palmetto advisor will contact you within one business day to schedule your free consultation.</p>
+            <p class="demo-note">Demo preview — the buyer connects this form to their email in under 5 minutes (see README).</p>
+          </div>
+        </div>
+        <div class="disclaimer" role="note">
+          <strong>Please note:</strong> This site provides general information only, not medical advice. Consult a qualified professional about care decisions.
+        </div>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>What does a senior placement advisor do?</summary>
+      <p>We learn about your loved one&#x27;s needs, budget, and preferences, then introduce you to Miami, FL communities that may be a good fit.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Is there a cost for your service?</summary>
+      <p>Our guidance is typically free to families — call Call (305) 555-0142 and we&#x27;ll explain exactly how our service works.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do we get started?</summary>
+      <p>Call Call (305) 555-0142 or fill out the online form; we&#x27;ll schedule a conversation to understand what you&#x27;re looking for.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Do you only recommend certain communities?</summary>
+      <p>We present options based on your needs and preferences, and you always make the final decision.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas do you cover?</summary>
+      <p>Palmetto Senior Placement Advisors helps families across Miami, FL and nearby communities.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h3>Palmetto Senior Placement Advisors</h3>
+          <p>Free, one-on-one senior living guidance for families across Miami-Dade County.</p>
+          <p class="footer-disclaimer">This site provides general information only, not medical advice. Consult a qualified professional about care decisions.</p>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul>
+            <li><a href="assisted-living.html">Assisted Living Placement</a></li>
+            <li><a href="memory-care.html">Memory Care Placement Guidance</a></li>
+            <li><a href="services.html">All Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="areas.html">Areas Served</a></li>
+            <li><a href="quote.html">Free Consultation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+13055550142">(305) 555-0142</a></li>
+            <li><a href="mailto:hello@palmettoseniorplacement.com">hello@palmettoseniorplacement.com</a></li>
+            <li>2500 Coral Way, Suite 305<br>Miami, FL 33145</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Palmetto Senior Placement Advisors. All rights reserved.</span>
+        <span>Free consultations for Miami-Dade families.</span>
+      </div>
+    </div>
+  </footer>
+  <script>/* Palmetto Senior Placement Advisors — site behavior */
+/* Mobile navigation toggle */
+(function () {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+})();
+
+/* ------------------------------------------------------------------
+   Consultation forms.
+   Swap token: replace YOUR-EMAIL-HERE with the business email address,
+   then click the activation email FormSubmit sends (see README.md).
+   Until then the form runs in demo mode with a styled success state.
+------------------------------------------------------------------ */
+var FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+var DEMO_MODE = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function setFieldState(field, message) {
+  var err = field.querySelector('.field-error');
+  if (message) {
+    field.classList.add('invalid');
+    if (err) { err.textContent = message; }
+  } else {
+    field.classList.remove('invalid');
+    if (err) { err.textContent = ''; }
+  }
+}
+
+function validateForm(form) {
+  var ok = true;
+  var firstBad = null;
+  var fields = form.querySelectorAll('.field[data-validate]');
+  for (var i = 0; i < fields.length; i++) {
+    var field = fields[i];
+    var input = field.querySelector('input, select, textarea');
+    if (!input) { continue; }
+    var val = input.value.trim();
+    var rule = field.getAttribute('data-validate');
+    var msg = '';
+    if (rule === 'required' && !val) {
+      msg = 'This field is required.';
+    } else if (rule === 'email' && (!val || !EMAIL_RE.test(val))) {
+      msg = 'Please enter a valid email address.';
+    } else if (rule === 'phone') {
+      var digits = val.replace(/\D/g, '');
+      if (!val || digits.length < 10) { msg = 'Please enter a valid phone number (10+ digits).'; }
+    }
+    setFieldState(field, msg);
+    if (msg) { ok = false; if (!firstBad) { firstBad = input; } }
+  }
+  var summary = form.querySelector('.form-error-summary');
+  if (summary) {
+    if (ok) { summary.classList.remove('show'); }
+    else {
+      summary.textContent = 'Please review the highlighted fields below.';
+      summary.classList.add('show');
+      summary.setAttribute('tabindex', '-1');
+      summary.focus();
+    }
+  }
+  return ok;
+}
+
+function showSuccess(form) {
+  var shell = form.closest('.form-shell');
+  var nameInput = form.querySelector('[name="name"]');
+  var name = nameInput ? nameInput.value.trim().split(' ')[0] : '';
+  form.style.display = 'none';
+  var panel = shell ? shell.querySelector('.form-success') : null;
+  if (panel) {
+    var title = panel.querySelector('h3');
+    if (title && name) { title.textContent = 'Thank you, ' + name + ' — request received.'; }
+    panel.classList.add('show');
+    panel.setAttribute('tabindex', '-1');
+    panel.focus();
+    panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  var forms = document.querySelectorAll('form.consult-form');
+  for (var f = 0; f < forms.length; f++) {
+    (function (form) {
+      var liveFields = form.querySelectorAll('.field[data-validate]');
+      for (var i = 0; i < liveFields.length; i++) {
+        (function (field) {
+          var input = field.querySelector('input, select, textarea');
+          if (input) {
+            input.addEventListener('blur', function () {
+              if (field.classList.contains('invalid')) { validateForm(form); }
+            });
+          }
+        })(liveFields[i]);
+      }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!validateForm(form)) { return; }
+        var btn = form.querySelector('button[type="submit"]');
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+        if (DEMO_MODE) {
+          window.setTimeout(function () { showSuccess(form); }, 600);
+          return;
+        }
+        var data = {};
+        var inputs = form.querySelectorAll('[name]');
+        for (var j = 0; j < inputs.length; j++) { data[inputs[j].name] = inputs[j].value; }
+        fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        }).then(function (res) {
+          if (res.ok) { showSuccess(form); }
+          else { throw new Error('send failed'); }
+        }).catch(function () {
+          if (btn) { btn.disabled = false; btn.textContent = 'Try again'; }
+          var summary = form.querySelector('.form-error-summary');
+          if (summary) {
+            summary.textContent = 'Something went wrong sending your request. Please call us instead — we are happy to help.';
+            summary.classList.add('show');
+          }
+        });
+      });
+    })(forms[f]);
+  }
+  /* Footer year */
+  var y = document.querySelector('[data-year]');
+  if (y) { y.textContent = new Date().getFullYear(); }
+});
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+13055550142">Call (305) 555-0142</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

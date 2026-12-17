@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Nursing Home Guidance in Chicago | Windy City Nursing Home Guide</title>
+  <meta name="description" content="Free guidance for Chicago families comparing nursing homes. Local advisors, personalized option lists, and tour checklists — always free.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>/* Windy City Nursing Home Guide — shared design system (v1) */
+/* JEV checkpoint: custom CSS (not Tailwind CDN) keeps pages dependency-free,
+   fast, and contrast-checked; one file shared by all 7 pages. */
+
+:root {
+  --teal-900: #0b3d44;
+  --teal-700: #0e5a63;
+  --teal-600: #12707c;
+  --teal-100: #ddefe9;
+  --amber-600: #b45309;
+  --amber-100: #fef3c7;
+  --ink: #1f2937;
+  --ink-soft: #4b5563;
+  --paper: #fafaf7;
+  --card: #ffffff;
+  --line: #e5e7eb;
+  --radius: 12px;
+  --maxw: 1120px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: var(--teal-700); }
+a:hover { color: var(--teal-600); }
+
+/* ---- layout shell ---- */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+.skip-link {
+  position: absolute; left: -9999px; top: 0; background: var(--teal-900);
+  color: #fff; padding: 10px 16px; z-index: 100; border-radius: 0 0 8px 0;
+}
+.skip-link:focus { left: 0; }
+
+/* ---- header / nav ---- */
+.site-header {
+  background: var(--card); border-bottom: 1px solid var(--line);
+  position: sticky; top: 0; z-index: 50;
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand-name { font-weight: 800; font-size: 1.05rem; line-height: 1.25; }
+.brand-tag { display: block; font-weight: 400; font-size: 0.78rem; color: var(--ink-soft); }
+.brand-mark { flex: 0 0 auto; }
+.main-nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+.main-nav a {
+  text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.95rem;
+  padding: 10px 12px; border-radius: 8px;
+}
+.main-nav a:hover { background: var(--teal-100); color: var(--teal-900); }
+.main-nav a[aria-current="page"] { background: var(--teal-700); color: #fff; }
+.header-cta { white-space: nowrap; }
+.nav-toggle {
+  display: none; background: none; border: 2px solid var(--teal-700);
+  border-radius: 8px; padding: 8px 10px; cursor: pointer; color: var(--teal-700);
+}
+
+/* ---- buttons ---- */
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700; cursor: pointer;
+  border-radius: 10px; padding: 14px 26px; font-size: 1rem; border: 2px solid transparent;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn-primary { background: var(--amber-600); color: #fff; }
+.btn-primary:hover { background: #92400e; color: #fff; transform: translateY(-1px); }
+.btn-outline { background: transparent; color: var(--teal-700); border-color: var(--teal-700); }
+.btn-outline:hover { background: var(--teal-100); color: var(--teal-900); }
+.btn-teal { background: var(--teal-700); color: #fff; }
+.btn-teal:hover { background: var(--teal-900); color: #fff; }
+
+/* ---- hero ---- */
+.hero {
+  background: linear-gradient(135deg, var(--teal-900) 0%, var(--teal-700) 60%, var(--teal-600) 100%);
+  color: #fff; padding: 64px 0 56px;
+}
+.hero h1 { font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.15; margin: 0 0 16px; max-width: 18ch; }
+.hero p.lead { font-size: 1.15rem; max-width: 52ch; color: #eef6f4; margin: 0 0 28px; }
+.hero-cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero .btn-outline { color: #fff; border-color: #fff; }
+.hero .btn-outline:hover { background: rgba(255,255,255,.15); color: #fff; }
+.hero-badges { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 30px; font-size: 0.92rem; color: #ddefe9; }
+.hero-badges span { display: inline-flex; align-items: center; gap: 8px; }
+
+/* ---- sections ---- */
+.section { padding: 56px 0; }
+.section-alt { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.section h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); margin: 0 0 12px; color: var(--teal-900); }
+.section .sub { color: var(--ink-soft); max-width: 64ch; margin: 0 0 28px; font-size: 1.05rem; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px; display: flex; flex-direction: column; gap: 10px;
+}
+.card h3 { margin: 0; font-size: 1.15rem; color: var(--teal-900); }
+.card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
+.card .icon { width: 46px; height: 46px; border-radius: 12px; background: var(--teal-100);
+  display: flex; align-items: center; justify-content: center; }
+.card a.more { margin-top: auto; font-weight: 700; font-size: 0.95rem; }
+
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; counter-reset: step; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; position: relative; }
+.step h3 { margin: 0 0 8px; color: var(--teal-900); font-size: 1.1rem; }
+.step p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
+.step-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 50%; background: var(--teal-700);
+  color: #fff; font-weight: 800; margin-bottom: 12px;
+}
+
+/* ---- split / feature ---- */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.split h2 { margin-top: 0; }
+.checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.checklist li { display: flex; gap: 12px; align-items: flex-start; color: var(--ink-soft); }
+.checklist svg { flex: 0 0 auto; margin-top: 4px; }
+
+/* ---- areas ---- */
+.area-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.area-grid a {
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  padding: 14px 16px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.95rem;
+}
+.area-grid a:hover { border-color: var(--teal-600); color: var(--teal-900); background: var(--teal-100); }
+
+/* ---- faq ---- */
+.faq { max-width: 760px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; padding: 4px 18px; }
+.faq summary { cursor: pointer; font-weight: 700; padding: 14px 0; color: var(--teal-900); }
+.faq details p { margin: 0 0 16px; color: var(--ink-soft); }
+
+/* ---- forms ---- */
+.form-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 32px; max-width: 640px; box-shadow: 0 8px 30px rgba(11,61,68,.08);
+}
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 700; font-size: 0.92rem; color: var(--ink); }
+.field input, .field select, .field textarea {
+  font: inherit; padding: 12px 14px; border: 2px solid var(--line);
+  border-radius: 8px; background: #fff; color: var(--ink); width: 100%;
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: 3px solid var(--teal-100); border-color: var(--teal-600);
+}
+.field .error { display: none; color: #b91c1c; font-size: 0.85rem; font-weight: 600; }
+.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: #b91c1c; }
+.field.invalid .error { display: block; }
+.form-note { font-size: 0.88rem; color: var(--ink-soft); }
+.form-success {
+  display: none; background: var(--teal-100); border: 2px solid var(--teal-600);
+  border-radius: var(--radius); padding: 28px; text-align: center;
+}
+.form-success h3 { color: var(--teal-900); margin: 0 0 10px; }
+.form-success p { color: var(--ink-soft); margin: 0 0 6px; }
+.demo-badge {
+  display: inline-block; background: var(--amber-100); color: #92400e; font-weight: 700;
+  font-size: 0.8rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px;
+}
+
+/* ---- disclaimer ---- */
+.disclaimer {
+  border-left: 4px solid var(--amber-600); background: var(--amber-100);
+  padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 32px 0;
+  font-size: 0.92rem; color: #78350f;
+}
+.disclaimer strong { display: block; margin-bottom: 4px; }
+
+/* ---- cta band ---- */
+.cta-band { background: var(--teal-900); color: #fff; padding: 52px 0; text-align: center; }
+.cta-band h2 { color: #fff; margin: 0 0 10px; }
+.cta-band p { color: #ddefe9; max-width: 56ch; margin: 0 auto 24px; }
+.cta-band .phone-big { font-size: 1.6rem; font-weight: 800; color: #fff; text-decoration: none; display: inline-block; margin-bottom: 18px; }
+.cta-band .phone-big:hover { color: var(--amber-100); }
+
+/* ---- footer ---- */
+.site-footer { background: #102a2e; color: #cbd5d1; padding: 48px 0 24px; font-size: 0.93rem; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 28px; margin-bottom: 28px; }
+.site-footer h4 { color: #fff; margin: 0 0 12px; font-size: 1rem; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.site-footer a { color: #cbd5d1; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom { border-top: 1px solid #23484d; padding-top: 18px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 0.85rem; color: #9fb3ae; }
+
+/* ---- misc ---- */
+.page-hero { background: var(--teal-900); color: #fff; padding: 44px 0; }
+.page-hero h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.5vw, 2.4rem); }
+.page-hero p { margin: 0; color: #ddefe9; max-width: 60ch; }
+.crumbs { font-size: 0.85rem; color: #9fb3ae; margin-bottom: 12px; }
+.crumbs a { color: #ddefe9; }
+.badge-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0; }
+.badge { background: var(--teal-100); color: var(--teal-900); font-weight: 700; font-size: 0.82rem; padding: 6px 14px; border-radius: 999px; }
+.two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: start; }
+
+/* ---- responsive ---- */
+@media (max-width: 860px) {
+  .split, .two-col { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .nav-toggle { display: inline-flex; }
+  .main-nav { display: none; width: 100%; }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; gap: 2px; padding: 12px 0; }
+  .main-nav a { display: block; }
+  .header-inner { flex-wrap: wrap; }
+  .header-cta { display: none; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .form-card { padding: 22px; }
+  .section { padding: 40px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Nursing Home Guidance in Chicago | Windy City Nursing Home Guide">
+  <meta property="og:description" content="Free guidance for Chicago families comparing nursing homes. Local advisors, personalized option lists, and tour checklists — always free.">
+  <meta property="og:url" content="https://www.windycitynhguide.com/index.html">
+  <meta property="og:site_name" content="Windy City Nursing Home Guide">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Windy City Nursing Home Guide",
+    "description": "Free information guidance helping Chicago families gather and compare nursing home options.",
+    "url": "https://www.windycitynhguide.com/",
+    "telephone": "+1-312-555-0147",
+    "email": "hello@windycitynhguide.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "215 W Example Street, Suite 400",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL",
+      "postalCode": "60601",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Chicago" },
+      { "@type": "AdministrativeArea", "name": "Cook County, IL" }
+    ],
+    "priceRange": "Free"
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I tour the community before deciding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (312) 555-0147 to schedule a tour in Chicago, IL; we'll show you around and answer all your questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is pricing communicated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide clear, written pricing during your tour or consultation; monthly costs vary based on the level of care chosen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I ask on a tour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask about staffing, activities, dining, and what's included in the monthly rate \u2014 our team welcomes every question."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call (312) 555-0147 or fill out the online form and we'll schedule your visit and walk you through the next steps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Windy City Nursing Home Guide serves families in Chicago, IL and surrounding communities."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.windycitynhguide.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Nursing Home Guidance in Chicago",
+      "item": "https://www.windycitynhguide.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:canon -->
+<link rel="canonical" href="https://www.windycitynhguide.com/index.html">
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://www.windycitynhguide.com/favicon.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Windy City Nursing Home Guide — home">
+        <svg class="brand-mark" width="40" height="40" viewBox="0 0 64 64" role="img" aria-label="Windy City Nursing Home Guide logo">
+          <rect width="64" height="64" rx="14" fill="#0e5a63"/>
+          <path d="M14 32 L32 16 L50 32 V48 a2 2 0 0 1 -2 2 H16 a2 2 0 0 1 -2 -2 Z" fill="#ffffff"/>
+          <path d="M32 44.5 c-1.8-2.6-5.6-6.6-5.6-10 a3.3 3.3 0 0 1 5.6-2.3 a3.3 3.3 0 0 1 5.6 2.3 c0 3.4-3.8 7.4-5.6 10 Z" fill="#b45309"/>
+        </svg>
+        <span class="brand-name">Windy City Nursing Home Guide<span class="brand-tag">Free Chicago senior-care guidance</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="areas.html">Areas We Serve</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary header-cta" href="quote.html">Request Free Info</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <h1 id="hero-title">Finding the Right Chicago Nursing Home Doesn&rsquo;t Have to Feel Overwhelming</h1>
+        <p class="lead">Windy City Nursing Home Guide offers free, local support to help your family gather information and compare nursing care options across the Chicagoland area. Our local advisors listen to your preferences and help simplify your search every step of the way.</p>
+        <div class="hero-cta-row">
+          <a class="btn btn-primary" href="quote.html">Request Your Free Guidance</a>
+          <a class="btn btn-outline" href="services.html">Explore Our Services</a>
+        </div>
+        <div class="hero-badges">
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>100% free for families</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No-pressure conversations</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Chicago-area expertise</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How It Works</h2>
+        <p class="sub">Three simple steps to a calmer, better-informed search.</p>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Share Your Needs</h3>
+            <p>Tell us about your loved one&rsquo;s preferred Chicago location, budget considerations, and daily living preferences.</p>
+          </div>
+          <div class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Explore Matched Options</h3>
+            <p>Receive a curated list of local nursing homes that align with your family&rsquo;s specified criteria.</p>
+          </div>
+          <div class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Connect and Visit</h3>
+            <p>We help arrange facility tours and provide helpful questions to ask during your visits.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title">What We Can Help With</h2>
+        <p class="sub">Everything we do is free for your family — information and guidance, never sales pressure.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e5a63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+            <h3>Local Chicago Expertise</h3>
+            <p>We understand the Chicagoland area and assist in identifying facilities near your preferred neighborhood.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e5a63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>Personalized Option Lists</h3>
+            <p>Get tailored information packages matched to your specific geographic and facility preferences.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e5a63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9l2 2 4-4"/></svg></div>
+            <h3>Tour Preparation Assistance</h3>
+            <p>Access organized checklists to help your family evaluate environment and amenities during visits.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0e5a63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+            <h3>Always 100% Free Service</h3>
+            <p>Our guidance and referral service is completely free to families, with no hidden fees or obligations.</p>
+          </div>
+        </div>
+        <p style="margin-top:24px;"><a class="btn btn-teal" href="services.html">See All Services</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="trust-title">
+      <div class="wrap split">
+        <div>
+          <h2 id="trust-title">Why Chicago Families Trust Us</h2>
+          <p>Navigating senior care options is a deeply personal journey, and your family&rsquo;s peace of mind comes first. Windy City Nursing Home Guide is proud to support local families with empathetic, no-pressure guidance.</p>
+          <p>Because our advisory service is entirely free to you, your family can take all the time needed to explore local possibilities at your own pace. We&rsquo;re here to inform — never to rush a decision that matters this much.</p>
+          <ul class="checklist">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e5a63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Local advisors who know Chicago neighborhoods</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e5a63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Information shaped around your family&rsquo;s preferences</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e5a63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free guides, checklists, and one-on-one conversations</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="form-card">
+            <h3 style="margin-top:0; color:var(--teal-900);">Request Free Information</h3>
+            <p class="form-note">A local advisor will respond within one business day.</p>
+            <form data-lead-form novalidate>
+              <div class="form-grid">
+                <div class="field" data-field="name">
+                  <label for="ci-name">Your full name</label>
+                  <input type="text" id="ci-name" name="name" autocomplete="name" aria-describedby="ci-name-err">
+                  <span class="error" id="ci-name-err" role="alert"></span>
+                </div>
+                <div class="field" data-field="phone">
+                  <label for="ci-phone">Phone number</label>
+                  <input type="tel" id="ci-phone" name="phone" autocomplete="tel" aria-describedby="ci-phone-err">
+                  <span class="error" id="ci-phone-err" role="alert"></span>
+                </div>
+                <div class="field" data-field="preferred_contact">
+                  <label for="ci-contact">Preferred contact method</label>
+                  <select id="ci-contact" name="preferred_contact" aria-describedby="ci-contact-err">
+                    <option value="">Choose one…</option>
+                    <option value="phone">Phone call</option>
+                    <option value="text">Text message</option>
+                    <option value="email">Email</option>
+                  </select>
+                  <span class="error" id="ci-contact-err" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="ci-neighborhood">Preferred Chicago neighborhood (optional)</label>
+                  <input type="text" id="ci-neighborhood" name="neighborhood" autocomplete="address-level2">
+                </div>
+              </div>
+              <p style="margin:16px 0 0;"><button class="btn btn-primary" type="submit">Request Free Guidance</button></p>
+              <p class="form-note">We respect your privacy. Your information is only used to respond to your request.</p>
+            </form>
+            <div class="form-success" role="status" aria-live="polite">
+              <span class="demo-badge">Demo mode</span>
+              <h3>Thank You — We&rsquo;ve Received Your Request</h3>
+              <p>A local Chicago advisor will reach out within one business day. There is nothing else you need to do.</p>
+              <p>If you have an urgent question, call us at <a href="tel:+13125550147">(312) 555-0147</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="faq-title">
+      <div class="wrap">
+        <h2 id="faq-title">Common Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Is your service really free?</summary>
+            <p>Yes. Our guidance service is completely free for families — there are no fees, no subscriptions, and no obligation to choose any particular facility.</p>
+          </details>
+          <details>
+            <summary>Are you a nursing home or a medical provider?</summary>
+            <p>No. We are an information and guidance service. We do not provide medical care or make care decisions for families; we help you gather information so you can decide what&rsquo;s right for your loved one.</p>
+          </details>
+          <details>
+            <summary>How quickly will I hear back?</summary>
+            <p>A local advisor will respond to your request within one business day — usually much sooner.</p>
+          </details>
+          <details>
+            <summary>Do you serve areas outside the city of Chicago?</summary>
+            <p>Yes. We help families across Chicago and the surrounding suburbs. See our <a href="areas.html">areas we serve</a> page for details.</p>
+          </details>
+        </div>
+        <div class="disclaimer" role="note">
+          <strong>Important notice</strong>
+          This site provides general information only, not medical advice. Consult a qualified professional about care decisions.
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 id="cta-title">Speak With a Local Chicago Advisor Today</h2>
+        <p>Request your free personalized nursing home list and take the next step with confidence.</p>
+        <a class="phone-big" href="tel:+13125550147">(312) 555-0147</a><br>
+        <a class="btn btn-primary" href="quote.html">Request Free Guidance</a>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Can I tour the community before deciding?</summary>
+      <p>Yes — call (312) 555-0147 to schedule a tour in Chicago, IL; we&#x27;ll show you around and answer all your questions.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How is pricing communicated?</summary>
+      <p>We provide clear, written pricing during your tour or consultation; monthly costs vary based on the level of care chosen.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>What should I ask on a tour?</summary>
+      <p>Ask about staffing, activities, dining, and what&#x27;s included in the monthly rate — our team welcomes every question.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I get started?</summary>
+      <p>Call (312) 555-0147 or fill out the online form and we&#x27;ll schedule your visit and walk you through the next steps.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas do you serve?</summary>
+      <p>Windy City Nursing Home Guide serves families in Chicago, IL and surrounding communities.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Windy City Nursing Home Guide again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Chicago, IL</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Windy City Nursing Home Guide.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Chicago, IL</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Windy City Nursing Home Guide.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Chicago, IL</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4>Windy City Nursing Home Guide</h4>
+          <p>Free information guidance helping Chicago families gather and compare nursing home options — with compassion, and never any pressure.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="areas.html">Areas We Serve</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Our Guidance</h4>
+          <ul>
+            <li><a href="skilled-nursing-guidance.html">Skilled Nursing Guidance</a></li>
+            <li><a href="long-term-care-planning.html">Long-Term Care Planning</a></li>
+            <li><a href="quote.html">Request Information</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+13125550147">(312) 555-0147</a></li>
+            <li><a href="mailto:hello@windycitynhguide.com">hello@windycitynhguide.com</a></li>
+            <li>215 W Example Street, Suite 400<br>Chicago, IL 60601</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Windy City Nursing Home Guide. All rights reserved.</span>
+        <span>This site provides general information only, not medical advice.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>/* Windy City Nursing Home Guide — information request forms.
+ *
+ * FORM WIRING INSTRUCTIONS FOR THE BUYER:
+ *   1. Replace YOUR-EMAIL-HERE below with the email address that should
+ *      receive form submissions.
+ *   2. Visit https://formsubmit.co/, submit the form once yourself, and click
+ *      the activation email FormSubmit sends you. Submissions arrive in your
+ *      inbox from then on. (FormSubmit's free tier needs no signup or card.)
+ *   3. While YOUR-EMAIL-HERE is still in place, the form runs in DEMO MODE:
+ *      it validates input and shows a styled success message without sending
+ *      anything. This lets a buyer preview the site risk-free.
+ */
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/YOUR-EMAIL-HERE";
+
+(function () {
+  "use strict";
+
+  function isDemoMode() {
+    return FORM_ENDPOINT.indexOf("YOUR-EMAIL-HERE") !== -1;
+  }
+
+  function setInvalid(field, message) {
+    field.classList.add("invalid");
+    var err = field.querySelector(".error");
+    if (err) { err.textContent = message; }
+  }
+
+  function clearInvalid(field) {
+    field.classList.remove("invalid");
+  }
+
+  function valueOf(form, name) {
+    var el = form.querySelector('[name="' + name + '"]');
+    return el ? el.value.trim() : "";
+  }
+
+  function validate(form) {
+    var ok = true;
+
+    var name = valueOf(form, "name");
+    var nameField = form.querySelector('[data-field="name"]');
+    clearInvalid(nameField);
+    if (name.length < 2) {
+      setInvalid(nameField, "Please enter your full name.");
+      ok = false;
+    }
+
+    var phone = valueOf(form, "phone");
+    var phoneField = form.querySelector('[data-field="phone"]');
+    clearInvalid(phoneField);
+    var digits = phone.replace(/\D/g, "");
+    if (digits.length < 10) {
+      setInvalid(phoneField, "Please enter a valid 10-digit phone number.");
+      ok = false;
+    }
+
+    var email = valueOf(form, "email");
+    var emailField = form.querySelector('[data-field="email"]');
+    clearInvalid(emailField);
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setInvalid(emailField, "That email address doesn't look right.");
+      ok = false;
+    }
+
+    var contact = valueOf(form, "preferred_contact");
+    var contactField = form.querySelector('[data-field="preferred_contact"]');
+    if (contactField) {
+      clearInvalid(contactField);
+      if (!contact) {
+        setInvalid(contactField, "Please choose how you'd like us to reach you.");
+        ok = false;
+      }
+    }
+
+    return ok;
+  }
+
+  function showSuccess(form, demo) {
+    var card = form.closest(".form-card");
+    if (!card) { return; }
+    var success = card.querySelector(".form-success");
+    if (!success) { return; }
+    var badge = success.querySelector(".demo-badge");
+    if (badge) { badge.style.display = demo ? "inline-block" : "none"; }
+    form.style.display = "none";
+    success.style.display = "block";
+    success.setAttribute("tabindex", "-1");
+    success.focus({ preventScroll: false });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    // Mobile nav toggle
+    var toggle = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("main-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", function () {
+        var open = nav.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    }
+
+    // Information request forms
+    document.querySelectorAll("form[data-lead-form]").forEach(function (form) {
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        if (!validate(form)) {
+          var first = form.querySelector(".field.invalid input, .field.invalid select, .field.invalid textarea");
+          if (first) { first.focus(); }
+          return;
+        }
+
+        var data = {};
+        form.querySelectorAll("[name]").forEach(function (el) {
+          data[el.name] = el.value;
+        });
+
+        if (isDemoMode()) {
+          // Demo mode: no email configured yet — show the styled success state.
+          window.setTimeout(function () { showSuccess(form, true); }, 600);
+          return;
+        }
+
+        var btn = form.querySelector('button[type="submit"]');
+        if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+
+        fetch(FORM_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(data)
+        }).then(function (res) {
+          if (!res.ok) { throw new Error("send failed"); }
+          showSuccess(form, false);
+        }).catch(function () {
+          if (btn) { btn.disabled = false; btn.textContent = "Request Free Guidance"; }
+          var note = form.querySelector(".form-note");
+          if (note) { note.textContent = "Something went wrong sending your request. Please call us instead — we're happy to help."; }
+        });
+      });
+    });
+  });
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+13125550147">Call (312) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>
