@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SlabWatchTower — Graded Card Value Tracker</title>
+  <meta name="description" content="Track estimated PSA, BGS, CGC and SGC slab values, compare grading companies, and learn pop reports. Free collector guide.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SlabWatchTower — Graded Card Value Tracker">
+  <meta property="og:description" content="Track estimated PSA, BGS, CGC and SGC slab values, compare grading companies, and learn pop reports. Free collector guide.">
+  <meta property="og:url" content="https://slabwatchtower.com/index.html">
+  <meta property="og:image" content="https://slabwatchtower.com/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://slabwatchtower.com/index.html">
+  <style>/* SlabWatchTower — hand-rolled stylesheet. No frameworks, no external requests. */
+:root {
+  --navy: #101a2c;
+  --navy-2: #16233a;
+  --gold: #e8a81c;
+  --gold-dark: #b97f0e;
+  --gold-soft: #fdf3dd;
+  --ink: #1b2432;
+  --muted: #5c6b80;
+  --line: #e2e8f0;
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --ok: #1a7f4b;
+  --err: #c0392b;
+  --radius: 12px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  font-size: 17px;
+}
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.container.narrow { max-width: 780px; }
+.skip-link {
+  position: absolute; left: -9999px; top: 0; background: var(--gold);
+  color: var(--navy); padding: 10px 16px; z-index: 100; font-weight: 700;
+}
+.skip-link:focus { left: 8px; top: 8px; }
+
+/* Header */
+.site-header {
+  background: var(--navy); color: #fff;
+  position: sticky; top: 0; z-index: 50;
+  border-bottom: 3px solid var(--gold);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+.brand-text { font-size: 1.25rem; font-weight: 800; letter-spacing: 0.2px; }
+.brand-text strong { color: var(--gold); font-weight: 800; }
+#primary-nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+#primary-nav a {
+  color: #dbe4f0; text-decoration: none; padding: 10px 12px; border-radius: 8px; font-size: 0.95rem; font-weight: 600;
+}
+#primary-nav a:hover { background: var(--navy-2); color: #fff; }
+#primary-nav a[aria-current="page"] { background: var(--gold); color: var(--navy); }
+.nav-toggle {
+  display: none; background: none; border: 2px solid var(--gold); color: #fff;
+  border-radius: 8px; padding: 8px 12px; font-size: 1rem; cursor: pointer; font-weight: 700;
+}
+
+/* Hero */
+.hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 64px 0 56px; }
+.hero h1 { font-size: 2.4rem; line-height: 1.2; margin: 0 0 16px; max-width: 640px; }
+.hero h1 .hl { color: var(--gold); }
+.hero .lede { font-size: 1.15rem; color: #c9d5e6; max-width: 640px; margin: 0 0 24px; }
+.hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.demo-note {
+  margin-top: 22px; display: inline-block; background: rgba(232,168,28,0.14);
+  border: 1px solid var(--gold); color: #f4d47c; border-radius: 8px;
+  padding: 8px 14px; font-size: 0.9rem;
+}
+.btn {
+  display: inline-block; padding: 13px 24px; border-radius: 10px; font-weight: 700;
+  text-decoration: none; border: 2px solid transparent; cursor: pointer; font-size: 1rem;
+}
+.btn-gold { background: var(--gold); color: var(--navy); }
+.btn-gold:hover { background: #f5b93c; }
+.btn-outline { border-color: var(--gold); color: var(--gold); background: transparent; }
+.btn-outline:hover { background: rgba(232,168,28,0.12); }
+.btn-navy { background: var(--navy); color: #fff; }
+.btn-navy:hover { background: var(--navy-2); }
+.btn-block { width: 100%; text-align: center; }
+
+/* Sections */
+.section { padding: 52px 0; }
+.section.alt { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.eyebrow { text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.8rem; font-weight: 800; color: var(--gold-dark); margin: 0 0 8px; }
+h2 { font-size: 1.7rem; margin: 0 0 12px; line-height: 1.3; }
+h3 { font-size: 1.2rem; margin: 24px 0 8px; }
+.lead { font-size: 1.1rem; color: var(--muted); max-width: 680px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 28px; }
+.feat {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px 22px; box-shadow: 0 2px 8px rgba(16,26,44,0.05);
+}
+.feat h3 { margin-top: 0; }
+.feat .icon { font-size: 1.8rem; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 28px; counter-reset: step; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 18px; position: relative; }
+.step::before {
+  counter-increment: step; content: counter(step);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: var(--gold);
+  font-weight: 800; margin-bottom: 12px;
+}
+.step h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.step p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+/* Band / CTA */
+.cta-band { background: var(--navy); color: #fff; }
+.cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.cta-band h2 { color: #fff; }
+.cta-band p { color: #c9d5e6; }
+.cta-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* Tables */
+.table-scroll { overflow-x: auto; margin-top: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+table.tracker { width: 100%; border-collapse: collapse; min-width: 760px; font-size: 0.95rem; }
+table.tracker caption { text-align: left; padding: 14px 16px; font-weight: 700; color: var(--muted); font-size: 0.9rem; }
+table.tracker th, table.tracker td { padding: 12px 14px; text-align: left; border-top: 1px solid var(--line); }
+table.tracker thead th { background: var(--navy); color: #fff; border: none; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; }
+table.tracker thead th button { background: none; border: none; color: #fff; font: inherit; cursor: pointer; padding: 0; text-transform: inherit; letter-spacing: inherit; font-weight: 700; }
+table.tracker tbody tr { cursor: pointer; }
+table.tracker tbody tr:hover, table.tracker tbody tr:focus { background: var(--gold-soft); }
+table.compare { width: 100%; border-collapse: collapse; margin-top: 24px; background: #fff; font-size: 0.95rem; }
+table.compare th, table.compare td { border: 1px solid var(--line); padding: 12px 14px; text-align: left; vertical-align: top; }
+table.compare thead th { background: var(--navy); color: #fff; }
+.badge {
+  display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 800;
+  background: var(--navy); color: #fff;
+}
+.badge.psa { background: #b91c1c; }
+.badge.bgs { background: #1d4ed8; }
+.badge.cgc { background: #0e7490; }
+.badge.sgc { background: #4d7c0f; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.selected td { background: var(--gold-soft); }
+
+/* Filters */
+.filters { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 24px; align-items: end; }
+.filter { display: flex; flex-direction: column; gap: 6px; }
+.filter label { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
+.filter input[type="search"], .filter select {
+  padding: 10px 12px; border: 2px solid var(--line); border-radius: 8px; font-size: 1rem; min-width: 180px; font-family: inherit;
+}
+.filter input:focus, .filter select:focus { border-color: var(--gold); outline: none; }
+.hint { font-size: 0.82rem; color: var(--muted); }
+.result-count { font-size: 0.9rem; color: var(--muted); margin-top: 12px; }
+
+/* Chart panel */
+.chart-panel {
+  margin-top: 24px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px; display: none;
+}
+.chart-panel.open { display: block; }
+.chart-panel h3 { margin-top: 0; }
+.chart-meta { display: flex; gap: 24px; flex-wrap: wrap; color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+.chart-meta strong { color: var(--ink); }
+canvas.chart { width: 100%; height: 280px; display: block; }
+canvas.spark { width: 96px; height: 30px; display: block; }
+
+/* Forms */
+.form-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; margin-top: 24px; box-shadow: 0 2px 10px rgba(16,26,44,0.06); }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 4px; }
+.form-field.full { grid-column: 1 / -1; }
+.form-field label { font-weight: 700; font-size: 0.95rem; }
+.form-field input, .form-field select, .form-field textarea {
+  padding: 11px 13px; border: 2px solid var(--line); border-radius: 8px; font-size: 1rem; font-family: inherit; width: 100%;
+}
+.form-field textarea { min-height: 120px; resize: vertical; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: var(--gold); outline: none; }
+.form-field.invalid input, .form-field.invalid select, .form-field.invalid textarea { border-color: var(--err); }
+.field-error { color: var(--err); font-size: 0.87rem; margin: 0; min-height: 1.2em; }
+.form-status { font-size: 0.95rem; margin: 8px 0; min-height: 1.2em; }
+.form-success {
+  background: #f0faf4; border: 2px solid var(--ok); border-radius: var(--radius);
+  padding: 32px 28px; text-align: center; margin-top: 24px;
+}
+.form-success h2 { color: var(--ok); }
+.check-row { display: flex; gap: 10px; align-items: flex-start; font-size: 0.92rem; color: var(--muted); }
+.check-row input { margin-top: 5px; }
+
+/* FAQ */
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; padding: 16px 20px; }
+.faq summary { font-weight: 700; cursor: pointer; font-size: 1.05rem; }
+.faq summary:hover { color: var(--gold-dark); }
+.faq p { margin: 10px 0 0; color: var(--muted); }
+
+/* Prose helpers */
+.prose ul, .prose ol { padding-left: 22px; }
+.prose li { margin-bottom: 8px; }
+.callout {
+  background: var(--gold-soft); border-left: 5px solid var(--gold); border-radius: 0 10px 10px 0;
+  padding: 16px 20px; margin: 24px 0;
+}
+.callout p { margin: 0; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 24px; }
+
+/* Footer */
+.site-footer { background: var(--navy); color: #c9d5e6; margin-top: 0; padding: 44px 0 28px; }
+.footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 28px; margin-bottom: 28px; }
+.footer-brand { color: #fff; font-weight: 800; font-size: 1.1rem; margin: 0 0 8px; }
+.site-footer a { color: var(--gold); }
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li { margin-bottom: 8px; }
+.disclaimer {
+  border-top: 1px solid rgba(255,255,255,0.15); padding-top: 20px;
+  font-size: 0.87rem; color: #93a3bb;
+}
+.copyright { font-size: 0.85rem; color: #7286a0; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid-3, .steps { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .two-col { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .nav-toggle { display: block; }
+  #primary-nav { display: none; width: 100%; }
+  #primary-nav.open { display: block; }
+  #primary-nav ul { flex-direction: column; padding: 12px 0; }
+  #primary-nav a { display: block; padding: 12px 4px; }
+  .header-inner { flex-wrap: wrap; }
+  .hero h1 { font-size: 1.8rem; }
+  .grid-3, .steps, .form-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .section { padding: 36px 0; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "SlabWatchTower",
+    "description": "A free guide to graded trading-card values, grading companies, and population reports.",
+    "url": "https://slabwatchtower.com/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a slab?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A slab is a trading card that has been professionally graded and sealed inside a tamper-evident plastic case by a grading company. The case carries a label showing the card's name, set, and numeric grade, and it protects the card's condition while making its grade easy to verify."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are graded cards a good investment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Graded cards are collectibles first. Grading adds authentication and condition certainty, which can support resale value for scarce cards — but prices move with demand, and nothing here is financial advice. Buy cards you enjoy, and treat any value change as a bonus."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which grading company is best?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no single best grader. PSA (Professional Sports Authenticator) typically commands the strongest resale premiums, Beckett (BGS) is known for strict sub-grades, CGC is a popular affordable option, and SGC has a loyal following. The right choice depends on the card, your budget, and your goals."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does pop report mean?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A population report — pop report for short — lists how many copies of a card a grading company has graded at each grade level. A low pop at high grades signals scarcity, which is one reason some slabs sell for far more than others of the same card."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How accurate are the values on this site?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The values here are demo estimates for illustration only, not real market data. A production version of this site would pull from recent auction results and dealer listings. Always verify prices against actual completed sales before buying or selling."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://slabwatchtower.com/index.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="SlabWatchTower — home">
+        <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="12" y="9" width="24" height="30" rx="3" fill="none" stroke="#e8a81c" stroke-width="2.5"/>
+          <rect x="12" y="9" width="24" height="9" rx="3" fill="#e8a81c"/>
+          <text x="24" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#101a2c">10</text>
+          <circle cx="24" cy="27" r="5" fill="none" stroke="#e8a81c" stroke-width="2"/>
+        </svg>
+        <span class="brand-text">Slab<strong>WatchTower</strong></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">&#9776;</button>
+      <nav id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="value-tracker.html">Value Tracker</a></li>
+          <li><a href="slab-guide.html">Slab Guide</a></li>
+          <li><a href="population.html">Population</a></li>
+          <li><a href="selling.html">Selling</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <h1>Know what your <span class="hl">slabs</span> are worth.</h1>
+        <p class="lede">SlabWatchTower is a free collector's guide to graded trading cards: estimated values across PSA, BGS, CGC and SGC, plain-English grading explainers, and population-report know-how.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="value-tracker.html">Open the Value Tracker</a>
+          <a class="btn btn-outline" href="slab-guide.html">How grading works</a>
+        </div>
+        <p><span class="demo-note">Demo data: all values shown are estimates for illustration only.</span></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">What you get</p>
+        <h2>Everything a slab collector needs in one place</h2>
+        <div class="grid-3">
+          <div class="feat">
+            <div class="icon" aria-hidden="true">&#128202;</div>
+            <h3>Track graded values</h3>
+            <p>Search estimated slab values by card, set, grading company, and grade. Filter the table, sort any column, and click a row for a 12-month trend chart.</p>
+          </div>
+          <div class="feat">
+            <div class="icon" aria-hidden="true">&#9878;</div>
+            <h3>Compare grading companies</h3>
+            <p>PSA, Beckett, CGC, SGC — how they grade, what they cost, and where each one shines. Side-by-side facts so you can pick the right slab for your card.</p>
+          </div>
+          <div class="feat">
+            <div class="icon" aria-hidden="true">&#128203;</div>
+            <h3>Learn pop reports</h3>
+            <p>Population reports explain why two copies of the same card can sell for wildly different prices. Our guide shows you how to read one like a seasoned collector.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>From curious to confident in four steps</h2>
+        <div class="steps">
+          <div class="step">
+            <h3>Browse the tracker</h3>
+            <p>Search the demo value table for cards you own or want. Filter by grader, set, or minimum grade.</p>
+          </div>
+          <div class="step">
+            <h3>Study the trend</h3>
+            <p>Click any row to open its 12-month price-history chart and see which way the wind is blowing.</p>
+          </div>
+          <div class="step">
+            <h3>Learn the lingo</h3>
+            <p>Read the slab guide and population-report explainer so grades, pops, and premiums all make sense.</p>
+          </div>
+          <div class="step">
+            <h3>Set a watch</h3>
+            <p>Join the watchlist on the tracker page and note the target price you'd act on for your grail card.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <p class="eyebrow">Honest numbers</p>
+        <h2>About the values on this site</h2>
+        <div class="callout">
+          <p><strong>Every value on SlabWatchTower is currently demo data</strong> — realistic-looking estimates that show how the tracker works, not real market prices. A production version connects a live price feed. Until then, treat every number as a mockup and verify real prices from completed sales before spending money.</p>
+        </div>
+        <p>That's a feature, not a bug: it means the site's design, filters, charts, and guides are all fully working and ready for real data the day a buyer plugs one in.</p>
+      </div>
+    </section>
+
+    <section class="section alt faq" aria-label="Frequently asked questions">
+      <div class="container narrow">
+        <p class="eyebrow">FAQ</p>
+        <h2>Collector questions, straight answers</h2>
+        <details>
+          <summary>What is a slab?</summary>
+          <p>A slab is a trading card that has been professionally graded and sealed inside a tamper-evident plastic case by a grading company. The case carries a label showing the card's name, set, and numeric grade — it protects the card and makes its condition easy to verify at a glance.</p>
+        </details>
+        <details>
+          <summary>Are graded cards a good investment?</summary>
+          <p>Graded cards are collectibles first. Grading adds authentication and condition certainty, which can support resale value for scarce cards — but prices move with demand, and nothing on this site is financial advice. Buy cards you enjoy; treat any value change as a bonus.</p>
+        </details>
+        <details>
+          <summary>Which grading company is best?</summary>
+          <p>There is no single best grader. PSA (Professional Sports Authenticator) typically commands the strongest resale premiums, Beckett (BGS) is known for strict sub-grades, CGC is a popular affordable option, and SGC has a loyal following. The right choice depends on the card, your budget, and your goals — see our <a href="slab-guide.html">slab guide</a> for the full comparison.</p>
+        </details>
+        <details>
+          <summary>What does pop report mean?</summary>
+          <p>A population report — "pop report" for short — lists how many copies of a card a grading company has graded at each grade level. A low pop at high grades signals scarcity, which is one reason some slabs sell for far more than other copies of the same card.</p>
+        </details>
+        <details>
+          <summary>How accurate are the values on this site?</summary>
+          <p>The values here are demo estimates for illustration only, not real market data. A production version of this site would pull from recent auction results and dealer listings. Always verify prices against actual completed sales before buying or selling.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>Start with the tracker.</h2>
+          <p>Fourteen demo slabs, four grading companies, twelve months of trend data. Free, no account needed.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-gold" href="value-tracker.html">Open the Value Tracker</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">SlabWatchTower</p>
+        <p>A free graded-card value guide for TCG collectors. Questions? We read everything sent through the form.</p>
+        <p><a href="contact.html">Contact form</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="value-tracker.html">Value Tracker</a></li>
+          <li><a href="slab-guide.html">Slab Grading Guide</a></li>
+          <li><a href="population.html">Population Reports</a></li>
+          <li><a href="selling.html">Selling Graded Cards</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><strong>Start here</strong><br><a href="value-tracker.html">Track demo card values</a><br><a href="slab-guide.html">Learn how grading works</a></p>
+      </div>
+    </div>
+    <div class="container">
+      <p class="disclaimer">Values shown on this site are estimates based on demo data for illustration only — not financial advice. Card markets move quickly; verify prices from real sales before buying or selling.</p>
+      <p class="copyright">&copy; <span data-year>2026</span> SlabWatchTower. All rights reserved. Sample site — brand and data are illustrative.</p>
+    </div>
+  </footer>
+  <script>/* SlabWatchTower — site logic.
+   Swap YOUR-EMAIL-HERE below with the email address that should receive
+   form submissions, then open the activation email FormSubmit sends to
+   that inbox and click its activation link. Until then every form runs in
+   demo mode: it validates input and shows a styled success state without
+   sending anything. */
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/YOUR-EMAIL-HERE";
+
+(function () {
+  "use strict";
+
+  function $(sel, ctx) { return (ctx || document).querySelector(sel); }
+  function $all(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+
+  /* ---------- Mobile nav ---------- */
+  var toggle = $(".nav-toggle");
+  var nav = $("#primary-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+  }
+
+  /* ---------- Footer year ---------- */
+  $all("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+  /* ---------- Form validation + demo-mode submit ---------- */
+  function setError(field, message) {
+    var err = field.querySelector(".field-error");
+    if (err) err.textContent = message || "";
+    field.classList.toggle("invalid", !!message);
+    var input = field.querySelector("input, select, textarea");
+    if (input && message) input.setAttribute("aria-invalid", "true");
+    else if (input) input.removeAttribute("aria-invalid");
+  }
+
+  function validateForm(form) {
+    var ok = true;
+    $all(".form-field", form).forEach(function (field) {
+      var input = field.querySelector("input, select, textarea");
+      if (!input || input.disabled) return;
+      var val = (input.value || "").trim();
+      var msg = "";
+      if (input.hasAttribute("required") && !val) {
+        msg = "This field is required.";
+      } else if (val && input.name === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) {
+        msg = "Enter a valid email address.";
+      } else if (val && input.name === "target_price" && !(parseFloat(val) > 0)) {
+        msg = "Enter a target price above $0.";
+      }
+      setError(field, msg);
+      if (msg) ok = false;
+    });
+    return ok;
+  }
+
+  function showSuccess(form, kind) {
+    var name = ((form.querySelector('[name="name"]') || {}).value || "").trim();
+    var first = name ? esc(name.split(/\s+/)[0]) : "there";
+    var wrap = form.closest(".form-card") || form.parentElement;
+    var success = document.createElement("div");
+    success.className = "form-success";
+    success.setAttribute("role", "status");
+    success.setAttribute("aria-live", "polite");
+    success.innerHTML =
+      '<svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Success checkmark">' +
+      '<circle cx="32" cy="32" r="30" fill="#101a2c"/>' +
+      '<path d="M20 33l8 8 16-17" stroke="#e8a81c" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+      "</svg>" +
+      "<h2>Thanks, " + first + ".</h2>" +
+      "<p>Your " + kind + " passed validation. This site is running in <strong>demo mode</strong> " +
+      "— no email is connected yet, so nothing was sent.</p>" +
+      "<p>The site owner connects a real inbox in about two minutes with FormSubmit (steps are in the site README).</p>";
+    wrap.parentNode.insertBefore(success, wrap);
+    wrap.style.display = "none";
+    success.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  function submitForm(form, kind, subject) {
+    var btn = form.querySelector('button[type="submit"]');
+    var btnLabel = btn ? btn.textContent : "";
+    var demoMode = FORM_ENDPOINT.indexOf("YOUR-EMAIL-HERE") !== -1;
+    var data = {};
+    $all("[name]", form).forEach(function (el) {
+      if (el.disabled) return;
+      if (el.type === "checkbox") data[el.name] = el.checked ? "Yes" : "No";
+      else data[el.name] = (el.value || "").trim();
+    });
+    data._subject = subject;
+    if (btn) { btn.disabled = true; btn.textContent = "Sending\u2026"; }
+    if (demoMode) {
+      setTimeout(function () { showSuccess(form, kind); }, 700);
+      return;
+    }
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function (res) {
+      if (!res.ok) throw new Error("submission failed");
+      showSuccess(form, kind);
+    }).catch(function () {
+      if (btn) { btn.disabled = false; btn.textContent = btnLabel; }
+      var live = form.querySelector("[data-form-status]");
+      if (live) live.textContent = "Something went wrong sending your request. Please try again in a moment.";
+    });
+  }
+
+  $all("form[data-lead-form]").forEach(function (form) {
+    var kind = form.getAttribute("data-kind") || "request";
+    var subject = form.getAttribute("data-subject") || "New website inquiry — SlabWatchTower";
+    $all("input, select, textarea", form).forEach(function (el) {
+      el.addEventListener("input", function () {
+        var field = el.closest(".form-field");
+        if (field && field.classList.contains("invalid")) setError(field, "");
+      });
+    });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var live = form.querySelector("[data-form-status]");
+      if (live) live.textContent = "";
+      if (validateForm(form)) { submitForm(form, kind, subject); }
+      else {
+        var firstBad = form.querySelector(".form-field.invalid input, .form-field.invalid select, .form-field.invalid textarea");
+        if (firstBad) firstBad.focus();
+      }
+    });
+  });
+
+  /* ---------- Value tracker: demo data ----------
+     DEMO DATA — illustrative estimates only, not real market prices.
+     The buyer replaces this array with a real price feed. */
+  var CARD_DATA = [
+    { id: "c01", name: "Charizard", set: "Base Set", year: 1999, grader: "PSA", grade: "10", value: 12400, pop: 124, trend: 0.22, vol: 0.06, seed: 3 },
+    { id: "c02", name: "Pikachu (Red Cheeks)", set: "Base Set", year: 1999, grader: "PSA", grade: "9", value: 1850, pop: 2310, trend: 0.11, vol: 0.05, seed: 7 },
+    { id: "c03", name: "Blastoise", set: "Base Set", year: 1999, grader: "BGS", grade: "9.5", value: 3100, pop: 486, trend: 0.08, vol: 0.04, seed: 11 },
+    { id: "c04", name: "Venusaur", set: "Base Set", year: 1999, grader: "PSA", grade: "8", value: 690, pop: 5120, trend: -0.04, vol: 0.05, seed: 5 },
+    { id: "c05", name: "Gyarados", set: "Base Set", year: 1999, grader: "PSA", grade: "9", value: 1120, pop: 1980, trend: 0.06, vol: 0.05, seed: 9 },
+    { id: "c06", name: "Mewtwo", set: "Base Set", year: 1999, grader: "CGC", grade: "8.5", value: 240, pop: 8740, trend: 0.02, vol: 0.06, seed: 2 },
+    { id: "c07", name: "Squirtle", set: "Base Set", year: 1999, grader: "PSA", grade: "10", value: 540, pop: 3420, trend: 0.14, vol: 0.05, seed: 13 },
+    { id: "c08", name: "Lugia", set: "Neo Genesis", year: 2000, grader: "PSA", grade: "9", value: 2300, pop: 1760, trend: 0.17, vol: 0.07, seed: 4 },
+    { id: "c09", name: "Umbreon", set: "Neo Discovery", year: 2001, grader: "PSA", grade: "10", value: 4600, pop: 312, trend: 0.26, vol: 0.08, seed: 8 },
+    { id: "c10", name: "Espeon", set: "Neo Discovery", year: 2001, grader: "SGC", grade: "10", value: 2750, pop: 198, trend: 0.19, vol: 0.06, seed: 12 },
+    { id: "c11", name: "Gengar", set: "Fossil", year: 1999, grader: "CGC", grade: "9", value: 420, pop: 6230, trend: 0.05, vol: 0.05, seed: 6 },
+    { id: "c12", name: "Rayquaza", set: "EX Deoxys", year: 2005, grader: "PSA", grade: "9", value: 980, pop: 1440, trend: -0.07, vol: 0.06, seed: 10 },
+    { id: "c13", name: "Charizard VMAX", set: "Shining Fates", year: 2021, grader: "PSA", grade: "10", value: 310, pop: 18900, trend: -0.12, vol: 0.07, seed: 14 },
+    { id: "c14", name: "Umbreon VMAX (Alt Art)", set: "Evolving Skies", year: 2021, grader: "BGS", grade: "10", value: 1150, pop: 4210, trend: 0.09, vol: 0.08, seed: 1 }
+  ];
+
+  function historyFor(card) {
+    var pts = [];
+    for (var i = 0; i < 12; i++) {
+      var f = 1 + card.trend * (i - 11) / 11 + card.vol * Math.sin(i * 1.7 + card.seed);
+      pts.push(Math.max(1, Math.round(card.value * f)));
+    }
+    return pts;
+  }
+
+  function monthLabels() {
+    var names = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    var out = [], d = new Date();
+    d.setMonth(d.getMonth() - 11);
+    for (var i = 0; i < 12; i++) { out.push(names[d.getMonth()]); d.setMonth(d.getMonth() + 1); }
+    return out;
+  }
+  var MONTHS = monthLabels();
+
+  function setupCanvas(canvas, w, h) {
+    var dpr = window.devicePixelRatio || 1;
+    canvas.width = w * dpr; canvas.height = h * dpr;
+    var ctx = canvas.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return ctx;
+  }
+
+  function drawSpark(canvas, pts) {
+    if (!canvas || !canvas.getContext) return;
+    var w = 96, h = 30;
+    var ctx = setupCanvas(canvas, w, h);
+    var min = Math.min.apply(null, pts), max = Math.max.apply(null, pts);
+    var span = (max - min) || 1;
+    var up = pts[pts.length - 1] >= pts[0];
+    ctx.strokeStyle = up ? "#1a7f4b" : "#c0392b";
+    ctx.lineWidth = 2; ctx.lineJoin = "round";
+    ctx.beginPath();
+    pts.forEach(function (p, i) {
+      var x = 3 + (w - 6) * i / (pts.length - 1);
+      var y = h - 4 - (h - 8) * (p - min) / span;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+  }
+
+  function drawChart(canvas, card) {
+    if (!canvas || !canvas.getContext) return;
+    var pts = historyFor(card);
+    var cssW = canvas.clientWidth || 680, cssH = 280;
+    var ctx = setupCanvas(canvas, cssW, cssH);
+    var padL = 56, padR = 14, padT = 16, padB = 30;
+    var w = cssW - padL - padR, h = cssH - padT - padB;
+    var min = Math.min.apply(null, pts), max = Math.max.apply(null, pts);
+    var lo = min * 0.94, hi = max * 1.06, span = (hi - lo) || 1;
+    function X(i) { return padL + w * i / (pts.length - 1); }
+    function Y(p) { return padT + h - h * (p - lo) / span; }
+    // gridlines + y labels
+    ctx.strokeStyle = "#e2e8f0"; ctx.fillStyle = "#5c6b80";
+    ctx.font = "12px -apple-system, sans-serif"; ctx.lineWidth = 1;
+    for (var gLine = 0; gLine <= 4; gLine++) {
+      var gv = lo + span * gLine / 4, gy = Y(gv);
+      ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(cssW - padR, gy); ctx.stroke();
+      ctx.textAlign = "right"; ctx.fillText(money(gv), padL - 8, gy + 4);
+    }
+    // x labels (every other month)
+    ctx.textAlign = "center";
+    for (var m = 0; m < 12; m += 2) ctx.fillText(MONTHS[m], X(m), cssH - 10);
+    // area fill
+    var grad = ctx.createLinearGradient(0, padT, 0, padT + h);
+    grad.addColorStop(0, "rgba(232,168,28,0.35)"); grad.addColorStop(1, "rgba(232,168,28,0.02)");
+    ctx.beginPath(); ctx.moveTo(X(0), Y(pts[0]));
+    pts.forEach(function (p, i) { ctx.lineTo(X(i), Y(p)); });
+    ctx.lineTo(X(11), padT + h); ctx.lineTo(X(0), padT + h); ctx.closePath();
+    ctx.fillStyle = grad; ctx.fill();
+    // line + dots
+    ctx.beginPath(); ctx.moveTo(X(0), Y(pts[0]));
+    pts.forEach(function (p, i) { ctx.lineTo(X(i), Y(p)); });
+    ctx.strokeStyle = "#b97f0e"; ctx.lineWidth = 3; ctx.lineJoin = "round"; ctx.stroke();
+    ctx.fillStyle = "#101a2c";
+    pts.forEach(function (p, i) { ctx.beginPath(); ctx.arc(X(i), Y(p), 3.5, 0, 7); ctx.fill(); });
+    // current value label
+    ctx.fillStyle = "#101a2c"; ctx.textAlign = "left"; ctx.font = "bold 13px -apple-system, sans-serif";
+    ctx.fillText("Now: " + money(card.value), padL + 4, padT + 16);
+  }
+
+  /* ---------- Tracker page wiring ---------- */
+  var tbody = $("#tracker-body");
+  if (tbody) {
+    var state = { q: "", grader: "all", set: "all", minGrade: 0, sortKey: "value", sortDir: -1 };
+
+    // populate set filter + watchlist card select
+    var sets = [];
+    CARD_DATA.forEach(function (c) { if (sets.indexOf(c.set) === -1) sets.push(c.set); });
+    var setSel = $("#f-set");
+    if (setSel) sets.forEach(function (s) {
+      var o = document.createElement("option"); o.value = s; o.textContent = s + ""; setSel.appendChild(o);
+    });
+    var wlSel = $("#wl-card");
+    if (wlSel) CARD_DATA.forEach(function (c) {
+      var o = document.createElement("option");
+      o.value = c.id; o.textContent = c.name + " — " + c.set + " " + c.grader + " " + c.grade;
+      wlSel.appendChild(o);
+    });
+
+    function filtered() {
+      var rows = CARD_DATA.filter(function (c) {
+        if (state.grader !== "all" && c.grader !== state.grader) return false;
+        if (state.set !== "all" && c.set !== state.set) return false;
+        if (parseFloat(c.grade) < state.minGrade) return false;
+        if (state.q) {
+          var hay = (c.name + " " + c.set + " " + c.grader).toLowerCase();
+          if (hay.indexOf(state.q) === -1) return false;
+        }
+        return true;
+      });
+      var k = state.sortKey, d = state.sortDir;
+      rows.sort(function (a, b) {
+        var av = a[k], bv = b[k];
+        if (k === "grade" || k === "value" || k === "pop") { av = parseFloat(av); bv = parseFloat(bv); }
+        else { av = String(av).toLowerCase(); bv = String(bv).toLowerCase(); }
+        if (av < bv) return -1 * d; if (av > bv) return 1 * d; return 0;
+      });
+      return rows;
+    }
+
+    function render() {
+      var rows = filtered();
+      tbody.innerHTML = "";
+      rows.forEach(function (c) {
+        var tr = document.createElement("tr");
+        tr.setAttribute("tabindex", "0");
+        tr.setAttribute("data-id", c.id);
+        var pct = Math.round(c.trend * 100);
+        var arrow = pct >= 0 ? "▲" : "▼";
+        var color = pct >= 0 ? "#1a7f4b" : "#c0392b";
+        tr.innerHTML =
+          "<td><strong>" + esc(c.name) + "</strong></td>" +
+          "<td>" + esc(c.set) + " (" + c.year + ")</td>" +
+          '<td><span class="badge ' + c.grader.toLowerCase() + '">' + c.grader + "</span></td>" +
+          '<td class="num">' + esc(c.grade) + "</td>" +
+          '<td class="num"><strong>' + money(c.value) + "</strong></td>" +
+          '<td><canvas class="spark" aria-hidden="true"></canvas></td>' +
+          '<td class="num" style="color:' + color + '"><strong>' + arrow + " " + Math.abs(pct) + '%</strong></td>' +
+          '<td class="num">' + c.pop.toLocaleString("en-US") + "</td>";
+        tbody.appendChild(tr);
+        drawSpark(tr.querySelector("canvas.spark"), historyFor(c));
+      });
+      var count = $("#result-count");
+      if (count) count.textContent = rows.length + " of " + CARD_DATA.length + " demo cards shown.";
+      var empty = $("#empty-state");
+      if (empty) empty.style.display = rows.length ? "none" : "block";
+    }
+
+    function openDetail(id) {
+      var c = null;
+      CARD_DATA.forEach(function (x) { if (x.id === id) c = x; });
+      if (!c) return;
+      $all("#tracker-body tr").forEach(function (tr) {
+        tr.classList.toggle("selected", tr.getAttribute("data-id") === id);
+      });
+      var panel = $("#chart-panel");
+      $("#chart-title").textContent = c.name + " — " + c.set + " (" + c.year + ")";
+      $("#chart-meta").innerHTML =
+        "<span>Grader: <strong>" + c.grader + " " + esc(c.grade) + "</strong></span>" +
+        "<span>Est. value: <strong>" + money(c.value) + "</strong></span>" +
+        "<span>Demo pop: <strong>" + c.pop.toLocaleString("en-US") + "</strong></span>" +
+        "<span>12-mo demo trend: <strong>" + (c.trend >= 0 ? "+" : "") + Math.round(c.trend * 100) + "%</strong></span>";
+      panel.classList.add("open");
+      drawChart($("#big-chart"), c);
+      panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    tbody.addEventListener("click", function (e) {
+      var tr = e.target.closest("tr");
+      if (tr) openDetail(tr.getAttribute("data-id"));
+    });
+    tbody.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        var tr = e.target.closest("tr");
+        if (tr) { e.preventDefault(); openDetail(tr.getAttribute("data-id")); }
+      }
+    });
+
+    var q = $("#f-search");
+    if (q) q.addEventListener("input", function () { state.q = q.value.trim().toLowerCase(); render(); });
+    var gf = $("#f-grader");
+    if (gf) gf.addEventListener("change", function () { state.grader = gf.value; render(); });
+    if (setSel) setSel.addEventListener("change", function () { state.set = setSel.value; render(); });
+    var mg = $("#f-grade");
+    if (mg) mg.addEventListener("change", function () { state.minGrade = parseFloat(mg.value) || 0; render(); });
+
+    $all("th[data-sort] button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var k = btn.parentElement.getAttribute("data-sort");
+        if (state.sortKey === k) state.sortDir *= -1;
+        else { state.sortKey = k; state.sortDir = (k === "name" || k === "set" || k === "grader") ? 1 : -1; }
+        render();
+      });
+    });
+
+    window.addEventListener("resize", function () {
+      var open = $(".chart-panel.open");
+      if (open) {
+        var sel = $("#tracker-body tr.selected");
+        if (sel) {
+          var c = null, id = sel.getAttribute("data-id");
+          CARD_DATA.forEach(function (x) { if (x.id === id) c = x; });
+          if (c) drawChart($("#big-chart"), c);
+        }
+      }
+      $all("#tracker-body tr").forEach(function (tr) {
+        var c = null, id = tr.getAttribute("data-id");
+        CARD_DATA.forEach(function (x) { if (x.id === id) c = x; });
+        if (c) drawSpark(tr.querySelector("canvas.spark"), historyFor(c));
+      });
+    });
+
+    render();
+  }
+})();
+</script>
+</body>
+</html>
