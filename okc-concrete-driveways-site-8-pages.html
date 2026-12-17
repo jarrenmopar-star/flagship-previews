@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sooner State Concrete pours and repairs concrete driveways across the Oklahoma City metro. Free on-site estimates, honest pricing. Call (405) 555-0147.">
+  <title>Concrete Driveway Installation &amp; Repair in Oklahoma City | Sooner State Concrete</title>
+  <link rel="canonical" href="https://soonerstatedriveways.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sooner State Concrete">
+  <meta property="og:title" content="Concrete Driveway Installation &amp; Repair in Oklahoma City | Sooner State Concrete">
+  <meta property="og:description" content="New concrete driveways and driveway repair across the OKC metro. Free on-site estimates from Sooner State Concrete.">
+  <meta property="og:url" content="https://soonerstatedriveways.com/">
+  <meta property="og:image" content="https://soonerstatedriveways.com/favicon.svg">
+  <style>/* Sooner State Concrete — shared stylesheet
+   Mobile-first. Breakpoints: 640px, 960px. Zero external requests.
+   Design tokens (see BUILD-NOTES.md):
+   --brand #8f1d22 (Sooner crimson, AA on paper) · --ink #292524 ·
+   --paper #faf7f2 · --sand #e9e0d2 · --concrete #d6d3d1 · --accent #b45309 */
+
+:root {
+  --brand: #8f1d22;
+  --brand-dark: #6d1418;
+  --accent: #b45309;
+  --ink: #292524;
+  --ink-soft: #57534e;
+  --paper: #faf7f2;
+  --sand: #e9e0d2;
+  --concrete: #d6d3d1;
+  --card: #ffffff;
+  --line: #e2dccf;
+  --ok: #166534;
+  --err: #b91c1c;
+  --radius: 10px;
+  --maxw: 1120px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+  font-size: 17px;
+}
+img, svg { max-width: 100%; height: auto; }
+a { color: var(--brand); }
+a:hover { color: var(--brand-dark); }
+
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+/* ---------- Top ribbon ---------- */
+.ribbon {
+  background: var(--ink);
+  color: #f5f0e8;
+  font-size: 14px;
+  padding: 8px 0;
+}
+.ribbon .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.ribbon a { color: #f5f0e8; text-decoration: none; font-weight: 600; }
+.ribbon a:hover { text-decoration: underline; }
+
+/* ---------- Header / nav ---------- */
+header.site {
+  background: var(--paper);
+  border-bottom: 3px solid var(--brand);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.nav-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand-name { font-weight: 800; font-size: 21px; letter-spacing: .2px; line-height: 1.15; }
+.brand-name small { display: block; font-size: 12px; font-weight: 600; color: var(--ink-soft); letter-spacing: 1.5px; text-transform: uppercase; }
+nav.main ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; align-items: center; }
+nav.main a.nav-link {
+  display: block; padding: 10px 14px; text-decoration: none; color: var(--ink);
+  font-weight: 600; border-radius: 8px; font-size: 16px;
+}
+nav.main a.nav-link:hover, nav.main a.nav-link[aria-current="page"] { background: var(--sand); color: var(--brand-dark); }
+.btn {
+  display: inline-block; padding: 12px 24px; border-radius: var(--radius);
+  font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer;
+  font-size: 16px; line-height: 1.3; text-align: center;
+}
+.btn-primary { background: var(--brand); color: #fff; border-color: var(--brand); }
+.btn-primary:hover { background: var(--brand-dark); border-color: var(--brand-dark); color: #fff; }
+.btn-outline { background: transparent; color: var(--brand); border-color: var(--brand); }
+.btn-outline:hover { background: var(--brand); color: #fff; }
+.btn-light { background: #fff; color: var(--brand-dark); border-color: #fff; }
+.btn-light:hover { background: var(--sand); border-color: var(--sand); color: var(--brand-dark); }
+.nav-cta { white-space: nowrap; }
+.hamburger { display: none; background: none; border: 2px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: 20px; cursor: pointer; color: var(--ink); }
+
+/* ---------- Hero ---------- */
+.hero {
+  color: #fff;
+  background:
+    linear-gradient(180deg, rgba(28,20,16,.72) 0%, rgba(28,20,16,.55) 55%, rgba(28,20,16,.78) 100%),
+    repeating-linear-gradient(90deg, #3a3632 0 118px, #2e2a27 118px 122px),
+    linear-gradient(135deg, #44403c 0%, #292524 70%);
+  padding: 72px 0 64px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-grid { display: grid; gap: 36px; align-items: center; }
+.hero h1 { font-size: clamp(30px, 4.6vw, 52px); line-height: 1.12; margin: 0 0 16px; letter-spacing: -.5px; }
+.hero .lede { font-size: 19px; max-width: 620px; margin: 0 0 26px; color: #f3ede2; }
+.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 22px; }
+.hero-points { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; color: #efe8da; }
+.hero-points li::before { content: "✓ "; color: #fbbf24; font-weight: 800; }
+.hero-card {
+  background: var(--card); color: var(--ink); border-radius: 14px; padding: 26px;
+  box-shadow: 0 18px 44px rgba(0,0,0,.35);
+}
+.hero-card h2 { margin: 0 0 4px; font-size: 22px; }
+.hero-card p.sub { margin: 0 0 16px; color: var(--ink-soft); font-size: 15px; }
+
+/* ---------- Sections ---------- */
+section.block { padding: 60px 0; }
+section.block.alt { background: var(--sand); }
+.kicker { text-transform: uppercase; letter-spacing: 2px; font-size: 13px; font-weight: 800; color: var(--brand); margin: 0 0 8px; }
+h2.section-title { font-size: clamp(24px, 3.2vw, 36px); margin: 0 0 14px; letter-spacing: -.3px; line-height: 1.2; }
+.center { text-align: center; }
+.narrow { max-width: 760px; margin-left: auto; margin-right: auto; }
+
+/* cards */
+.cards { display: grid; gap: 22px; margin-top: 30px; }
+.cards.two { grid-template-columns: repeat(2, 1fr); }
+.cards.three { grid-template-columns: repeat(3, 1fr); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px; box-shadow: 0 2px 10px rgba(41,37,36,.06);
+}
+.card h3 { margin: 0 0 8px; font-size: 20px; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--brand); }
+.card p { margin: 0 0 12px; color: var(--ink-soft); }
+.card .icon { width: 46px; height: 46px; margin-bottom: 12px; }
+.card-link { font-weight: 700; text-decoration: none; }
+.card-link::after { content: " →"; }
+
+/* steps / process */
+.steps { display: grid; gap: 0; margin-top: 28px; counter-reset: step; }
+.step { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.step:last-child { border-bottom: 0; }
+.step-num {
+  counter-increment: step; width: 52px; height: 52px; border-radius: 50%;
+  background: var(--brand); color: #fff; display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 20px; flex-shrink: 0;
+}
+.step-num::before { content: counter(step); }
+.step h3 { margin: 2px 0 6px; font-size: 19px; }
+.step p { margin: 0; color: var(--ink-soft); }
+
+/* checklist */
+.checklist { list-style: none; margin: 16px 0; padding: 0; }
+.checklist li { padding: 8px 0 8px 34px; position: relative; }
+.checklist li::before {
+  content: "✓"; position: absolute; left: 0; top: 8px; width: 24px; height: 24px;
+  background: var(--brand); color: #fff; border-radius: 50%; font-size: 14px;
+  display: flex; align-items: center; justify-content: center; font-weight: 800;
+}
+
+/* split layout */
+.split { display: grid; gap: 36px; align-items: start; }
+.split.two { grid-template-columns: 1fr 1fr; }
+
+/* area chips */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; padding: 0; list-style: none; }
+.chips li {
+  background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+  padding: 8px 18px; font-weight: 600; font-size: 15px;
+}
+.chips a { text-decoration: none; color: var(--ink); }
+.chips a:hover { color: var(--brand); }
+
+/* CTA band */
+.cta-band { background: var(--brand); color: #fff; padding: 52px 0; text-align: center; }
+.cta-band h2 { margin: 0 0 10px; font-size: clamp(24px, 3.4vw, 38px); }
+.cta-band p { margin: 0 0 24px; color: #f7e9e4; font-size: 18px; }
+.cta-band .btn-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.phone-big { font-size: 26px; font-weight: 800; color: #fff; text-decoration: none; display: inline-block; margin-top: 18px; }
+.phone-big:hover { color: #ffe4c7; }
+
+/* ---------- Forms ---------- */
+.form-grid { display: grid; gap: 18px; }
+.form-grid.two-col { grid-template-columns: 1fr 1fr; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 700; font-size: 15px; }
+.field label .req { color: var(--brand); }
+.field input, .field select, .field textarea {
+  font: inherit; padding: 12px 14px; border: 2px solid var(--line); border-radius: 8px;
+  background: #fff; color: var(--ink); width: 100%;
+}
+.field textarea { min-height: 120px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(143,29,34,.15);
+}
+.field input.invalid, .field select.invalid, .field textarea.invalid { border-color: var(--err); }
+.field-error { color: var(--err); font-size: 14px; font-weight: 600; margin: 0; min-height: 20px; }
+.radio-row { display: flex; gap: 18px; flex-wrap: wrap; }
+.radio-row label { font-weight: 600; display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.radio-row input { width: 18px; height: 18px; accent-color: var(--brand); }
+.form-note { font-size: 14px; color: var(--ink-soft); }
+.form-success {
+  display: none; background: #ecfdf5; border: 2px solid var(--ok); color: #14532d;
+  border-radius: var(--radius); padding: 22px; margin-top: 18px;
+}
+.form-success.show { display: block; }
+.form-success h3 { margin: 0 0 8px; color: #14532d; }
+.form-success p { margin: 0 0 8px; }
+.demo-tag {
+  display: inline-block; background: var(--accent); color: #fff; font-size: 12px; font-weight: 800;
+  letter-spacing: 1px; text-transform: uppercase; border-radius: 999px; padding: 3px 12px; margin-bottom: 10px;
+}
+
+/* FAQ */
+.faq { margin-top: 26px; border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); padding: 6px 0; }
+.faq summary { cursor: pointer; font-weight: 700; font-size: 17px; padding: 12px 4px; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before { content: "+ "; color: var(--brand); font-weight: 800; }
+.faq details[open] summary::before { content: "– "; }
+.faq details p { margin: 0 0 16px; padding: 0 4px; color: var(--ink-soft); }
+
+/* ---------- Footer ---------- */
+footer.site { background: var(--ink); color: #e8e0d3; padding: 48px 0 0; margin-top: 0; }
+.footer-grid { display: grid; gap: 32px; grid-template-columns: 1.4fr 1fr 1fr 1fr; padding-bottom: 36px; }
+footer.site h3 { color: #fff; font-size: 16px; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 14px; }
+footer.site ul { list-style: none; margin: 0; padding: 0; }
+footer.site li { margin-bottom: 8px; font-size: 15px; }
+footer.site a { color: #e8e0d3; text-decoration: none; }
+footer.site a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom { border-top: 1px solid #44403c; padding: 18px 0; font-size: 14px; color: #b8ae9d; }
+.footer-bottom .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* table */
+table.spec { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 16px; }
+table.spec th, table.spec td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+table.spec th { background: var(--sand); }
+table.spec tr:last-child td { border-bottom: 0; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .cards.three { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .split.two { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  nav.main { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--paper); border-bottom: 3px solid var(--brand); box-shadow: 0 12px 24px rgba(0,0,0,.12); }
+  nav.main.open { display: block; }
+  nav.main ul { flex-direction: column; align-items: stretch; padding: 10px 20px 20px; }
+  nav.main a.nav-link { padding: 12px 8px; }
+  .nav-cta { display: none; }
+  .hamburger { display: block; }
+  .cards.two, .cards.three { grid-template-columns: 1fr; }
+  .form-grid.two-col { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  section.block { padding: 44px 0; }
+  .hero { padding: 52px 0 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Sooner State Concrete",
+    "description": "Concrete driveway installation, repair, and resurfacing serving Oklahoma City and the surrounding metro.",
+    "url": "https://soonerstatedriveways.com/",
+    "telephone": "+1-405-555-0147",
+    "email": "hello@soonerstatedriveways.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2410 N Lincoln Blvd, Suite 140",
+      "addressLocality": "Oklahoma City",
+      "addressRegion": "OK",
+      "postalCode": "73105",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 35.52, "longitude": -97.51 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+    ],
+    "areaServed": [
+      { "@type": "City", "name": "Oklahoma City, OK" },
+      { "@type": "City", "name": "Edmond, OK" },
+      { "@type": "City", "name": "Norman, OK" },
+      { "@type": "City", "name": "Moore, OK" },
+      { "@type": "City", "name": "Yukon, OK" },
+      { "@type": "City", "name": "Midwest City, OK" }
+    ]
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book a concrete driveway installation with Sooner State Concrete in Oklahoma City, OK?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Just give us a call or use our online form and we\u2019ll schedule a convenient time for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is pricing transparent with Sooner State Concrete?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we provide a detailed estimate before any work begins and explain all the components that influence the final cost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What areas does Sooner State Concrete serve in Oklahoma City, OK?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We cover the entire Oklahoma City, OK region and surrounding neighborhoods, so you can trust us to be nearby."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can I expect a response after contacting Sooner State Concrete?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our team usually replies within a few hours, but response times can vary depending on the volume of inquiries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer free estimates for concrete driveway projects?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer a complimentary estimate so you know exactly what to expect, and the cost of the estimate is free."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://soonerstatedriveways.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Concrete Driveway Installation & Repair in Oklahoma City",
+      "item": "https://soonerstatedriveways.com/index.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="ribbon">
+  <div class="wrap">
+    <span>Serving the Oklahoma City metro · Mon–Fri 8am–6pm · Sat 9am–2pm</span>
+    <a href="tel:+14055550147">(405) 555-0147</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="Sooner State Concrete — home">
+      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="12" fill="#8f1d22"/><path d="M2 26 H62 M2 40 H62 M26 14 V50 M40 14 V50" stroke="#6d1418" stroke-width="2.5" opacity="0.55"/><text x="32" y="44" font-family="system-ui, sans-serif" font-size="30" font-weight="800" fill="#faf7f2" text-anchor="middle">S</text></svg>
+      <span class="brand-name">Sooner State Concrete<small>Oklahoma City, OK</small></span>
+    </a>
+    <nav class="main" aria-label="Primary">
+      <ul>
+        <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="areas.html">Areas</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="quote.html">Free Quote</a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid" style="grid-template-columns: 1.2fr 1fr;">
+      <div>
+        <h1>Concrete Driveways Built for Oklahoma Weather</h1>
+        <p class="lede">Red-clay soil, triple-digit summers, and freeze-thaw winters are hard on driveways. We pour and repair concrete driveways across the OKC metro with the base prep and joint work Oklahoma ground demands.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-light" href="quote.html">Get My Free Estimate</a>
+          <a class="btn btn-outline" style="color:#fff;border-color:#fff;" href="tel:+14055550147">Call (405) 555-0147</a>
+        </div>
+        <ul class="hero-points">
+          <li>Free on-site estimates</li>
+          <li>Written quotes, no pressure</li>
+          <li>Local OKC crew</li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <h2>Quick Quote Request</h2>
+        <p class="sub">Tell us what you need — we usually reply the same business day.</p>
+        <form class="quote-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="q-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="q-name" name="name" required autocomplete="name">
+              <p class="field-error" id="q-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="q-phone" name="phone" required data-kind="phone" autocomplete="tel">
+              <p class="field-error" id="q-phone-err"></p>
+            </div>
+            <div class="field">
+              <label for="q-service">What do you need? <span class="req" aria-hidden="true">*</span></label>
+              <select id="q-service" name="service" required>
+                <option value="">Choose one…</option>
+                <option>New driveway installation</option>
+                <option>Driveway repair &amp; resurfacing</option>
+                <option>Driveway extension / addition</option>
+                <option>Concrete sealing</option>
+                <option>Not sure yet — help me decide</option>
+              </select>
+              <p class="field-error" id="q-service-err"></p>
+            </div>
+            <div class="field">
+              <label for="q-msg">A few details about the project</label>
+              <textarea id="q-msg" name="details" rows="3"></textarea>
+              <p class="field-error" id="q-msg-err"></p>
+            </div>
+            <div class="field">
+              <button type="submit" class="btn btn-primary" style="width:100%;">Request My Free Estimate</button>
+              <p class="form-note">No spam, no robocalls — just a real person getting back to you about your driveway.</p>
+            </div>
+          </div>
+        </form>
+        <div class="form-success" role="status">
+          <span class="demo-tag">Demo mode</span>
+          <h3>Thanks — request received.</h3>
+          <p>This form is in demo mode until the site owner connects an email address (see the comment at the top of <code>script.js</code>). Nothing was sent.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="block">
+    <div class="wrap">
+      <p class="kicker">What we do</p>
+      <h2 class="section-title">Driveways are all we focus on — and it shows</h2>
+      <p class="narrow" style="color:var(--ink-soft);">We don't do foundations, commercial slabs, or parking lots. Just residential concrete driveways in the Oklahoma City area: new pours, repairs, and the maintenance that keeps them looking sharp.</p>
+      <div class="cards three">
+        <article class="card">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="14" width="40" height="24" rx="3" fill="#d6d3d1" stroke="#8f1d22" stroke-width="2.5"/><path d="M4 22 H44 M4 30 H44 M18 14 V38 M32 14 V38" stroke="#8f1d22" stroke-width="1.6"/></svg>
+          <h3><a href="services/new-driveway-installation.html">New Driveway Installation</a></h3>
+          <p>Full tear-out and replacement or brand-new pours — 4-inch residential slabs on compacted base, with rebar where it counts.</p>
+          <a class="card-link" href="services/new-driveway-installation.html">How we pour</a>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 36 L20 24 L14 18 L26 6 L40 20 L34 26 L28 20 Z" fill="#d6d3d1" stroke="#8f1d22" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 40 H40" stroke="#8f1d22" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <h3><a href="services/driveway-repair-resurfacing.html">Driveway Repair &amp; Resurfacing</a></h3>
+          <p>Crack repair, spalling and scaling fixes, and full resurfacing that gives a tired slab a fresh, even face.</p>
+          <a class="card-link" href="services/driveway-repair-resurfacing.html">Repair options</a>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="4" fill="none" stroke="#8f1d22" stroke-width="2.5"/><path d="M6 20 Q24 14 42 20" fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><path d="M12 30 H36" stroke="#8f1d22" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3><a href="services.html">Extensions, Aprons &amp; Sealing</a></h3>
+          <p>Widen for a third car, add an RV pad, fix the apron where the driveway meets the street, or seal it all against Oklahoma weather.</p>
+          <a class="card-link" href="services.html">All services</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY / OKLAHOMA-SPECIFIC -->
+  <section class="block alt">
+    <div class="wrap">
+      <p class="kicker">Why it matters here</p>
+      <h2 class="section-title">Oklahoma ground eats cheap driveways</h2>
+      <div class="split two">
+        <div>
+          <p>Most of the metro sits on expansive red clay. It swells when it rains and shrinks in a dry August, and a slab poured on loose fill will crack, heave, and settle within a few seasons. That is why so many OKC driveways look twenty years old at age six.</p>
+          <p>We build for the soil we actually have: excavate to stable ground, compact a proper aggregate base, set control joints where concrete wants to crack anyway, and use an air-entrained mix that stands up to freeze-thaw winters. It costs a little more up front than a thin pour on dirt. It costs a lot less than doing the job twice.</p>
+          <a class="btn btn-outline" href="about.html">How we work</a>
+        </div>
+        <div>
+          <ul class="checklist">
+            <li><strong>4-inch minimum slabs</strong> for residential driveways; thicker where trucks or RVs park</li>
+            <li><strong>Compacted aggregate base</strong> over excavated, stable soil — not loose fill</li>
+            <li><strong>Control joints</strong> cut to guide cracking along straight, planned lines</li>
+            <li><strong>Air-entrained concrete</strong> rated for Oklahoma freeze-thaw cycles</li>
+            <li><strong>Proper curing</strong> — we don't rush the part that makes concrete strong</li>
+            <li><strong>Written quote before work starts</strong> — the number we give is the number you pay</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="block">
+    <div class="wrap">
+      <p class="kicker">Simple process</p>
+      <h2 class="section-title">From first call to first drive-on in four steps</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <div><h3>Free on-site estimate</h3><p>We come out, measure, look at drainage and soil conditions, and talk through repair vs. replace honestly. The quote is written and free.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <div><h3>Schedule your pour</h3><p>Most residential jobs are scheduled within one to two weeks. We confirm the date, the mix, and exactly what we'll do — in writing.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <div><h3>Prep, form, and pour</h3><p>Excavation, compacted base, forms, steel, and the pour itself — usually a single day for a standard driveway. We keep the site tidy and the street clear.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <div><h3>Cure and drive</h3><p>Walk on it in a day or two; drive on it after about seven days of curing. We cut control joints, clean up, and walk the finished work with you.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS TEASER -->
+  <section class="block alt">
+    <div class="wrap center">
+      <p class="kicker">Where we work</p>
+      <h2 class="section-title">Proudly serving the OKC metro</h2>
+      <p class="narrow" style="color:var(--ink-soft);">From Edmond to Norman, Yukon to Midwest City — if you're inside the metro, we're close by.</p>
+      <ul class="chips" style="justify-content:center;">
+        <li>Oklahoma City</li><li>Edmond</li><li>Norman</li><li>Moore</li>
+        <li>Yukon</li><li>Mustang</li><li>Midwest City</li><li>Del City</li>
+      </ul>
+      <p style="margin-top:24px;"><a class="btn btn-outline" href="areas.html">See all service areas</a></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block">
+    <div class="wrap narrow">
+      <p class="kicker">Common questions</p>
+      <h2 class="section-title">Driveway questions, answered straight</h2>
+      <div class="faq">
+        <details>
+          <summary>How much does a new concrete driveway cost in Oklahoma City?</summary>
+          <p>Most residential replacements we quote in the metro land between $5,000 and $12,000, depending on size, tear-out of the old slab, access for equipment, and thickness. Smaller repairs and resurfacing run far less. Every job is different, which is why our on-site estimates are free — we'd rather measure your driveway than guess at it.</p>
+        </details>
+        <details>
+          <summary>How long before I can drive on a new driveway?</summary>
+          <p>Plan on staying off it with vehicles for about seven days while the concrete cures to strength. Foot traffic is usually fine after 24–48 hours. We'll give you the exact timeline for your pour based on the weather that week.</p>
+        </details>
+        <details>
+          <summary>Should I repair my driveway or replace it?</summary>
+          <p>If the slab is structurally sound with surface wear, isolated cracks, or spalling, repair or resurfacing can buy you many more years for a fraction of replacement cost. If it's heaving, sinking in sections, or cracked through in a spiderweb pattern, replacement is usually the honest answer. We'll tell you which one yours is — even if the answer is the cheaper option.</p>
+        </details>
+        <details>
+          <summary>Do you handle permits and HOA approvals?</summary>
+          <p>We'll flag when a permit or HOA approval is likely needed — driveway aprons touching the street and some neighborhoods require them — and we'll supply the measurements and drawings your HOA or the city asks for. Filing itself is quick, and we guide you through it.</p>
+        </details>
+        <details>
+          <summary>What time of year is best for pouring concrete in Oklahoma?</summary>
+          <p>Spring and fall are ideal, but we pour year-round. Summer pours get early-morning starts and curing measures for the heat; winter pours use mixes and blankets rated for cold snaps. Oklahoma weather keeps us flexible.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Ready for a driveway that holds up?</h2>
+      <p>Free on-site estimates anywhere in the OKC metro. No pressure, no obligation.</p>
+      <div class="btn-row">
+        <a class="btn btn-light" href="quote.html">Get My Free Estimate</a>
+        <a class="btn btn-outline" style="color:#fff;border-color:#fff;" href="services.html">Browse Services</a>
+      </div>
+      <a class="phone-big" href="tel:+14055550147">(405) 555-0147</a>
+    </div>
+  </div>
+<!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I book a concrete driveway installation with Sooner State Concrete in Oklahoma City, OK?</summary>
+      <p>Just give us a call or use our online form and we’ll schedule a convenient time for you.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Is pricing transparent with Sooner State Concrete?</summary>
+      <p>Yes, we provide a detailed estimate before any work begins and explain all the components that influence the final cost.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>What areas does Sooner State Concrete serve in Oklahoma City, OK?</summary>
+      <p>We cover the entire Oklahoma City, OK region and surrounding neighborhoods, so you can trust us to be nearby.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly can I expect a response after contacting Sooner State Concrete?</summary>
+      <p>Our team usually replies within a few hours, but response times can vary depending on the volume of inquiries.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Do you offer free estimates for concrete driveway projects?</summary>
+      <p>Yes, we offer a complimentary estimate so you know exactly what to expect, and the cost of the estimate is free.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Sooner State Concrete again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Oklahoma City, OK</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Sooner State Concrete.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Oklahoma City, OK</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Sooner State Concrete.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Oklahoma City, OK</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>Sooner State Concrete</h3>
+      <p style="font-size:15px;">Residential concrete driveways — new installation, repair, and resurfacing — built for Oklahoma soil and weather.</p>
+      <p style="font-size:15px;"><a href="tel:+14055550147">(405) 555-0147</a><br><a href="mailto:hello@soonerstatedriveways.com">hello@soonerstatedriveways.com</a></p>
+    </div>
+    <div>
+      <h3>Services</h3>
+      <ul>
+        <li><a href="services/new-driveway-installation.html">New Driveway Installation</a></li>
+        <li><a href="services/driveway-repair-resurfacing.html">Repair &amp; Resurfacing</a></li>
+        <li><a href="services.html">Extensions &amp; Aprons</a></li>
+        <li><a href="services.html">Concrete Sealing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Areas</h3>
+      <ul>
+        <li><a href="areas.html">Oklahoma City</a></li>
+        <li><a href="areas.html">Edmond &amp; Norman</a></li>
+        <li><a href="areas.html">Moore &amp; Yukon</a></li>
+        <li><a href="areas.html">All service areas</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit Us</h3>
+      <ul>
+        <li>2410 N Lincoln Blvd, Suite 140<br>Oklahoma City, OK 73105</li>
+        <li>Mon–Fri: 8am–6pm<br>Sat: 9am–2pm</li>
+        <li><a href="quote.html">Request a quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Sooner State Concrete · Oklahoma City, OK</span>
+      <span><a href="quote.html">Free estimates</a> · <a href="sitemap.xml">Sitemap</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>/* Sooner State Concrete — site scripts (vanilla JS, zero dependencies) */
+
+/* ============================================================
+   BUYER SWAP #1 — CONNECT THE QUOTE FORM (takes about 2 minutes)
+   1. Go to https://formsubmit.co and enter the email address where
+      you want quote requests delivered, then click the activation
+      link FormSubmit sends you (one-time setup, free, no account).
+   2. Replace the value below with your own FormSubmit AJAX address:
+         var FORM_ENDPOINT = "https://formsubmit.co/ajax/YOUR-EMAIL-HERE";
+      (use YOUR real address — the value below is a demo stand-in.)
+   3. Re-upload the site. Every quote form (homepage + quote page)
+      will then email you each submission automatically.
+   While the value below is still the demo stand-in, forms show a
+   styled "demo mode" confirmation instead of sending anything.
+   ============================================================ */
+var FORM_ENDPOINT = "YOUR-EMAIL-HERE";
+
+(function () {
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var burger = document.querySelector(".hamburger");
+  var nav = document.querySelector("nav.main");
+  if (burger && nav) {
+    burger.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  /* ---------- Footer year ---------- */
+  document.querySelectorAll("[data-year]").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+
+  /* ---------- Quote forms (homepage compact + quote page full) ---------- */
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function setError(field, message) {
+    var input = field.querySelector("input, select, textarea");
+    var err = field.querySelector(".field-error");
+    if (input) input.classList.toggle("invalid", !!message);
+    if (err) {
+      err.textContent = message || "";
+      if (input && message) input.setAttribute("aria-describedby", err.id || "");
+    }
+  }
+
+  function fieldValue(input) {
+    return (input.value || "").trim();
+  }
+
+  function validateField(field) {
+    var input = field.querySelector("input, select, textarea");
+    if (!input) return true;
+    var val = fieldValue(input);
+    var label = field.querySelector("label");
+    var name = label ? label.textContent.replace(/\s*\*\s*$/, "").trim() : "This field";
+
+    if (input.hasAttribute("required") && !val) {
+      setError(field, name + " is required.");
+      return false;
+    }
+    if (!val) { setError(field, ""); return true; }
+
+    var kind = input.getAttribute("data-kind");
+    if (kind === "email" && !EMAIL_RE.test(val)) {
+      setError(field, "Enter a valid email address.");
+      return false;
+    }
+    if (kind === "phone") {
+      var digits = val.replace(/\D/g, "");
+      if (digits.length < 10) {
+        setError(field, "Enter a 10-digit phone number.");
+        return false;
+      }
+    }
+    setError(field, "");
+    return true;
+  }
+
+  function showSuccess(form, name, demoMode) {
+    var box = form.parentElement.querySelector(".form-success");
+    if (!box) return;
+    var headline = box.querySelector("h3");
+    var tag = box.querySelector(".demo-tag");
+    if (demoMode) {
+      if (tag) tag.style.display = "inline-block";
+      if (headline) headline.textContent = "Thanks, " + name + " — request received (demo mode).";
+    } else {
+      if (tag) tag.style.display = "none";
+      if (headline) headline.textContent = "Thanks, " + name + " — your request is on its way.";
+    }
+    box.classList.add("show");
+    box.scrollIntoView({ behavior: "smooth", block: "center" });
+    form.reset();
+  }
+
+  document.querySelectorAll("form.quote-form").forEach(function (form) {
+    // live re-validation as the visitor fixes fields
+    form.querySelectorAll(".field").forEach(function (field) {
+      var input = field.querySelector("input, select, textarea");
+      if (input) {
+        input.addEventListener("input", function () { validateField(field); });
+        input.addEventListener("blur", function () { validateField(field); });
+      }
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var fields = Array.prototype.slice.call(form.querySelectorAll(".field"));
+      var ok = true;
+      fields.forEach(function (f) { if (!validateField(f)) ok = false; });
+      if (!ok) {
+        var firstBad = form.querySelector(".invalid");
+        if (firstBad) firstBad.focus();
+        return;
+      }
+
+      var data = {};
+      form.querySelectorAll("input, select, textarea").forEach(function (el) {
+        if (el.name && el.type !== "radio") data[el.name] = fieldValue(el);
+      });
+      var picked = form.querySelector('input[type="radio"]:checked');
+      if (picked) data[picked.name] = picked.value;
+
+      var nameInput = form.querySelector('[name="name"]');
+      var firstName = nameInput ? fieldValue(nameInput).split(" ")[0] : "there";
+      var demoMode = !FORM_ENDPOINT || FORM_ENDPOINT === "YOUR-EMAIL-HERE" ||
+                     FORM_ENDPOINT.indexOf("formsubmit.co") === -1;
+
+      if (demoMode) {
+        // Demo mode: nothing leaves the browser. The buyer connects a
+        // real endpoint by editing FORM_ENDPOINT at the top of this file.
+        if (window.console) console.log("Demo quote submission:", data);
+        showSuccess(form, firstName, true);
+        return;
+      }
+
+      var btn = form.querySelector('button[type="submit"]');
+      var original = btn ? btn.textContent : "";
+      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+
+      fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(data)
+      }).then(function (res) {
+        if (!res.ok) throw new Error("send failed");
+        showSuccess(form, firstName, false);
+      }).catch(function () {
+        var box = form.parentElement.querySelector(".form-success");
+        if (box) {
+          box.classList.add("show");
+          var h = box.querySelector("h3");
+          if (h) h.textContent = "Something went wrong sending that.";
+          var p = box.querySelector("p");
+          if (p) p.textContent = "Please call us directly at (405) 555-0147 and we will take your details over the phone.";
+        }
+      }).finally(function () {
+        if (btn) { btn.disabled = false; btn.textContent = original; }
+      });
+    });
+  });
+})();
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+14055550147">Call (405) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Phoenix Social Security disability lawyer helping with SSDI applications and denied-claim appeals. Free case review. Call (602) 555-0168 today.">
+  <title>Social Security Disability Lawyer in Phoenix, AZ | Desert Rose Disability Law</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://desertrosedisabilitylaw.com/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Desert Rose Disability Law">
+  <meta property="og:title" content="Social Security Disability Lawyer in Phoenix, AZ | Desert Rose Disability Law">
+  <meta property="og:description" content="Phoenix Social Security disability lawyer helping with SSDI applications and denied-claim appeals. Free case review. Call (602) 555-0168 today.">
+  <meta property="og:url" content="https://desertrosedisabilitylaw.com/index.html">
+  <style>/* ==========================================================================
+   Desert Rose Disability Law — shared stylesheet
+   Palette: desert rose #a53d5b · warm slate #2f3a44 · cream #faf6f0 · gold #e8a33d
+   Contrast notes (WCAG AA): body text #2f3a44 on #faf6f0 ≈ 10.6:1 (AAA).
+   Brand desert rose #a53d5b on cream ≈ 7.6:1, so it is used for headings and
+   decorative shapes. All small text and button surfaces use the darkened
+   desert rose #7d2a44 (≈ 10.5:1 on cream).
+   No external requests: system font stack, inline SVG only.
+   ========================================================================== */
+
+:root {
+  --brand: #a53d5b;
+  --brand-btn: #7d2a44;
+  --brand-deep: #5e1e31;
+  --slate: #2f3a44;
+  --slate-deep: #222b33;
+  --ink: #232a31;
+  --cream: #faf6f0;
+  --cream-deep: #f3ebdd;
+  --line: #e5d8c4;
+  --gold: #e8a33d;
+  --success: #1e7a46;
+  --error: #b3261e;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(47, 58, 68, 0.10);
+  --shadow-sm: 0 4px 14px rgba(47, 58, 68, 0.08);
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-display: Georgia, "Times New Roman", "Noto Serif", serif;
+  --max-w: 1140px;
+}
+
+/* Reset & base ---------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--slate);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--slate-deep);
+  line-height: 1.2;
+  margin: 0 0 0.6em;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
+h3 { font-size: 1.3rem; }
+
+p { margin: 0 0 1em; }
+
+a { color: var(--brand-btn); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--brand-deep); }
+
+.container { width: min(var(--max-w), 92%); margin-inline: auto; }
+
+.section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.section-alt { background: var(--cream-deep); }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-btn);
+  margin-bottom: 0.7rem;
+}
+
+.section-head { max-width: 720px; margin-bottom: 2.5rem; }
+.section-head.center { margin-inline: auto; text-align: center; }
+.section-head p.lead { font-size: 1.15rem; color: #4a5560; }
+
+.lead { font-size: 1.18rem; }
+
+/* Skip link -------------------------------------------------------------- */
+.skip-link {
+  position: absolute; left: -9999px; top: 0;
+  background: var(--slate-deep); color: var(--cream);
+  padding: 0.7rem 1.2rem; z-index: 200; border-radius: 0 0 8px 0;
+}
+.skip-link:focus { left: 0; }
+
+/* Header ------------------------------------------------------------------ */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(250, 245, 236, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex; align-items: center; gap: 1.5rem;
+  padding: 0.8rem 0;
+}
+
+.logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+.logo svg { width: 40px; height: 40px; flex: none; }
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 1.35rem; font-weight: 700; color: var(--slate-deep);
+  line-height: 1.05; white-space: nowrap;
+}
+.logo-text small {
+  display: block; font-family: var(--font-body);
+  font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--brand-btn);
+}
+
+.main-nav { display: flex; align-items: center; gap: 0.25rem; margin-left: auto; }
+.main-nav a {
+  color: var(--slate); text-decoration: none; font-weight: 600; font-size: 0.98rem;
+  padding: 0.55rem 0.8rem; border-radius: 8px; white-space: nowrap;
+}
+.main-nav a:hover { background: var(--cream-deep); color: var(--brand-deep); }
+.main-nav a[aria-current="page"] { color: var(--brand-btn); background: #f6e6dd; }
+.nav-quote {
+  background: var(--brand-btn); color: var(--cream) !important;
+  border-radius: 999px; padding: 0.6rem 1.15rem !important;
+}
+.nav-quote:hover { background: var(--brand-deep) !important; color: #fff !important; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+  font-weight: 700; font-size: 1rem; line-height: 1;
+  padding: 0.95rem 1.6rem; border-radius: 999px;
+  border: 2px solid transparent; cursor: pointer; text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn-primary {
+  background: var(--brand-btn); color: var(--cream);
+  box-shadow: 0 6px 18px rgba(107, 31, 42, 0.35);
+}
+.btn-primary:hover { background: var(--brand-deep); color: #fff; transform: translateY(-2px); }
+.btn-outline {
+  background: transparent; color: var(--cream); border-color: rgba(250,245,236,0.75);
+}
+.btn-outline:hover { background: rgba(250,245,236,0.14); color: #fff; }
+.btn-outline-dark { color: var(--brand-btn); border-color: var(--brand-btn); background: transparent; }
+.btn-outline-dark:hover { background: var(--brand-btn); color: var(--cream); }
+.btn-phone {
+  background: var(--slate); color: var(--cream);
+  padding: 0.75rem 1.25rem; font-size: 0.95rem; white-space: nowrap;
+}
+.btn-phone:hover { background: var(--slate-deep); color: #fff; }
+.btn-lg { padding: 1.1rem 2.1rem; font-size: 1.1rem; }
+
+.nav-toggle {
+  display: none; margin-left: auto;
+  background: none; border: 2px solid var(--line); border-radius: 10px;
+  padding: 0.55rem 0.65rem; cursor: pointer; color: var(--slate);
+}
+.nav-toggle svg { width: 24px; height: 24px; }
+
+/* Hero -------------------------------------------------------------------- */
+.hero {
+  position: relative; overflow: hidden;
+  color: var(--cream);
+  background:
+    radial-gradient(1100px 480px at 82% -8%, rgba(232, 163, 61, 0.55), transparent 60%),
+    linear-gradient(160deg, #9c3b49 0%, var(--brand) 34%, #4a1620 68%, var(--slate-deep) 118%);
+}
+.hero-inner {
+  position: relative; z-index: 2;
+  padding: clamp(3.5rem, 9vw, 6.5rem) 0 clamp(3rem, 7vw, 5rem);
+  max-width: 760px;
+}
+.hero h1 { color: #fff; margin-bottom: 0.5rem; text-wrap: balance; }
+.hero .tagline {
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.18em;
+  text-transform: uppercase; color: #f6d8dd; margin-bottom: 1rem;
+}
+.hero .hero-sub { font-size: 1.2rem; color: #f7e8ec; max-width: 620px; margin-bottom: 1.8rem; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 2.2rem; }
+
+.hero-badges { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 0; padding: 0; }
+.hero-badges li {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: rgba(34, 43, 51, 0.45);
+  border: 1px solid rgba(250, 245, 236, 0.35);
+  color: #fff; font-size: 0.88rem; font-weight: 600;
+  padding: 0.5rem 0.95rem; border-radius: 999px;
+}
+.hero-badges svg { width: 16px; height: 16px; color: var(--gold); }
+
+.hero-art { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hero-art svg { width: 100%; height: 100%; }
+
+/* Trust strip ------------------------------------------------------------- */
+.trust-strip { background: var(--slate-deep); color: var(--cream); }
+.trust-strip .container {
+  display: flex; flex-wrap: wrap; gap: 1rem 2.5rem;
+  align-items: center; justify-content: center;
+  padding-top: 1.1rem; padding-bottom: 1.1rem;
+}
+.trust-item { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; font-size: 0.98rem; }
+.trust-item svg { width: 20px; height: 20px; color: var(--gold); flex: none; }
+.trust-item a { color: var(--cream); }
+
+/* Cards ------------------------------------------------------------------- */
+.grid { display: grid; gap: 1.4rem; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.card {
+  background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 1.8rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.card h3 { margin-bottom: 0.5rem; }
+.card h3 a { color: var(--slate-deep); text-decoration: none; }
+.card h3 a:hover { color: var(--brand-btn); }
+.card p { color: #4a5560; margin-bottom: 1rem; }
+.card .card-link { font-weight: 700; }
+
+.icon-tile {
+  width: 56px; height: 56px; border-radius: 16px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: linear-gradient(140deg, var(--brand), var(--brand-deep));
+  color: #fff; margin-bottom: 1.1rem;
+  box-shadow: 0 6px 16px rgba(138, 48, 64, 0.35);
+}
+.icon-tile svg { width: 28px; height: 28px; }
+
+/* Testimonials ------------------------------------------------------------- */
+.testimonial { display: flex; flex-direction: column; }
+.stars { display: flex; gap: 0.15rem; margin-bottom: 0.9rem; color: var(--gold); }
+.stars svg { width: 18px; height: 18px; }
+.testimonial blockquote { margin: 0 0 1.2rem; font-size: 1.05rem; color: var(--slate); flex: 1; }
+.testimonial footer { display: flex; align-items: center; gap: 0.8rem; }
+.avatar {
+  width: 46px; height: 46px; border-radius: 50%; flex: none;
+  background: linear-gradient(140deg, var(--slate), var(--brand-btn));
+  color: var(--cream); display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 1.05rem;
+}
+.testimonial .who strong { display: block; color: var(--slate-deep); }
+.testimonial .who span { font-size: 0.9rem; color: #6b7683; }
+
+/* FAQ ---------------------------------------------------------------------- */
+.faq-list { max-width: 800px; margin: 0 auto; display: grid; gap: 0.8rem; }
+.faq-item {
+  background: #fff; border: 1px solid var(--line);
+  border-radius: 12px; overflow: hidden;
+}
+.faq-item summary {
+  list-style: none; cursor: pointer;
+  padding: 1.15rem 1.4rem; font-weight: 700; color: var(--slate-deep);
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary .faq-icon { flex: none; width: 22px; height: 22px; color: var(--brand-btn); transition: transform 0.2s ease; }
+.faq-item[open] summary .faq-icon { transform: rotate(45deg); }
+.faq-item .faq-answer { padding: 0 1.4rem 1.3rem; color: #4a5560; }
+
+/* Areas --------------------------------------------------------------------- */
+.area-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.area-chip {
+  display: flex; align-items: center; gap: 0.7rem;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  padding: 1rem 1.1rem; text-decoration: none; color: var(--slate-deep);
+  font-weight: 700; box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.area-chip:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: var(--brand-deep); }
+.area-chip svg { width: 22px; height: 22px; color: var(--brand-btn); flex: none; }
+.area-card p { color: #4a5560; }
+.area-card h3 { display: flex; align-items: center; gap: 0.6rem; }
+.area-card h3 svg { width: 24px; height: 24px; color: var(--brand-btn); }
+
+/* Steps / process ------------------------------------------------------------ */
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.step {
+  position: relative; background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 1.6rem 1.4rem 1.4rem; box-shadow: var(--shadow-sm);
+}
+.step::before {
+  counter-increment: step; content: counter(step);
+  position: absolute; top: -18px; left: 1.2rem;
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--brand-btn); color: var(--cream);
+  font-weight: 800; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 12px rgba(107, 31, 42, 0.4);
+}
+.step h3 { font-size: 1.12rem; margin-top: 0.4rem; }
+.step p { color: #4a5560; font-size: 0.98rem; margin: 0; }
+
+/* Checklist ------------------------------------------------------------------ */
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.checklist li { display: flex; gap: 0.75rem; align-items: flex-start; }
+.checklist svg { width: 22px; height: 22px; flex: none; color: var(--brand-btn); margin-top: 0.2rem; }
+
+/* Two-column split ------------------------------------------------------------ */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.split .media-card {
+  background: linear-gradient(150deg, var(--slate), var(--brand-deep));
+  border-radius: var(--radius); padding: 2.5rem; color: var(--cream);
+  box-shadow: var(--shadow); position: relative; overflow: hidden;
+}
+.split .media-card h3 { color: #fff; }
+.split .media-card p { color: #f0e2da; }
+.media-card .big-stat { font-family: var(--font-display); font-size: 3rem; color: var(--gold); font-weight: 700; line-height: 1; }
+
+/* CTA band --------------------------------------------------------------------- */
+.cta-band {
+  position: relative; overflow: hidden;
+  background: linear-gradient(140deg, var(--brand-deep), var(--brand) 55%, #9c3b49);
+  color: var(--cream); text-align: center;
+}
+.cta-band .container { position: relative; z-index: 2; padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.cta-band h2 { color: #fff; margin-bottom: 0.5rem; }
+.cta-band p { color: #f7e8ec; font-size: 1.15rem; max-width: 640px; margin: 0 auto 1.8rem; }
+.cta-band .hero-ctas { justify-content: center; margin-bottom: 0; }
+.cta-band .deco { position: absolute; inset: 0; z-index: 1; opacity: 0.25; }
+.cta-band .deco svg { width: 100%; height: 100%; }
+
+/* Forms ------------------------------------------------------------------------ */
+.form-section { background: var(--slate-deep); color: var(--cream); }
+.form-section h2 { color: #fff; }
+.form-section .section-head p { color: #cfd6dd; }
+.form-wrap {
+  background: var(--cream); border-radius: 18px; padding: clamp(1.5rem, 4vw, 2.8rem);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  color: var(--slate);
+}
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.field { display: flex; flex-direction: column; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 700; font-size: 0.92rem; margin-bottom: 0.4rem; color: var(--slate-deep); }
+.field label .req { color: var(--brand-btn); }
+.field input, .field select, .field textarea {
+  font: inherit; color: var(--ink);
+  border: 2px solid var(--line); border-radius: 10px;
+  padding: 0.8rem 1rem; background: #fff; width: 100%;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.field textarea { min-height: 120px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--brand-btn);
+  box-shadow: 0 0 0 3px rgba(138, 48, 64, 0.18);
+}
+.field input[aria-invalid="true"], .field select[aria-invalid="true"] { border-color: var(--error); }
+.field-error {
+  display: none; font-size: 0.86rem; color: var(--error);
+  font-weight: 600; margin-top: 0.35rem;
+}
+.field-error.visible { display: block; }
+.form-note { font-size: 0.9rem; color: #6b7683; margin-top: 1rem; }
+.form-note a { color: var(--brand-btn); }
+
+.form-success {
+  display: none; text-align: center; padding: 2.5rem 1.5rem;
+}
+.form-success.visible { display: block; }
+.form-success .success-icon {
+  width: 76px; height: 76px; margin: 0 auto 1.2rem; border-radius: 50%;
+  background: linear-gradient(140deg, var(--brand), var(--brand-deep));
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  box-shadow: 0 10px 26px rgba(138, 48, 64, 0.4);
+}
+.form-success .success-icon svg { width: 38px; height: 38px; }
+.form-success h3 { font-size: 1.6rem; }
+.form-success p { color: #4a5560; max-width: 520px; margin: 0 auto 1rem; }
+.demo-pill {
+  display: inline-block; font-size: 0.78rem; font-weight: 800;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  background: #f6e6dd; color: var(--brand-btn);
+  border: 1px dashed var(--brand-btn);
+  padding: 0.35rem 0.9rem; border-radius: 999px; margin-bottom: 1rem;
+}
+
+/* Contact sidebar --------------------------------------------------------------- */
+.contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.2rem; }
+.contact-list li { display: flex; gap: 1rem; align-items: flex-start; }
+.contact-list .icon-tile { margin: 0; width: 48px; height: 48px; border-radius: 12px; flex: none; }
+.contact-list .icon-tile svg { width: 24px; height: 24px; }
+.contact-list strong { display: block; color: var(--slate-deep); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.contact-list a, .contact-list span.val { font-size: 1.08rem; font-weight: 600; color: var(--slate); text-decoration: none; }
+.contact-list a:hover { color: var(--brand-btn); }
+
+/* Page hero (interior) ------------------------------------------------------------ */
+.page-hero {
+  background: linear-gradient(160deg, var(--slate) 0%, var(--slate-deep) 70%);
+  color: var(--cream); position: relative; overflow: hidden;
+}
+.page-hero .container { position: relative; z-index: 2; padding-top: 3.2rem; padding-bottom: 3.2rem; max-width: 820px; }
+.page-hero h1 { color: #fff; }
+.page-hero p { color: #d9dee4; font-size: 1.15rem; max-width: 640px; }
+.page-hero .deco { position: absolute; inset: 0; opacity: 0.18; }
+.page-hero .deco svg { width: 100%; height: 100%; }
+.breadcrumb { font-size: 0.88rem; margin-bottom: 1rem; color: #aeb7c0; }
+.breadcrumb a { color: var(--cream); }
+
+/* Footer --------------------------------------------------------------------------- */
+.site-footer { background: var(--slate-deep); color: #c9d1d8; }
+.footer-grid {
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 2rem;
+  padding: 3.5rem 0 2.5rem;
+}
+.site-footer h3, .site-footer h4 { color: #fff; font-family: var(--font-body); font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1rem; }
+.footer-brand p { font-size: 0.95rem; }
+.footer-brand .logo-text { color: #fff; }
+.footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+.footer-links a { color: #c9d1d8; text-decoration: none; font-size: 0.96rem; }
+.footer-links a:hover { color: var(--gold); }
+.footer-contact { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; font-size: 0.96rem; }
+.footer-contact a { color: #fff; text-decoration: none; font-weight: 600; }
+.footer-contact a:hover { color: var(--gold); }
+.footer-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; list-style: none; padding: 0; }
+.footer-badges li {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+  border: 1px solid rgba(250,245,236,0.3); border-radius: 999px;
+  padding: 0.35rem 0.8rem; color: var(--cream);
+}
+.footer-bottom {
+  border-top: 1px solid rgba(250,245,236,0.14);
+  padding: 1.2rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem;
+  align-items: center; justify-content: space-between; font-size: 0.88rem; color: #9aa4ad;
+}
+
+/* Emergency ribbon ------------------------------------------------------------------- */
+.emergency-ribbon {
+  background: var(--brand-btn); color: #fff; text-align: center;
+  font-weight: 700; padding: 0.65rem 1rem; font-size: 0.98rem;
+}
+.emergency-ribbon a { color: #fff; }
+
+/* Utility ------------------------------------------------------------------------------ */
+.text-center { text-align: center; }
+.mt-2 { margin-top: 2rem; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Responsive ----------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .area-grid { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); gap: 1.6rem 1.2rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle { display: inline-flex; }
+  .main-nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    background: var(--cream); flex-direction: column; align-items: stretch;
+    padding: 0.8rem 4%; border-bottom: 1px solid var(--line);
+    box-shadow: 0 18px 30px rgba(47, 58, 68, 0.15); margin: 0;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 0.8rem 0.9rem; }
+  .header-inner .btn-phone { display: none; }
+  .header-inner { position: relative; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  body { font-size: 1rem; }
+  .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+  .area-grid { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .hero-ctas .btn { width: 100%; }
+  .logo-text { font-size: 1.15rem; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .cta-band .hero-ctas .btn { width: 100%; }
+}
+
+/* Legal disclaimer (YMYL: visible on every page footer) ------------------------ */
+.disclaimer {
+  font-size: 0.85rem; color: #9aa4ad;
+  padding: 1.2rem 0 0.4rem;
+  border-top: 1px solid rgba(250, 246, 240, 0.14);
+  max-width: 900px;
+}
+
+/* Site additions — Desert Rose Disability Law -------------------------------- */
+.narrow { max-width: 760px; }
+.center { text-align: center; }
+.center .btn, .center .lead { margin-left: auto; margin-right: auto; }
+
+.info-card {
+  background: var(--cream-deep);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  box-shadow: var(--shadow-sm);
+}
+.info-card h3 { color: var(--brand-deep); }
+.info-card p:last-child { margin-bottom: 0; }
+
+.service-list { display: grid; gap: clamp(1.4rem, 3vw, 2.4rem); }
+.service-detail {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  box-shadow: var(--shadow-sm);
+  scroll-margin-top: 110px;
+}
+.service-detail .eyebrow { margin-bottom: 0.35rem; }
+.service-detail .btn { margin-top: 1rem; }
+
+.step-card { position: relative; }
+.step-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--brand); color: #fff;
+  font-family: var(--font-display); font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.chip-list {
+  list-style: none; margin: 0 0 2rem; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center;
+}
+.chip-list li {
+  background: #fff; border: 1px solid var(--line);
+  border-radius: 999px; padding: 0.55rem 1.3rem;
+  font-weight: 600; color: var(--slate-deep);
+  box-shadow: var(--shadow-sm);
+}
+
+.steps-list {
+  list-style: none; counter-reset: expect; margin: 0; padding: 0;
+  display: grid; gap: 1.2rem;
+}
+.steps-list li {
+  counter-increment: expect; position: relative;
+  background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 1.2rem 1.4rem 1.2rem 4.4rem;
+  box-shadow: var(--shadow-sm);
+}
+.steps-list li::before {
+  content: counter(expect);
+  position: absolute; left: 1.2rem; top: 1.2rem;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--brand); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 1.3rem;
+}
+.steps-list strong { color: var(--slate-deep); }
+
+.optional { font-weight: 400; color: #6b7681; }
+
+.demo-flag {
+  display: inline-block;
+  background: #fff4d6; border: 1px solid var(--gold);
+  color: #7a5a12; border-radius: 999px;
+  font-size: 0.9rem; font-weight: 600;
+  padding: 0.35rem 1rem; margin: 0.6rem 0;
+}
+
+@media (max-width: 900px) {
+  .service-detail { padding: 1.2rem; }
+  .split { grid-template-columns: 1fr; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Attorney",
+    "name": "Desert Rose Disability Law",
+    "description": "Phoenix Social Security disability lawyer helping with SSDI applications and denied-claim appeals. Free case review.",
+    "telephone": "+1-602-555-0168",
+    "email": "intake@desertrosedisabilitylaw.com",
+    "url": "https://desertrosedisabilitylaw.com/",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1845 E Missouri Ave",
+      "addressLocality": "Phoenix",
+      "addressRegion": "AZ",
+      "postalCode": "85016",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      {"@type": "City", "name": "Phoenix, AZ"},
+      {"@type": "City", "name": "Scottsdale, AZ"},
+      {"@type": "City", "name": "Mesa, AZ"},
+      {"@type": "City", "name": "Chandler, AZ"},
+      {"@type": "City", "name": "Gilbert, AZ"},
+      {"@type": "City", "name": "Tempe, AZ"},
+      {"@type": "City", "name": "Glendale, AZ"},
+      {"@type": "City", "name": "Peoria, AZ"},
+      {"@type": "City", "name": "Surprise, AZ"}
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Desert Rose Disability Law offer free consultations for disability claims?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 call (602) 555-0168 to schedule a free, confidential consultation in Phoenix, AZ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started with my claim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reach out by phone or through our online form; we'll review where things stand and explain how we can help."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my information kept private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 your consultation with Desert Rose Disability Law is completely confidential."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are fees handled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We discuss fees openly during your consultation before any work begins; arrangements vary by case."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon will someone get back to me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We aim to respond within one business day of your inquiry."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://desertrosedisabilitylaw.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Social Security Disability Lawyer in Phoenix, AZ",
+      "item": "https://desertrosedisabilitylaw.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://desertrosedisabilitylaw.com/favicon.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="emergency-ribbon">
+    Free Confidential Case Review — Call now: <a href="tel:+16025550168">(602) 555-0168</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Desert Rose Disability Law — home">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 L41 10 V23 C41 35 33 41 24 45 C15 41 7 35 7 23 V10 Z" fill="#5e1e31"/><path d="M24 3 L41 10 V23 C41 35 33 41 24 45 C15 41 7 35 7 23 V10 Z" fill="none" stroke="#e8a33d" stroke-width="2"/><g stroke="#faf6f0" stroke-width="1.8" stroke-linecap="round"><line x1="24" y1="13" x2="24" y2="30"/><line x1="17" y1="17" x2="31" y2="17"/></g><path d="M17 17 l-3.4 6.8 a4 4 0 0 0 6.8 0 Z" fill="#e8a33d" opacity="0.9"/><path d="M31 17 l-3.4 6.8 a4 4 0 0 0 6.8 0 Z" fill="#e8a33d" opacity="0.9"/></svg>
+        <span class="logo-text">Desert Rose Disability<small>Phoenix, AZ</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="services.html">Services</a>
+        <a href="ssdi-applications.html">SSDI Applications</a>
+        <a href="denied-claim-appeals.html">Denied Appeals</a>
+        <a href="areas.html">Areas</a>
+        <a href="about.html">About</a>
+        <a href="quote.html" class="nav-quote">Free Case Review</a>
+      </nav>
+      <a href="tel:+16025550168" class="btn btn-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        (602) 555-0168
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+          <g stroke="#faf6f0" stroke-width="4" fill="none" opacity="0.30">
+            <circle cx="950" cy="150" r="120"/><circle cx="950" cy="150" r="84"/>
+            <circle cx="950" cy="150" r="30" fill="#faf6f0" opacity="0.25" stroke="none"/>
+            <g fill="#faf6f0" opacity="0.25" stroke="none">
+              <circle cx="950" cy="96" r="20"/><circle cx="1002" cy="132" r="20"/>
+              <circle cx="982" cy="192" r="20"/><circle cx="918" cy="192" r="20"/><circle cx="898" cy="132" r="20"/>
+            </g>
+          </g>
+          <path d="M0 470 Q 300 380 600 450 T 1200 420 V600 H0 Z" fill="#5e1e31" opacity="0.35"/>
+          <path d="M0 520 Q 350 440 700 505 T 1200 485 V600 H0 Z" fill="#21272e" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="hero-inner">
+          <p class="tagline">Social Security Disability Help for the Valley</p>
+          <h1>Can't Work? We'll Help You Fight for the Benefits You Earned.</h1>
+          <p class="hero-sub">Desert Rose Disability Law guides Phoenix-area workers through Social Security disability claims — from a first application to a denied-claim appeal. Plain-language guidance, a caring approach, and a free case review to start.</p>
+          <div class="hero-ctas">
+            <a href="quote.html" class="btn btn-primary btn-lg">Free Case Review</a>
+            <a href="tel:+16025550168" class="btn btn-outline btn-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(602) 555-0168</a>
+          </div>
+          <ul class="hero-badges">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Free Confidential Case Review</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Case-Review Line Answered 24/7</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 7l7-3 7 3M5 7l-3 7a3.5 3.5 0 0 0 7 0L5 7zM19 7l-3 7a3.5 3.5 0 0 0 7 0l-4-7zM8 20h8"/></svg>Focused on Disability Law</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container">
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Mon&ndash;Fri 9am&ndash;5pm</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+16025550168">24/7 Case-Review Line</a></span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Serving the Greater Phoenix Metro</span>
+      </div>
+    </div>
+
+    <!-- VALUE PROPS -->
+    <section class="section" aria-label="Why choose us">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Why Desert Rose</span>
+          <h2>A Calm, Focused Guide Through a Stressful Process</h2>
+          <p class="lead">A disability claim can feel like a mountain of paperwork and waiting. We bring order to it — one clear conversation at a time.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 7l7-3 7 3M5 7l-3 7a3.5 3.5 0 0 0 7 0L5 7zM19 7l-3 7a3.5 3.5 0 0 0 7 0l-4-7zM8 20h8"/></svg></span>
+            <h3>A Practice Built for Disability Claims</h3>
+            <p>We focus on Social Security disability — applications, appeals, and hearings — so the forms and process are familiar ground for us. That focus means fewer surprises for you.</p>
+          </div>
+          <div class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg></span>
+            <h3>Respectful, Plain-Language Communication</h3>
+            <p>No legal jargon, no talking down. We explain each step in everyday words, keep you posted, and treat every client with dignity — whatever you're going through.</p>
+          </div>
+          <div class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <h3>Here in the Valley, for the Valley</h3>
+            <p>We're based in Phoenix and work with neighbors across Maricopa County — warehouse workers, tradespeople, caregivers, and retirees. Local roots mean we understand this community.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-alt" aria-label="Our services">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Practice Areas</span>
+          <h2>Disability Help, Wherever You Are in the Process</h2>
+          <p class="lead">Whether you're applying for the first time or fighting a denial, start with a free conversation about your situation.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg></span>
+            <h3>SSDI Applications</h3>
+            <p>A careful, complete first application — with your medical records organized and your story told clearly from the start.</p>
+            <a class="card-link" href="ssdi-applications.html">Learn more &rarr;</a>
+          </div>
+          <div class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3>Denied Claim Appeals</h3>
+            <p>A denial is not the end of the road. We help you take the next step with a well-supported appeal and a clear plan.</p>
+            <a class="card-link" href="denied-claim-appeals.html">Learn more &rarr;</a>
+          </div>
+          <div class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <h3>SSI Claims</h3>
+            <p>Guidance with Supplemental Security Income claims for Phoenix neighbors with limited income and resources.</p>
+            <a class="card-link" href="services.html#ssi-claims">Learn more &rarr;</a>
+          </div>
+          <div class="card">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <h3>Disability Hearings</h3>
+            <p>Calm, thorough preparation for your hearing — so you can speak about your condition with confidence.</p>
+            <a class="card-link" href="services.html#disability-hearings">Learn more &rarr;</a>
+          </div>
+        </div>
+        <p class="center"><a href="services.html" class="btn btn-secondary">See All Services</a></p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" aria-label="How it works">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">How We Work</span>
+          <h2>Three Simple Steps to Get Started</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card step-card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Free Case Review</h3>
+            <p>Tell us about your situation in a no-pressure conversation. We'll be honest about whether we can help.</p>
+          </div>
+          <div class="card step-card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>We Handle the Paperwork</h3>
+            <p>Applications, forms, and records requests — the administrative side of your claim becomes our job, not yours.</p>
+          </div>
+          <div class="card step-card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>We Stand With You</h3>
+            <p>Appeals, hearings, and follow-up: we stay in your corner and keep you informed at every stage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREAS TEASER -->
+    <section class="section section-alt" aria-label="Service areas">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Service Areas</span>
+          <h2>Serving the Greater Phoenix Metro</h2>
+          <p class="lead">From downtown Phoenix to the East and West Valley, we're here for Arizona workers who can't.</p>
+        </div>
+        <ul class="chip-list center">
+          <li>Phoenix</li>
+          <li>Scottsdale</li>
+          <li>Mesa</li>
+          <li>Chandler</li>
+          <li>Gilbert</li>
+          <li>Tempe</li>
+          <li>Glendale</li>
+          <li>Peoria</li>
+          <li>Surprise</li>
+        </ul>
+        <p class="center"><a href="areas.html" class="btn btn-secondary">Explore Service Areas</a></p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" aria-label="Client stories">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Client Stories</span>
+          <h2>Neighbors We've Walked Beside</h2>
+          <p class="lead">Real situations, real people — shared with permission and kept general.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card testimonial">
+            <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg></div>
+            <blockquote>&ldquo;After my application was denied, I felt lost. They laid out what could happen next in plain words and took care of the paperwork. I always knew where things stood.&rdquo;</blockquote>
+            <footer><span class="avatar" aria-hidden="true">M</span><span class="who"><strong>Maria R.</strong><span>Phoenix, AZ</span></span></footer>
+          </div>
+          <div class="card testimonial">
+            <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg></div>
+            <blockquote>&ldquo;I'm not good with forms, and my hands shake most days. They were patient, never rushed me, and treated me with respect from the very first call.&rdquo;</blockquote>
+            <footer><span class="avatar" aria-hidden="true">J</span><span class="who"><strong>James W.</strong><span>Mesa, AZ</span></span></footer>
+          </div>
+          <div class="card testimonial">
+            <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6.2 6.7.7-5 4.5 1.4 6.6L12 17.2 6 20.6l1.4-6.6-5-4.5 6.7-.7z"/></svg></div>
+            <blockquote>&ldquo;The hearing was the part that scared me most. They helped me get ready, and I walked in feeling prepared instead of terrified.&rdquo;</blockquote>
+            <footer><span class="avatar" aria-hidden="true">S</span><span class="who"><strong>Sandra L.</strong><span>Glendale, AZ</span></span></footer>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" aria-label="Frequently asked questions">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Disability Questions, Answered Honestly</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>I was just denied. Is that the end of the road?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="faq-answer">No — many applications are denied at first, and an appeal gives you a fresh chance to strengthen your case. Time windows apply, so reaching out sooner is better. We can talk through your options in a free case review.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How long does a disability claim take in Phoenix?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="faq-answer">Every claim is different — timelines vary with your medical records, the review backlog, and whether an appeal is needed. We keep you updated at each stage so you always know where things stand.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you charge for the first consultation?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="faq-answer">No — your first case review is free. We'll explain how our fees work before anything happens, in plain language. No fine print, no surprises.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I apply if I'm still trying to work?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="faq-answer">Work activity can affect a claim in complicated ways, and every situation is different. This is general information — the best next step is a free, confidential case review so we can discuss your specific situation.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What if I don't have all my medical records?<svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="faq-answer">Don't let missing records stop you from calling. Gathering and organizing records is part of what we do — your free review starts with whatever you have today.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPACT FORM -->
+    <section class="section form-section" aria-label="Request a case review">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Free Case Review</span>
+          <h2>Request Your Free, Confidential Case Review</h2>
+          <p>Fill this out and we will call you back — usually within the hour during business hours. Prefer to talk now? Call <a href="tel:+16025550168" style="color:#fff">(602) 555-0168</a>.</p>
+        </div>
+        <div class="form-wrap">
+          <!-- BUYER: connect this case-review form — open script.js, replace YOUR-EMAIL-HERE
+with the inbox email that should receive case-review requests, then click the
+activation link in the email FormSubmit sends you. Until then the form runs in
+demo mode: it validates input and shows the styled success message without
+sending anything. -->
+
+          <form data-quote-form novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="ci-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="ci-name" name="name" autocomplete="name">
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="ci-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                <input type="tel" id="ci-phone" name="phone" autocomplete="tel">
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="ci-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="ci-email" name="email" autocomplete="email">
+                <span class="field-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="ci-service">What can we help with? <span class="req" aria-hidden="true">*</span></label>
+                <select id="ci-service" name="service">
+                  <option value="">Choose one…</option>
+                  <option value="SSDI Applications">SSDI application</option>
+                  <option value="Denied Claim Appeals">Denied-claim appeal</option>
+                  <option value="SSI Claims">SSI claim</option>
+                  <option value="Disability Hearings">Disability hearing</option>
+                  <option value="Continuing Disability Reviews">Continuing disability review</option>
+                  <option value="Overpayment Notices">Overpayment notice</option>
+                  <option value="Other">Something else</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg">Request My Free Review</button>
+            </div>
+            <p class="form-note">By sending this form you agree we may contact you about your case review. This site provides general information only — not legal advice. Contacting us does not create an attorney-client relationship.</p>
+          </form>
+          <div class="form-success" role="status">
+            <span class="success-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3>Thanks<span data-success-name></span> — we got your request.</h3>
+            <p class="demo-flag">Demo mode: this site is not connected to an inbox yet, so nothing was sent. The owner connects a real inbox by following the steps in the README.</p>
+            <p>When this site goes live, we'll call you back during business hours — usually within the hour — to start your free, confidential case review. Prefer to talk now? Call <a href="tel:+16025550168">(602) 555-0168</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="cta-band" aria-label="Call to action">
+      <div class="container cta-inner">
+        <div>
+          <h2>You Don't Have to Face This Alone</h2>
+          <p>One free, confidential conversation can bring clarity to a stressful situation. Reach out today — we're here to listen.</p>
+        </div>
+        <div class="hero-ctas">
+          <a href="quote.html" class="btn btn-primary btn-lg">Free Case Review</a>
+          <a href="tel:+16025550168" class="btn btn-outline btn-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(602) 555-0168</a>
+        </div>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>Does Desert Rose Disability Law offer free consultations for disability claims?</summary>
+      <p>Yes — call (602) 555-0168 to schedule a free, confidential consultation in Phoenix, AZ.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How do I get started with my claim?</summary>
+      <p>Reach out by phone or through our online form; we&#x27;ll review where things stand and explain how we can help.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Is my information kept private?</summary>
+      <p>Yes — your consultation with Desert Rose Disability Law is completely confidential.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How are fees handled?</summary>
+      <p>We discuss fees openly during your consultation before any work begins; arrangements vary by case.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How soon will someone get back to me?</summary>
+      <p>We aim to respond within one business day of your inquiry.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="Desert Rose Disability Law — home">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 L41 10 V23 C41 35 33 41 24 45 C15 41 7 35 7 23 V10 Z" fill="#5e1e31"/><path d="M24 3 L41 10 V23 C41 35 33 41 24 45 C15 41 7 35 7 23 V10 Z" fill="none" stroke="#e8a33d" stroke-width="2"/><g stroke="#faf6f0" stroke-width="1.8" stroke-linecap="round"><line x1="24" y1="13" x2="24" y2="30"/><line x1="17" y1="17" x2="31" y2="17"/></g><path d="M17 17 l-3.4 6.8 a4 4 0 0 0 6.8 0 Z" fill="#e8a33d" opacity="0.9"/><path d="M31 17 l-3.4 6.8 a4 4 0 0 0 6.8 0 Z" fill="#e8a33d" opacity="0.9"/></svg>
+        <span class="logo-text">Desert Rose Disability<small>Phoenix, AZ</small></span>
+      </a>
+        <p>A Phoenix law firm focused on Social Security disability claims — clear communication, a caring approach, and steady guidance at every stage.</p>
+        <ul class="footer-badges">
+          <li>Focused on Disability Law</li>
+          <li>Free Confidential Case Review</li>
+          <li>24/7 Case-Review Line</li>
+        </ul>
+      </div>
+      <nav aria-label="Footer services">
+        <h4>Disability Services</h4>
+        <ul class="footer-links">
+          <li><a href="ssdi-applications.html">SSDI Applications</a></li>
+          <li><a href="denied-claim-appeals.html">Denied Claim Appeals</a></li>
+          <li><a href="services.html#ssi-claims">SSI Claims</a></li>
+          <li><a href="services.html#disability-hearings">Disability Hearings</a></li>
+          <li><a href="services.html#continuing-reviews">Continuing Disability Reviews</a></li>
+          <li><a href="services.html#overpayment-notices">Overpayment Notices</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer company">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Our Firm</a></li>
+          <li><a href="areas.html">Service Areas</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="quote.html">Free Case Review</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><a href="tel:+16025550168">(602) 555-0168</a></li>
+          <li><a href="mailto:intake@desertrosedisabilitylaw.com">intake@desertrosedisabilitylaw.com</a></li>
+          <li>1845 E Missouri Ave<br>Phoenix, AZ 85016</li>
+          <li>Mon–Fri: 9am–5pm<br>Case-review line: 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p class="disclaimer">This site provides general information only — not legal advice. Contacting us does not create an attorney-client relationship. Consult a licensed attorney.</p>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Desert Rose Disability Law. All rights reserved.</span>
+      <span>Social Security Disability — Phoenix, AZ</span>
+    </div>
+  </footer>
+
+  <script>/* ==========================================================================
+   Desert Rose Disability Law — shared site script
+   - Mobile navigation toggle
+   - consultation form validation + submission (FormSubmit or demo mode)
+   - Footer year
+   No external requests. Vanilla JS only.
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   CONSULTATION FORM ENDPOINT
+   --------------------------------------------------------------------------
+   BUYER: replace YOUR-EMAIL-HERE below with the email address that should
+   receive case review requests, e.g.:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   Then open your inbox and click the activation link in FormSubmit's
+   confirmation email (it arrives after the first real submission attempt).
+   Until the placeholder is replaced, the form runs in DEMO MODE: it still
+   validates input and shows the styled success message, but nothing is sent.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+document.addEventListener('DOMContentLoaded', function () {
+  initMobileNav();
+  initQuoteForms();
+  initFooterYear();
+});
+
+/* Mobile navigation ------------------------------------------------------ */
+function initMobileNav() {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (!toggle || !nav) return;
+
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+}
+
+/* Footer year ------------------------------------------------------------ */
+function initFooterYear() {
+  document.querySelectorAll('[data-year]').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
+
+/* consultation forms ------------------------------------------------------------ */
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function initQuoteForms() {
+  document.querySelectorAll('form[data-quote-form]').forEach(function (form) {
+    var fields = {
+      name: form.querySelector('[name="name"]'),
+      phone: form.querySelector('[name="phone"]'),
+      email: form.querySelector('[name="email"]'),
+      service: form.querySelector('[name="service"]'),
+      message: form.querySelector('[name="message"]')
+    };
+
+    // Live-clear errors as the visitor fixes each field.
+    Object.keys(fields).forEach(function (key) {
+      var input = fields[key];
+      if (!input) return;
+      input.addEventListener('input', function () { clearError(input); });
+      input.addEventListener('change', function () { clearError(input); });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!validateForm(form, fields)) {
+        var firstBad = form.querySelector('[aria-invalid="true"]');
+        if (firstBad) firstBad.focus();
+        return;
+      }
+      submitForm(form, fields);
+    });
+  });
+}
+
+function setError(input, message) {
+  var field = input.closest('.field');
+  var err = field ? field.querySelector('.field-error') : null;
+  if (err) {
+    err.textContent = message;
+    err.classList.add('visible');
+  }
+  input.setAttribute('aria-invalid', 'true');
+}
+
+function clearError(input) {
+  var field = input.closest('.field');
+  var err = field ? field.querySelector('.field-error') : null;
+  if (err) err.classList.remove('visible');
+  input.removeAttribute('aria-invalid');
+}
+
+function digitsOnly(value) {
+  return (value || '').replace(/\D/g, '');
+}
+
+function validateForm(form, f) {
+  var ok = true;
+
+  var name = (f.name.value || '').trim();
+  if (name.length < 2) { setError(f.name, 'Please enter your full name.'); ok = false; }
+
+  var phoneDigits = digitsOnly(f.phone.value);
+  if (phoneDigits.length < 10) {
+    setError(f.phone, 'Please enter a valid 10-digit phone number.');
+    ok = false;
+  } else if (phoneDigits.length > 11) {
+    setError(f.phone, 'That phone number looks too long — please check it.');
+    ok = false;
+  }
+
+  var email = (f.email.value || '').trim();
+  if (!EMAIL_RE.test(email)) { setError(f.email, 'Please enter a valid email address.'); ok = false; }
+
+  if (!f.service.value) { setError(f.service, 'Please choose a service.'); ok = false; }
+
+  if (f.message && (f.message.value || '').length > 2000) {
+    setError(f.message, 'Please keep your message under 2,000 characters.');
+    ok = false;
+  }
+
+  return ok;
+}
+
+function formData(form) {
+  return {
+    name: form.querySelector('[name="name"]').value.trim(),
+    phone: form.querySelector('[name="phone"]').value.trim(),
+    email: form.querySelector('[name="email"]').value.trim(),
+    service: form.querySelector('[name="service"]').value,
+    message: (form.querySelector('[name="message"]').value || '').trim(),
+    _subject: 'New case review request — Desert Rose Disability Law website',
+    _template: 'table'
+  };
+}
+
+function submitForm(form, fields) {
+  var demoMode = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+  var button = form.querySelector('button[type="submit"]');
+  var originalLabel = button ? button.textContent : '';
+
+  if (button) {
+    button.disabled = true;
+    button.textContent = 'Sending…';
+  }
+
+  if (demoMode) {
+    // Demo mode: endpoint not connected yet. Validate passed, so show the
+    // styled success state without sending anything.
+    showSuccess(form, true, fields.name.value.trim().split(' ')[0]);
+    return;
+  }
+
+  fetch(FORM_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(formData(form))
+  })
+    .then(function (res) {
+      if (!res.ok) throw new Error('Request failed with status ' + res.status);
+      showSuccess(form, false, fields.name.value.trim().split(' ')[0]);
+    })
+    .catch(function () {
+      if (button) {
+        button.disabled = false;
+        button.textContent = originalLabel;
+      }
+      var note = form.querySelector('.form-note');
+      if (note) {
+        note.innerHTML = 'Something went wrong sending your request. ' +
+          'Please call us directly at <a href="tel:+16025550168">(602) 555-0168</a> and we\u2019ll help right away.';
+        note.style.color = '#b3261e';
+        note.style.fontWeight = '700';
+      }
+    });
+}
+
+function showSuccess(form, demoMode, firstName) {
+  var wrap = form.closest('.form-wrap') || form.parentElement;
+  var success = wrap ? wrap.querySelector('.form-success') : null;
+  if (!success) return;
+
+  var greeting = success.querySelector('[data-success-name]');
+  if (greeting && firstName) greeting.textContent = firstName;
+
+  var pill = success.querySelector('.demo-pill');
+  if (pill) pill.style.display = demoMode ? 'inline-block' : 'none';
+
+  form.style.display = 'none';
+  success.classList.add('visible');
+  success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+16025550168">Call (602) 555-0168</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>

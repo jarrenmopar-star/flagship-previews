@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Volunteer Tree Service keeps Nashville yards safe and beautiful: tree removal, trimming, stump grinding, and 24/7 storm cleanup. Free estimates.">
+  <title>Tree Service in Nashville, TN | Removal, Trimming & Storm Cleanup</title>
+  <link rel="canonical" href="https://volunteertreeservicenashville.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Volunteer Tree Service">
+  <meta property="og:title" content="Tree Service in Nashville, TN | Volunteer Tree Service">
+  <meta property="og:description" content="Tree removal, trimming, stump grinding, and 24/7 storm cleanup across Nashville. Free estimates from a local crew.">
+  <meta property="og:url" content="https://volunteertreeservicenashville.com/">
+  <style>/* ==========================================================================
+   Volunteer Tree Service — Nashville, TN
+   Shared stylesheet. Mobile-first. No external requests (no CDNs, no web
+   fonts). System font stack + pure CSS/SVG imagery.
+   Breakpoints: 640px, 960px, 1200px.
+   ========================================================================== */
+
+:root {
+  /* Design tokens */
+  --forest-900: #14291a;
+  --forest-700: #1e4d2b;
+  --forest-600: #2a6238;
+  --forest-500: #3e7c43;
+  --leaf-400:  #57a773;
+  --leaf-200:  #cfe3cf;
+  --bark-800:  #3a2a1c;
+  --bark-600:  #5a4630;
+  --cream-50:  #fbf9f3;
+  --cream-100: #f6f1e6;
+  --cream-200: #ece3d0;
+  --ink:       #26281f;
+  --ink-soft:  #4c5145;
+  --amber-500: #e8a020;
+  --amber-600: #c98512;
+  --alert-700: #a83a22;
+  --white:     #ffffff;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(20, 41, 26, .12);
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+          Arial, "Noto Sans", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--cream-50);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: var(--forest-600); }
+h1, h2, h3, h4 { line-height: 1.25; color: var(--forest-900); margin: 0 0 .6em; }
+p { margin: 0 0 1em; }
+
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 64px 0; }
+.section--tint { background: var(--cream-100); }
+.kicker {
+  display: inline-block; font-size: .8rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--forest-600);
+  margin-bottom: .75rem;
+}
+.section-title { font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.lead { font-size: 1.125rem; color: var(--ink-soft); max-width: 46rem; }
+
+/* Skip link */
+.skip-link {
+  position: absolute; left: -9999px; top: 0; background: var(--forest-900);
+  color: #fff; padding: 10px 16px; z-index: 200; border-radius: 0 0 8px 0;
+}
+.skip-link:focus { left: 0; }
+
+/* Storm ribbon */
+.ribbon {
+  background: var(--alert-700); color: #fff; text-align: center;
+  font-size: .92rem; padding: 9px 14px; font-weight: 600;
+}
+.ribbon a { color: #fff; font-weight: 800; text-decoration: underline; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(251, 249, 243, .97);
+  border-bottom: 1px solid var(--cream-200);
+  backdrop-filter: blur(6px);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 12px 0;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand-name { font-weight: 800; font-size: 1.15rem; color: var(--forest-900); line-height: 1.15; }
+.brand-sub { font-size: .78rem; color: var(--ink-soft); letter-spacing: .06em; text-transform: uppercase; }
+
+.main-nav ul {
+  list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; align-items: center;
+}
+.main-nav a {
+  display: block; padding: 10px 14px; text-decoration: none;
+  color: var(--ink); font-weight: 600; border-radius: 8px; font-size: .95rem;
+}
+.main-nav a:hover { background: var(--cream-100); color: var(--forest-700); }
+.main-nav a[aria-current="page"] { color: var(--forest-700); background: var(--leaf-200); }
+
+.nav-toggle {
+  display: none; background: none; border: 2px solid var(--forest-700);
+  border-radius: 10px; padding: 8px 10px; cursor: pointer;
+}
+.nav-toggle span { display: block; width: 22px; height: 2px; background: var(--forest-700); margin: 5px 0; }
+
+.header-cta { display: flex; gap: 10px; align-items: center; }
+
+/* Buttons */
+.btn {
+  display: inline-block; padding: 13px 26px; border-radius: 999px;
+  font-weight: 700; text-decoration: none; border: 2px solid transparent;
+  cursor: pointer; font-size: 1rem; text-align: center;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn--primary { background: var(--forest-700); color: #fff; box-shadow: var(--shadow); }
+.btn--primary:hover { background: var(--forest-600); }
+.btn--accent { background: var(--amber-500); color: var(--bark-800); }
+.btn--accent:hover { background: var(--amber-600); color: #fff; }
+.btn--ghost { background: transparent; color: var(--forest-700); border-color: var(--forest-600); }
+.btn--ghost:hover { background: var(--leaf-200); }
+.btn--light { background: #fff; color: var(--forest-800, var(--forest-900)); }
+.btn--block { display: block; width: 100%; }
+
+/* Hero */
+.hero {
+  position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(160deg, var(--forest-900) 0%, var(--forest-700) 55%, var(--forest-600) 100%);
+}
+.hero-inner {
+  display: grid; gap: 36px; align-items: center; padding: 72px 0 64px;
+}
+.hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: .5rem; }
+.hero .lead { color: #e9efe4; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.25rem 0 1.75rem; }
+.hero-badge {
+  background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.28);
+  padding: 7px 14px; border-radius: 999px; font-size: .85rem; font-weight: 600;
+}
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-art { justify-self: center; width: min(420px, 100%); }
+.hero-note { font-size: .85rem; color: #cfd8c9; margin-top: 1rem; }
+
+/* Cards */
+.card-grid { display: grid; gap: 22px; margin-top: 2rem; }
+.card {
+  background: #fff; border: 1px solid var(--cream-200); border-radius: var(--radius);
+  padding: 28px; box-shadow: 0 4px 14px rgba(20,41,26,.06);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.card h3 { margin: 0; font-size: 1.2rem; }
+.card h3 a { color: var(--forest-900); text-decoration: none; }
+.card h3 a:hover { color: var(--forest-600); text-decoration: underline; }
+.card p { color: var(--ink-soft); margin: 0; flex: 1; }
+.card .card-link { font-weight: 700; text-decoration: none; }
+.card .card-link:hover { text-decoration: underline; }
+.card-icon {
+  width: 52px; height: 52px; border-radius: 14px; background: var(--leaf-200);
+  display: grid; place-items: center; flex: none;
+}
+
+/* Checklist */
+.checklist { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: .6rem; }
+.checklist li { position: relative; padding-left: 32px; color: var(--ink-soft); }
+.checklist li::before {
+  content: "✓"; position: absolute; left: 0; top: 1px;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--forest-600); color: #fff; font-size: .8rem; font-weight: 800;
+  display: grid; place-items: center;
+}
+
+/* Steps */
+.steps { counter-reset: step; list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 18px; }
+.steps li {
+  counter-increment: step; background: #fff; border: 1px solid var(--cream-200);
+  border-radius: var(--radius); padding: 22px 22px 22px 78px; position: relative;
+}
+.steps li::before {
+  content: counter(step); position: absolute; left: 20px; top: 20px;
+  width: 40px; height: 40px; border-radius: 50%; background: var(--forest-700);
+  color: #fff; font-weight: 800; display: grid; place-items: center; font-size: 1.1rem;
+}
+.steps h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+.steps p { margin: 0; color: var(--ink-soft); }
+
+/* CTA band */
+.cta-band {
+  background: linear-gradient(140deg, var(--forest-800, #1b3a24), var(--forest-600));
+  color: #fff; border-radius: calc(var(--radius) + 6px);
+  padding: 48px 36px; text-align: center; box-shadow: var(--shadow);
+}
+.cta-band h2 { color: #fff; font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.cta-band p { color: #e6edde; max-width: 38rem; margin: 0 auto 1.5rem; }
+.cta-band .hero-cta { justify-content: center; }
+
+/* Split layout */
+.split { display: grid; gap: 32px; align-items: center; }
+
+/* Area chips */
+.chip-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.5rem; }
+.chip {
+  background: #fff; border: 1px solid var(--cream-200); border-radius: 999px;
+  padding: 9px 18px; text-decoration: none; font-weight: 600; color: var(--forest-700);
+  font-size: .92rem;
+}
+.chip:hover { background: var(--leaf-200); border-color: var(--leaf-400); }
+
+/* FAQ */
+.faq { margin-top: 1.5rem; display: grid; gap: 12px; }
+.faq details {
+  background: #fff; border: 1px solid var(--cream-200); border-radius: 12px;
+  padding: 18px 22px;
+}
+.faq summary { font-weight: 700; cursor: pointer; color: var(--forest-900); }
+.faq summary::marker { color: var(--forest-600); }
+.faq p { margin: .75rem 0 0; color: var(--ink-soft); }
+
+/* Forms */
+.form-shell {
+  background: #fff; border: 1px solid var(--cream-200); border-radius: var(--radius);
+  padding: 32px; box-shadow: var(--shadow);
+}
+.field { margin-bottom: 18px; }
+.field label { display: block; font-weight: 700; margin-bottom: 6px; font-size: .95rem; }
+.field label .req { color: var(--alert-700); }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 12px 14px; border: 2px solid var(--cream-200);
+  border-radius: 10px; font-size: 1rem; font-family: inherit; background: var(--cream-50);
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--forest-500); background: #fff;
+  box-shadow: 0 0 0 3px rgba(87, 167, 115, .25);
+}
+.field .hint { font-size: .83rem; color: var(--ink-soft); margin-top: 5px; }
+.field .error {
+  display: none; font-size: .85rem; color: var(--alert-700); font-weight: 600; margin-top: 6px;
+}
+.field--invalid input, .field--invalid select, .field--invalid textarea { border-color: var(--alert-700); }
+.field--invalid .error { display: block; }
+.form-row { display: grid; gap: 18px; }
+.form-success {
+  display: none; text-align: center; padding: 36px 24px;
+  background: var(--cream-100); border: 2px dashed var(--forest-500); border-radius: var(--radius);
+}
+.form-success.show { display: block; }
+.form-success h3 { color: var(--forest-700); }
+.demo-tag {
+  display: inline-block; background: var(--amber-500); color: var(--bark-800);
+  font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+  padding: 4px 12px; border-radius: 999px; margin-bottom: 12px;
+}
+
+/* Contact sidebar */
+.contact-card {
+  background: var(--forest-900); color: #e9efe4; border-radius: var(--radius);
+  padding: 32px; box-shadow: var(--shadow);
+}
+.contact-card h3 { color: #fff; }
+.contact-card a { color: var(--leaf-400); font-weight: 700; }
+.contact-card dl { margin: 1.25rem 0 0; display: grid; gap: 14px; }
+.contact-card dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: #b9c6ae; }
+.contact-card dd { margin: 2px 0 0; font-size: 1.05rem; }
+
+/* Safety callout */
+.safety-note {
+  border-left: 5px solid var(--amber-500); background: #fff8e8;
+  border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 2rem 0;
+}
+.safety-note strong { color: var(--bark-800); }
+.safety-note p { margin: .4rem 0 0; color: var(--ink-soft); }
+
+/* Price table */
+.price-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; background: #fff;
+  border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 14px rgba(20,41,26,.06); }
+.price-table th, .price-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--cream-200); }
+.price-table th { background: var(--forest-700); color: #fff; }
+.price-table tr:last-child td { border-bottom: none; }
+.table-note { font-size: .85rem; color: var(--ink-soft); }
+
+/* Footer */
+.site-footer { background: var(--forest-900); color: #dfe7d8; margin-top: 0; }
+.footer-inner { display: grid; gap: 32px; padding: 56px 0 32px; }
+.site-footer h3, .site-footer h4 { color: #fff; font-size: 1rem; margin-bottom: .9rem; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.site-footer a { color: #cfe3cf; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.15); padding: 20px 0;
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  font-size: .85rem; color: #aebba2;
+}
+
+/* Trust strip */
+.trust-strip { display: grid; gap: 18px; margin-top: 2rem; }
+.trust-item {
+  background: #fff; border: 1px solid var(--cream-200); border-radius: var(--radius);
+  padding: 24px; text-align: center;
+}
+.trust-item .num { font-size: 2rem; font-weight: 800; color: var(--forest-700); }
+.trust-item p { margin: .4rem 0 0; color: var(--ink-soft); font-size: .95rem; }
+
+/* Two-column detail layout */
+.detail-grid { display: grid; gap: 40px; }
+.detail-aside .form-shell { position: sticky; top: 110px; }
+
+/* Responsive */
+@media (min-width: 640px) {
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .form-row { grid-template-columns: 1fr 1fr; }
+  .trust-strip { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 960px) {
+  .hero-inner { grid-template-columns: 1.1fr .9fr; }
+  .card-grid--3 { grid-template-columns: repeat(3, 1fr); }
+  .split { grid-template-columns: 1fr 1fr; }
+  .footer-inner { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
+  .detail-grid { grid-template-columns: 1.5fr 1fr; align-items: start; }
+  .quote-grid { grid-template-columns: 1.6fr 1fr; align-items: start; }
+}
+@media (max-width: 959px) {
+  .main-nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    background: var(--cream-50); border-bottom: 1px solid var(--cream-200);
+    box-shadow: var(--shadow);
+  }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; align-items: stretch; padding: 12px 20px 20px; }
+  .main-nav a { padding: 12px 10px; }
+  .nav-toggle { display: block; }
+  .header-cta .btn { display: none; }
+  .header-cta .btn--call { display: inline-block; padding: 10px 18px; font-size: .9rem; }
+  .site-header { position: sticky; }
+}
+@media (max-width: 480px) {
+  .section { padding: 44px 0; }
+  .hero-inner { padding: 52px 0 44px; }
+  .form-shell { padding: 22px; }
+  .cta-band { padding: 36px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Volunteer Tree Service",
+    "description": "Tree removal, trimming and pruning, stump grinding, and 24/7 storm cleanup serving Nashville, Tennessee.",
+    "telephone": "+1-615-555-0147",
+    "email": "hello@volunteertreeservicenashville.com",
+    "url": "https://volunteertreeservicenashville.com/",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2518 Gallatin Pike",
+      "addressLocality": "Nashville",
+      "addressRegion": "TN",
+      "postalCode": "37216",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      {"@type": "City", "name": "Nashville, TN"},
+      {"@type": "City", "name": "Brentwood, TN"},
+      {"@type": "City", "name": "Franklin, TN"},
+      {"@type": "City", "name": "Green Hills, TN"},
+      {"@type": "City", "name": "Belle Meade, TN"},
+      {"@type": "City", "name": "East Nashville, TN"},
+      {"@type": "City", "name": "Germantown, TN"},
+      {"@type": "City", "name": "Donelson, TN"}
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "07:00",
+        "closes": "18:00"
+      }
+    ]
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book a service with Volunteer Tree Service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can call (615) 555-0147 or visit our website to schedule a convenient time. The booking process is straightforward and flexible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are your prices transparent and how do I know what I\u2019ll pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide clear estimates based on the job details you share; the final cost can vary depending on the work required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What areas does Volunteer Tree Service serve in Nashville, TN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We cover all neighborhoods within Nashville, TN and surrounding communities; just let us know your location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can Volunteer Tree Service respond to a service request?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Response times depend on demand, but we aim to reply promptly; once you contact us, we\u2019ll get back to you soon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Volunteer Tree Service offer a free estimate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer a complimentary estimate when you schedule a consultation; the estimate will reflect the scope of work and may vary."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://volunteertreeservicenashville.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tree Service in Nashville, TN",
+      "item": "https://volunteertreeservicenashville.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://volunteertreeservicenashville.com/favicon.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="ribbon">
+    Storm damage? We run a 24/7 emergency line — call <a href="tel:+16155550147">(615) 555-0147</a> any time.
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Volunteer Tree Service — home">
+        <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#1e4d2b"/>
+          <circle cx="32" cy="24" r="13" fill="#57a773"/>
+          <circle cx="22" cy="30" r="9" fill="#3e7c43"/>
+          <circle cx="42" cy="30" r="9" fill="#3e7c43"/>
+          <rect x="29" y="32" width="6" height="16" rx="2" fill="#5a4630"/>
+        </svg>
+        <span>
+          <span class="brand-name">Volunteer Tree Service</span><br>
+          <span class="brand-sub">Nashville, Tennessee</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="tree-removal.html">Tree Removal</a></li>
+          <li><a href="trimming-pruning.html">Trimming &amp; Pruning</a></li>
+          <li><a href="areas.html">Service Areas</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn--ghost btn--call" href="tel:+16155550147">(615) 555-0147</a>
+        <a class="btn btn--primary" href="quote.html">Free Quote</a>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <h1>Nashville Tree Care, Done Right the First Time</h1>
+          <p class="lead">Ice storms, summer wind, and fast-growing oaks — Middle Tennessee trees take a beating. Volunteer Tree Service keeps your yard safe, healthy, and looking sharp with honest work at fair prices.</p>
+          <div class="hero-badges">
+            <span class="hero-badge">Free on-site estimates</span>
+            <span class="hero-badge">24/7 storm response</span>
+            <span class="hero-badge">Full cleanup included</span>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn--accent" href="quote.html">Get My Free Quote</a>
+            <a class="btn btn--light" href="tel:+16155550147">Call (615) 555-0147</a>
+          </div>
+          <p class="hero-note">Serving Nashville, Brentwood, Franklin, Green Hills, Belle Meade, and surrounding neighborhoods.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Stylized oak tree illustration">
+            <ellipse cx="200" cy="310" rx="150" ry="18" fill="rgba(0,0,0,.25)"/>
+            <rect x="190" y="190" width="20" height="115" rx="8" fill="#5a4630"/>
+            <rect x="168" y="150" width="14" height="70" rx="7" fill="#5a4630" transform="rotate(-28 175 185)"/>
+            <rect x="218" y="150" width="14" height="70" rx="7" fill="#5a4630" transform="rotate(28 225 185)"/>
+            <circle cx="200" cy="120" r="80" fill="#3e7c43"/>
+            <circle cx="140" cy="150" r="52" fill="#57a773"/>
+            <circle cx="260" cy="150" r="52" fill="#57a773"/>
+            <circle cx="200" cy="80" r="48" fill="#57a773"/>
+            <circle cx="120" cy="110" r="30" fill="#2a6238"/>
+            <circle cx="280" cy="110" r="30" fill="#2a6238"/>
+            <circle cx="170" cy="100" r="12" fill="#7cc48d" opacity=".7"/>
+            <circle cx="235" cy="135" r="9" fill="#7cc48d" opacity=".7"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section">
+      <div class="wrap">
+        <span class="kicker">What we do</span>
+        <h2 class="section-title">Full-Service Tree Care for Nashville Homes</h2>
+        <p class="lead">One crew for everything your trees need — from a careful trim to a full removal. Every job ends with a yard cleaner than we found it.</p>
+        <div class="card-grid card-grid--3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><path d="M12 2v8"/><path d="M12 10l-6 4v8h12v-8l-6-4z"/><path d="M6 14l6-4 6 4"/></svg>
+            </div>
+            <h3><a href="tree-removal.html">Tree Removal</a></h3>
+            <p>Dead, diseased, or dangerously leaning trees taken down safely — even in tight backyards between houses.</p>
+            <a class="card-link" href="tree-removal.html">Learn more →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M8.5 8L12 12l3.5-4"/><path d="M12 12v9"/></svg>
+            </div>
+            <h3><a href="trimming-pruning.html">Trimming &amp; Pruning</a></h3>
+            <p>Shape, thin, and lift canopies so your oaks and maples grow strong and stay clear of roofs and driveways.</p>
+            <a class="card-link" href="trimming-pruning.html">Learn more →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><path d="M4 20h16"/><path d="M7 20v-6a5 5 0 0 1 10 0v6"/><path d="M12 9V4"/></svg>
+            </div>
+            <h3>Stump Grinding</h3>
+            <p>That leftover stump becomes mulch and level ground — ready for sod, a garden bed, or just mowing without the detour.</p>
+            <a class="card-link" href="services.html#stump-grinding">Learn more →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+            </div>
+            <h3>Storm Damage Cleanup</h3>
+            <p>After a Middle Tennessee storm rolls through, we clear fallen limbs and damaged trees fast — 24/7 emergency line.</p>
+            <a class="card-link" href="services.html#storm-cleanup">Learn more →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>Emergency Tree Service</h3>
+            <p>Tree on the roof, blocking the driveway, or split down the middle? We answer around the clock when it can't wait.</p>
+            <a class="card-link" href="services.html#emergency">Learn more →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e4d2b" stroke-width="2" stroke-linecap="round"><path d="M12 21c-5 0-8-3-8-8 0-5 4-9 8-10 4 1 8 5 8 10 0 5-3 8-8 8z"/><path d="M12 21v-8"/></svg>
+            </div>
+            <h3>Tree Health Checks</h3>
+            <p>Not sure if that tree is sick or just stressed? We'll walk your property, give it to you straight, and only recommend work it needs.</p>
+            <a class="card-link" href="services.html#health-checks">Learn more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="section section--tint">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <span class="kicker">Why neighbors call us</span>
+            <h2 class="section-title">A Local Crew That Treats Your Yard Like Our Own</h2>
+            <p class="lead">We're not a storm-chasing outfit that blows through town. We live here, we work here, and our name is on every job.</p>
+            <ul class="checklist">
+              <li><strong>Upfront pricing in writing</strong> — the number on the estimate is the number on the invoice.</li>
+              <li><strong>Complete cleanup</strong> — limbs chipped, sawdust raked, lawn left tidy. It's part of the job, not an add-on.</li>
+              <li><strong>Honest assessments</strong> — if a tree can be saved with a trim, we'll say so instead of selling you a removal.</li>
+              <li><strong>Respect for your property</strong> — we protect lawns, fences, and flower beds while we work.</li>
+            </ul>
+            <p><a class="btn btn--primary" href="about.html">More About Us</a></p>
+          </div>
+          <div aria-hidden="true">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a trimmed tree beside a house">
+              <rect x="0" y="0" width="400" height="300" rx="14" fill="#ece3d0"/>
+              <rect x="230" y="170" width="110" height="80" rx="4" fill="#fff"/>
+              <path d="M220 170 L285 120 L350 170 Z" fill="#1e4d2b"/>
+              <rect x="275" y="205" width="24" height="45" fill="#5a4630"/>
+              <rect x="238" y="185" width="30" height="24" fill="#cfe3cf"/>
+              <rect x="60" y="150" width="16" height="100" rx="7" fill="#5a4630"/>
+              <circle cx="68" cy="110" r="58" fill="#3e7c43"/>
+              <circle cx="40" cy="130" r="34" fill="#57a773"/>
+              <circle cx="100" cy="130" r="34" fill="#57a773"/>
+              <rect x="0" y="250" width="400" height="50" fill="#57a773" opacity=".55"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Areas -->
+    <section class="section">
+      <div class="wrap">
+        <span class="kicker">Where we work</span>
+        <h2 class="section-title">Proudly Serving Greater Nashville</h2>
+        <p class="lead">From historic Germantown lots to big Brentwood backyards, we know the trees and soil of every corner of the metro.</p>
+        <div class="chip-grid">
+          <a class="chip" href="areas.html">Nashville</a>
+          <a class="chip" href="areas.html">Brentwood</a>
+          <a class="chip" href="areas.html">Franklin</a>
+          <a class="chip" href="areas.html">Green Hills</a>
+          <a class="chip" href="areas.html">Belle Meade</a>
+          <a class="chip" href="areas.html">East Nashville</a>
+          <a class="chip" href="areas.html">Germantown</a>
+          <a class="chip" href="areas.html">Donelson</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tint">
+      <div class="wrap">
+        <span class="kicker">Good to know</span>
+        <h2 class="section-title">Common Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How much does tree removal cost in Nashville?</summary>
+            <p>It depends on the tree's size, location, and how tricky the access is. Small trees often run a few hundred dollars; large, complex removals near structures cost more. We give free on-site estimates with the price in writing — no surprises.</p>
+          </details>
+          <details>
+            <summary>Do you clean up after storms?</summary>
+            <p>Yes — storm cleanup is a big part of what we do. Our emergency line runs 24/7, and we prioritize trees blocking driveways, sitting on structures, or posing an immediate hazard.</p>
+          </details>
+          <details>
+            <summary>Can you trim trees near power lines?</summary>
+            <p>No — and you should be wary of anyone who says they will. Work near energized lines belongs to the utility or line-clearance certified crews. We'll tell you honestly when a job needs the power company first.</p>
+          </details>
+          <details>
+            <summary>When is the best time to prune trees in Tennessee?</summary>
+            <p>Late winter, while trees are dormant, is ideal for most species. We avoid heavy oak pruning during the warm months when oak wilt spreads most easily in Middle Tennessee.</p>
+          </details>
+          <details>
+            <summary>Do I need to be home during the work?</summary>
+            <p>Not necessarily. As long as we have gate access and we've walked the job with you beforehand, most customers just come home to a clean yard and a finished job.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compact quote form -->
+    <section class="section" id="quote">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <span class="kicker">Free estimates</span>
+            <h2 class="section-title">Tell Us About Your Tree — We'll Take It From Here</h2>
+            <p class="lead">Fill this out and we'll call back fast with a free, no-pressure estimate. Prefer to talk? <a href="tel:+16155550147">(615) 555-0147</a>.</p>
+            <ul class="checklist">
+              <li>Response on the same business day</li>
+              <li>Written, upfront pricing</li>
+              <li>No obligation — ever</li>
+            </ul>
+          </div>
+          <div>
+            <div class="form-shell">
+              <form data-quote-form action="#" method="post">
+                <div class="field">
+                  <label for="q-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="q-name" name="name" autocomplete="name">
+                  <p class="error" role="alert"></p>
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="q-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                    <input type="tel" id="q-phone" name="phone" autocomplete="tel">
+                    <p class="error" role="alert"></p>
+                  </div>
+                  <div class="field">
+                    <label for="q-email">Email <span class="req" aria-hidden="true">*</span></label>
+                    <input type="email" id="q-email" name="email" autocomplete="email">
+                    <p class="error" role="alert"></p>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="q-service">Service needed <span class="req" aria-hidden="true">*</span></label>
+                  <select id="q-service" name="service">
+                    <option value="">Choose a service…</option>
+                    <option value="Tree Removal">Tree Removal</option>
+                    <option value="Trimming & Pruning">Trimming &amp; Pruning</option>
+                    <option value="Stump Grinding">Stump Grinding</option>
+                    <option value="Storm Cleanup">Storm Damage Cleanup</option>
+                    <option value="Emergency Service">Emergency Tree Service</option>
+                    <option value="Health Check">Tree Health Check</option>
+                  </select>
+                  <p class="error" role="alert"></p>
+                </div>
+                <button class="btn btn--primary btn--block" type="submit">Request My Free Estimate</button>
+                <p class="hint" style="font-size:.83rem;color:var(--ink-soft);margin-top:10px;">We only use your info to respond to your request — never sold, never spammed.</p>
+              </form>
+              <div class="form-success" role="status" aria-live="polite">
+                <span class="demo-tag">Demo mode</span>
+                <h3>Thanks — we've got it!</h3>
+                <p>Your estimate request is in. We'll call you back shortly during business hours (Mon–Sat, 7am–6pm). Need us sooner? Call <a href="tel:+16155550147">(615) 555-0147</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA band -->
+    <section class="section" style="padding-top:0;">
+      <div class="wrap">
+        <div class="cta-band">
+          <h2>That Leaning Tree Won't Fix Itself</h2>
+          <p>Every season you wait, a risky tree gets riskier — and pricier. Get a free estimate today and know exactly where you stand.</p>
+          <div class="hero-cta">
+            <a class="btn btn--accent" href="quote.html">Get My Free Quote</a>
+            <a class="btn btn--light" href="tel:+16155550147">Call (615) 555-0147</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I book a service with Volunteer Tree Service?</summary>
+      <p>You can call (615) 555-0147 or visit our website to schedule a convenient time. The booking process is straightforward and flexible.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Are your prices transparent and how do I know what I’ll pay?</summary>
+      <p>We provide clear estimates based on the job details you share; the final cost can vary depending on the work required.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>What areas does Volunteer Tree Service serve in Nashville, TN?</summary>
+      <p>We cover all neighborhoods within Nashville, TN and surrounding communities; just let us know your location.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly can Volunteer Tree Service respond to a service request?</summary>
+      <p>Response times depend on demand, but we aim to reply promptly; once you contact us, we’ll get back to you soon.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Volunteer Tree Service offer a free estimate?</summary>
+      <p>Yes, we offer a complimentary estimate when you schedule a consultation; the estimate will reflect the scope of work and may vary.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Volunteer Tree Service again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Nashville, TN</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Volunteer Tree Service.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Nashville, TN</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Volunteer Tree Service.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Nashville, TN</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div>
+          <h3>Volunteer Tree Service</h3>
+          <p>Local tree care for Nashville, Tennessee — removal, trimming, stump grinding, and 24/7 storm cleanup with full cleanup on every job.</p>
+          <p><a href="tel:+16155550147">(615) 555-0147</a><br><a href="mailto:hello@volunteertreeservicenashville.com">hello@volunteertreeservicenashville.com</a></p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="tree-removal.html">Tree Removal</a></li>
+            <li><a href="trimming-pruning.html">Trimming &amp; Pruning</a></li>
+            <li><a href="services.html#stump-grinding">Stump Grinding</a></li>
+            <li><a href="services.html#storm-cleanup">Storm Damage Cleanup</a></li>
+            <li><a href="services.html#emergency">Emergency Tree Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="areas.html">Service Areas</a></li>
+            <li><a href="quote.html">Get a Quote</a></li>
+            <li><a href="services.html">All Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit Us</h4>
+          <ul>
+            <li>2518 Gallatin Pike<br>Nashville, TN 37216</li>
+            <li>Mon–Sat: 7am–6pm</li>
+            <li>Emergency: 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Volunteer Tree Service · Nashville, TN</span>
+        <span>Free estimates · Full cleanup on every job</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>/* ==========================================================================
+   Volunteer Tree Service — shared site script
+   - Mobile navigation toggle
+   - Quote form validation + submission (FormSubmit or demo mode)
+   - Footer year
+   Vanilla JS. No external requests except the optional FormSubmit POST.
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   QUOTE FORM ENDPOINT
+   --------------------------------------------------------------------------
+   BUYER: swap YOUR-EMAIL-HERE below for the email that should receive quote
+   requests, e.g.:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   How to activate (one time):
+     1. Save script.js with your real email in the line above and redeploy.
+     2. Submit the quote form once yourself.
+     3. FormSubmit emails an activation link to that address — click it.
+     4. Every future quote request arrives as a formatted email. No
+        FormSubmit account or API key needed (free tier).
+
+   Until the email value is swapped in, the form runs in DEMO MODE: it still
+   validates every field and shows the styled success message, but nothing
+   is sent anywhere. That is intentional — it lets you preview the site
+   before wiring up email.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+document.addEventListener('DOMContentLoaded', function () {
+  initMobileNav();
+  initQuoteForms();
+  initFooterYear();
+});
+
+/* Mobile navigation ------------------------------------------------------ */
+function initMobileNav() {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (!toggle || !nav) return;
+
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+}
+
+/* Quote forms ------------------------------------------------------------ */
+function initQuoteForms() {
+  var forms = document.querySelectorAll('form[data-quote-form]');
+  forms.forEach(setupQuoteForm);
+}
+
+function setupQuoteForm(form) {
+  form.setAttribute('novalidate', 'novalidate');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearErrors(form);
+    var errors = validateQuoteForm(form);
+    if (errors.length) {
+      showErrors(form, errors);
+      var firstBad = form.querySelector('.field--invalid input, .field--invalid select, .field--invalid textarea');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+    submitQuoteForm(form);
+  });
+
+  // Clear a field's error as the visitor fixes it
+  form.addEventListener('input', function (e) {
+    var field = e.target.closest('.field');
+    if (field) field.classList.remove('field--invalid');
+  });
+  form.addEventListener('change', function (e) {
+    var field = e.target.closest('.field');
+    if (field) field.classList.remove('field--invalid');
+  });
+}
+
+function fieldValue(form, name) {
+  var el = form.querySelector('[name="' + name + '"]');
+  return el ? el.value.trim() : '';
+}
+
+function validateQuoteForm(form) {
+  var errors = []; // {name, message}
+
+  var name = fieldValue(form, 'name');
+  if (name.length < 2) {
+    errors.push({ name: 'name', message: 'Please enter your full name.' });
+  }
+
+  var phone = fieldValue(form, 'phone').replace(/\D/g, '');
+  if (phone.length < 10) {
+    errors.push({ name: 'phone', message: 'Please enter a valid 10-digit phone number.' });
+  }
+
+  var email = fieldValue(form, 'email');
+  if (!EMAIL_RE.test(email)) {
+    errors.push({ name: 'email', message: 'Please enter a valid email address.' });
+  }
+
+  var service = fieldValue(form, 'service');
+  if (!service) {
+    errors.push({ name: 'service', message: 'Please choose the service you need.' });
+  }
+
+  var zipEl = form.querySelector('[name="zip"]');
+  if (zipEl) {
+    var zip = zipEl.value.trim();
+    if (zip && !/^\d{5}(-\d{4})?$/.test(zip)) {
+      errors.push({ name: 'zip', message: 'ZIP code should be 5 digits.' });
+    }
+  }
+
+  var msgEl = form.querySelector('[name="message"]');
+  if (msgEl && msgEl.value.trim().length > 2000) {
+    errors.push({ name: 'message', message: 'Please keep your message under 2,000 characters.' });
+  }
+
+  return errors;
+}
+
+function clearErrors(form) {
+  form.querySelectorAll('.field--invalid').forEach(function (f) {
+    f.classList.remove('field--invalid');
+  });
+}
+
+function showErrors(form, errors) {
+  errors.forEach(function (err) {
+    var input = form.querySelector('[name="' + err.name + '"]');
+    if (!input) return;
+    var field = input.closest('.field');
+    if (!field) return;
+    field.classList.add('field--invalid');
+    var slot = field.querySelector('.error');
+    if (slot) slot.textContent = err.message;
+  });
+}
+
+function formDataObject(form) {
+  var data = {};
+  var els = form.querySelectorAll('[name]');
+  els.forEach(function (el) {
+    data[el.getAttribute('name')] = el.value.trim();
+  });
+  data._subject = 'New quote request — Volunteer Tree Service website';
+  return data;
+}
+
+function submitQuoteForm(form) {
+  var submitBtn = form.querySelector('button[type="submit"]');
+  var originalLabel = submitBtn ? submitBtn.textContent : '';
+
+  if (FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1) {
+    // DEMO MODE — no email wired up yet. Validate passed; show success.
+    showSuccess(form, true);
+    return;
+  }
+
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+  }
+
+  fetch(FORM_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(formDataObject(form))
+  }).then(function (resp) {
+    if (!resp.ok) throw new Error('bad response');
+    showSuccess(form, false);
+  }).catch(function () {
+    // Network or FormSubmit error: say so plainly and offer the phone.
+    var field = form.querySelector('.field');
+    if (field) {
+      field.classList.add('field--invalid');
+      var slot = field.querySelector('.error');
+      if (slot) slot.textContent = 'Something went wrong sending your request. Please call (615) 555-0147 instead — we answer fast.';
+    }
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalLabel;
+    }
+  });
+}
+
+function showSuccess(form, isDemo) {
+  var success = form.parentElement.querySelector('.form-success');
+  form.style.display = 'none';
+  if (success) {
+    var tag = success.querySelector('.demo-tag');
+    if (tag) tag.style.display = isDemo ? 'inline-block' : 'none';
+    success.classList.add('show');
+    success.setAttribute('tabindex', '-1');
+    success.focus({ preventScroll: false });
+  }
+}
+
+/* Footer year ------------------------------------------------------------ */
+function initFooterYear() {
+  document.querySelectorAll('[data-year]').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+16155550147">Call (615) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>
