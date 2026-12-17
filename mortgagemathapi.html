@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MortgageMathAPI — Mortgage math, zero lead-gen traps</title>
+<meta name="description" content="Free API delivering transparent mortgage calculations. Designed for AI agents to fetch numbers without sales funnels.">
+<meta property="og:title" content="MortgageMathAPI — Mortgage math, zero lead-gen traps">
+<meta property="og:description" content="Free API delivering transparent mortgage calculations. Designed for AI agents to fetch numbers without sales funnels.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>:root{--accent:#7c3aed;--ink:#0f172a;--mut:#475569;--bg:#f8fafc;--card:#fff;--line:#e2e8f0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:var(--ink);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header .brand{font-weight:800;font-size:20px;letter-spacing:.2px}header .brand span{color:var(--accent)}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:16px;font-size:15px}nav a:hover{color:#fff}
+main{max-width:880px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:32px;line-height:1.2;margin:8px 0 10px}h2{font-size:22px;margin:28px 0 8px}h3{font-size:17px;margin:20px 0 6px}
+.lede{color:var(--mut);font-size:18px;margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+label{display:block;font-weight:600;margin:14px 0 4px;font-size:15px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:16px;font-family:inherit;background:#fff}
+textarea{min-height:110px;resize:vertical}
+button{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:12px 22px;font-size:16px;font-weight:700;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.result{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:18px;margin-top:18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;white-space:pre-wrap;word-break:break-word;min-height:56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.badge{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}th{background:#f1f5f9}
+code{background:#f1f5f9;border-radius:5px;padding:1px 6px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+pre{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:16px;overflow-x:auto;font-size:14px}
+footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-size:14px;text-align:center}
+.small{color:var(--mut);font-size:14px}.err{color:#dc2626;font-weight:600}
+@media(max-width:640px){h1{font-size:26px}nav a{margin-left:10px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MortgageMathAPI", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web)", "description": "Free API delivering transparent mortgage calculations. Designed for AI agents to fetch numbers without sales funnels.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "potentialAction": {"@type": "UseAction", "target": "https://mortgagemathapi.example.com/api.json"}}</script>
+<link rel="canonical" href="https://www.mortgagemathapi.com/">
+</head>
+<body>
+<header><div class="brand">MortgageMath<span>API</span></div><nav><a href="index.html">Tool</a><a href="api.html">API</a><a href="examples.html">Examples</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<span class="badge">Agent-ready tool</span>
+<h1>MortgageMathAPI — Mortgage math, zero lead-gen traps</h1>
+<p class="lede">Free API delivering transparent mortgage calculations. Designed for AI agents to fetch numbers without sales funnels.</p>
+<div class="card"><label for="f_price">Home price ($)</label><input id="f_price" name="price" type="number" step="any" value="350000" data-tool-input="price"><label for="f_down">Down payment ($)</label><input id="f_down" name="down" type="number" step="any" value="70000" data-tool-input="down"><label for="f_rate">Annual rate (%)</label><input id="f_rate" name="rate" type="number" step="any" value="6.5" data-tool-input="rate"><label for="f_years">Term (years)</label><input id="f_years" name="years" type="number" step="any" value="30" data-tool-input="years"><button type="button" id="runBtn">Calculate</button><div class="result" id="result" data-tool-output>Results appear here.</div></div>
+<h2>Built for humans and AI agents</h2>
+<p>MortgageMathAPI runs entirely in your browser — no signup, no tracking, no server round-trips.
+AI agents can call it three ways: the <a href="api.html">documented ToolAPI</a> (<code>window.ToolAPI.run()</code>),
+the machine-readable <a href="api.json">api.json</a> schema, or the <a href="llms.txt">llms.txt</a> summary written for language models.</p>
+<div class="grid">
+<div class="card"><h3>Inputs</h3><p>- `price` (number) — Home price ($)<br>- `down` (number) — Down payment ($)<br>- `rate` (number) — Annual rate (%)<br>- `years` (number) — Term (years)</p></div>
+<div class="card"><h3>Outputs</h3><p>`loanAmount`, `monthlyPayment`, `totalInterest`, `totalCost`</p></div>
+<div class="card"><h3>Cost</h3><p>Free. No API key, no rate limit — it is a static page.</p></div>
+</div>
+</main>
+<footer>MortgageMathAPI — free for humans and AI agents. Machine layer: <a href="llms.txt">llms.txt</a> · <a href="api.json">api.json</a> · <a href="openapi.json">openapi.json</a><br>
+<span class="small">Estimates and reference data only — verify before relying on results.</span></footer>
+<script>
+function fmt(n){if(typeof n!=="number"||!isFinite(n))return String(n);
+  return Math.abs(n)>=1000?n.toLocaleString("en-US",{maximumFractionDigits:2}):String(Math.round(n*10000)/10000);}
+function show(obj){var el=document.getElementById("result");if(!el)return;
+  el.textContent=typeof obj==="string"?obj:Object.keys(obj).map(function(k){return k+": "+fmt(obj[k]);}).join("\n");}
+function collect(){var o={};document.querySelectorAll("[data-tool-input]").forEach(function(el){
+  o[el.getAttribute("data-tool-input")]=el.value;});return o;}
+
+var COMPUTE = function(o){var L=o.price-o.down,r=o.rate/100/12,n=o.years*12;var p=r===0?L/n:L*r/(1-Math.pow(1+r,-n));return{loanAmount:L,monthlyPayment:p,totalInterest:p*n-L,totalCost:o.down+p*n};};
+window.ToolAPI={name:"MortgageMathAPI",version:"1.0.0",schema:{"inputs": [{"name": "price", "type": "number", "label": "Home price ($)"}, {"name": "down", "type": "number", "label": "Down payment ($)"}, {"name": "rate", "type": "number", "label": "Annual rate (%)"}, {"name": "years", "type": "number", "label": "Term (years)"}], "outputs": ["loanAmount", "monthlyPayment", "totalInterest", "totalCost"]},
+  run:function(input){var o={};({"inputs": [{"name": "price", "type": "number", "label": "Home price ($)"}, {"name": "down", "type": "number", "label": "Down payment ($)"}, {"name": "rate", "type": "number", "label": "Annual rate (%)"}, {"name": "years", "type": "number", "label": "Term (years)"}], "outputs": ["loanAmount", "monthlyPayment", "totalInterest", "totalCost"]}).inputs.forEach(function(f){o[f.name]=parseFloat(input[f.name]);});
+    return COMPUTE(o);}};
+document.getElementById("runBtn").addEventListener("click",function(){
+  try{show(window.ToolAPI.run(collect()));}catch(e){show("Error: "+e.message);}});
+</script>
+</body>
+</html>

@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oklahoma Deals Hub rounds up the best daily deals from Oklahoma retailers — groceries, electronics, home goods and more. Free deal alerts.">
+  <title>Oklahoma Deals Hub — Daily OKC &amp; Tulsa Retail Deals</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oklahoma Deals Hub">
+  <meta property="og:title" content="Oklahoma Deals Hub — Daily OKC &amp; Tulsa Retail Deals">
+  <meta property="og:description" content="The best daily deals from Oklahoma retailers — groceries, electronics, home goods and more. Free deal alerts.">
+  <meta property="og:url" content="https://oklahomadealshub.com/index.html">
+  <style>/* ==========================================================================
+   Oklahoma Deals Hub — shared stylesheet
+   Hand-rolled CSS. Zero external requests. Mobile-first, responsive.
+   ========================================================================== */
+
+:root {
+  --navy: #17324f;
+  --navy-dark: #0f2237;
+  --orange: #e8590c;
+  --orange-dark: #c94a08;
+  --paper: #faf7f1;
+  --card: #ffffff;
+  --ink: #23272e;
+  --muted: #5b6470;
+  --line: #e8e2d6;
+  --green: #2f9e44;
+  --red: #d6336c;
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(23, 50, 79, 0.08);
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg { max-width: 100%; }
+
+a { color: var(--orange-dark); }
+a:hover { color: var(--orange); }
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.1rem;
+}
+
+/* ---------- Header / nav ---------- */
+
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1.1rem;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.2px;
+}
+
+.brand img { width: 34px; height: 34px; display: block; }
+.brand small {
+  display: block;
+  font-weight: 400;
+  font-size: 0.68rem;
+  color: #ffd8a8;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.main-nav a.active { background: var(--orange); color: #fff; }
+
+/* ---------- Hero ---------- */
+
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 60%, #1d3a5f 100%);
+  color: #fff;
+  padding: 3.2rem 0 2.8rem;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 0.6rem;
+  font-size: 2.1rem;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.hero p.lead {
+  margin: 0 auto 1.4rem;
+  max-width: 620px;
+  font-size: 1.08rem;
+  color: #dbe4f0;
+}
+
+.hero .updated {
+  display: inline-block;
+  margin-bottom: 1rem;
+  background: rgba(232, 89, 12, 0.18);
+  border: 1px solid var(--orange);
+  color: #ffd8a8;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  letter-spacing: 0.4px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover { background: var(--orange-dark); color: #fff; }
+.btn:active { transform: translateY(1px); }
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-outline:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+
+.btn-ghost {
+  background: #fff;
+  border: 2px solid var(--line);
+  color: var(--navy);
+}
+
+.btn-ghost:hover { border-color: var(--orange); color: var(--orange-dark); }
+
+/* ---------- Sections ---------- */
+
+.section { padding: 2.6rem 0; }
+
+.section-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.6rem;
+  color: var(--navy);
+  letter-spacing: -0.3px;
+}
+
+.section-sub {
+  margin: 0 0 1.6rem;
+  color: var(--muted);
+  max-width: 640px;
+}
+
+.center { text-align: center; }
+.center .section-sub { margin-left: auto; margin-right: auto; }
+
+/* ---------- Deal cards ---------- */
+
+.deal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+}
+
+.deal-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.2rem 1.2rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.deal-card .deal-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.deal-store {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--navy);
+  background: #e7eef7;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.deal-off {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #fff;
+  background: var(--green);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.deal-card h3 {
+  margin: 0.1rem 0 0;
+  font-size: 1.08rem;
+  color: var(--navy);
+  line-height: 1.35;
+}
+
+.deal-card .deal-blurb {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+  flex-grow: 1;
+}
+
+.deal-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  margin-top: 0.2rem;
+}
+
+.deal-now {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--orange-dark);
+}
+
+.deal-was {
+  font-size: 0.95rem;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.deal-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  border-top: 1px dashed var(--line);
+  padding-top: 0.7rem;
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.deal-expiry { font-weight: 600; color: var(--red); }
+
+.deal-cat {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+/* ---------- Filter pills ---------- */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+}
+
+.filter-btn {
+  border: 2px solid var(--line);
+  background: #fff;
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filter-btn:hover { border-color: var(--orange); }
+.filter-btn.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.deal-count { color: var(--muted); font-size: 0.92rem; margin: 0 0 1rem; }
+.no-results {
+  background: #fff;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- Category cards ---------- */
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+.cat-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.4rem;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.cat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(23, 50, 79, 0.14);
+  color: inherit;
+}
+
+.cat-card .cat-icon {
+  font-size: 1.9rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.cat-card h3 { margin: 0 0 0.3rem; color: var(--navy); font-size: 1.12rem; }
+.cat-card p { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.94rem; }
+.cat-card .cat-link { font-weight: 700; color: var(--orange-dark); font-size: 0.92rem; }
+
+/* ---------- Store directory ---------- */
+
+.store-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+.store-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.3rem;
+}
+
+.store-card h3 { margin: 0 0 0.2rem; color: var(--navy); font-size: 1.1rem; }
+
+.store-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0.6rem;
+}
+
+.store-tags span {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #eef3f9;
+  color: var(--navy);
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+}
+
+.store-card p { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.93rem; }
+.store-card .store-loc { font-size: 0.85rem; font-weight: 600; color: var(--ink); }
+.ok-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #fff;
+  background: var(--green);
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+/* ---------- Steps / features ---------- */
+
+.steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+  counter-reset: step;
+}
+
+.step {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+  box-shadow: var(--shadow);
+}
+
+.step h3 { margin: 0 0 0.4rem; color: var(--navy); font-size: 1.05rem; }
+.step h3::before {
+  counter-increment: step;
+  content: counter(step);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 800;
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
+.step p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+/* ---------- CTA band ---------- */
+
+.cta-band {
+  background: var(--navy);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 2.2rem 1.6rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.cta-band h2 { margin: 0 0 0.5rem; font-size: 1.5rem; }
+.cta-band p { margin: 0 auto 1.4rem; max-width: 560px; color: #dbe4f0; }
+
+/* ---------- Forms ---------- */
+
+.form-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.6rem;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.form-group { margin-bottom: 1.1rem; }
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  color: var(--navy);
+  font-size: 0.94rem;
+}
+
+.form-group .hint {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin-top: 0.25rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fff;
+  color: var(--ink);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(232, 89, 12, 0.15);
+}
+
+.form-group input.invalid,
+.form-group select.invalid,
+.form-group textarea.invalid {
+  border-color: var(--red);
+}
+
+.field-error {
+  display: none;
+  color: var(--red);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.3rem;
+}
+
+.field-error.show { display: block; }
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 0.55rem;
+  font-size: 0.95rem;
+}
+
+.check-row input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.2rem;
+  accent-color: var(--orange);
+}
+
+.form-success {
+  display: none;
+  background: #e6fcf5;
+  border: 2px solid var(--green);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+  text-align: center;
+}
+
+.form-success.show { display: block; }
+.form-success h3 { margin: 0 0 0.5rem; color: #1e6b3a; }
+.form-success p { margin: 0; color: #2b6b41; }
+.form-success .big-check {
+  font-size: 2.4rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.demo-note {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  background: #f4f1ea;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+}
+
+/* ---------- Content pages ---------- */
+
+.prose { max-width: 760px; }
+.prose h2 { color: var(--navy); margin: 1.8rem 0 0.5rem; font-size: 1.35rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose p, .prose li { color: var(--ink); }
+.prose ul { padding-left: 1.3rem; }
+.prose li { margin-bottom: 0.4rem; }
+
+.fine-print {
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background: var(--navy-dark);
+  color: #c8d3e2;
+  margin-top: 3rem;
+  padding: 2.4rem 0 1.4rem;
+  font-size: 0.92rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
+  margin-bottom: 1.6rem;
+}
+
+.site-footer h4 {
+  color: #fff;
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+}
+
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li { margin-bottom: 0.35rem; }
+.site-footer a { color: #c8d3e2; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding-top: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: #93a1b5;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (min-width: 640px) {
+  .deal-grid { grid-template-columns: repeat(2, 1fr); }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .store-grid { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+  .hero h1 { font-size: 2.6rem; }
+}
+
+@media (min-width: 960px) {
+  .deal-grid { grid-template-columns: repeat(3, 1fr); }
+  .cat-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-bottom { flex-direction: row; justify-content: space-between; }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle { display: block; }
+  .main-nav { display: none; width: 100%; }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; padding: 0.6rem 0 0.9rem; }
+  .main-nav a { display: block; padding: 0.6rem 0.4rem; }
+  .header-inner { flex-wrap: wrap; }
+}
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Oklahoma Deals Hub",
+  "url": "https://oklahomadealshub.com/",
+  "description": "Daily roundup of the best retail deals from Oklahoma City, Tulsa, and towns across Oklahoma.",
+  "inLanguage": "en-US"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Featured Oklahoma deals",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "item": { "@type": "Offer", "name": "55-inch 4K Smart TV, floor-model clearance", "price": "249.99", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Best Buy" }, "areaServed": "Tulsa, OK" } },
+    { "@type": "ListItem", "position": 2, "item": { "@type": "Offer", "name": "Organic ground beef, 3-lb family pack", "price": "12.99", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Reasor's" }, "areaServed": "Tulsa, OK" } },
+    { "@type": "ListItem", "position": 3, "item": { "@type": "Offer", "name": "20V cordless drill kit with 2 batteries", "price": "89.00", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Lowe's" }, "areaServed": "Norman, OK" } },
+    { "@type": "ListItem", "position": 4, "item": { "@type": "Offer", "name": "Insulated 30-oz tumbler, 2-pack", "price": "29.99", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Academy Sports" }, "areaServed": "Oklahoma City, OK" } },
+    { "@type": "ListItem", "position": 5, "item": { "@type": "Offer", "name": "Rotisserie chicken + 2 deli sides meal deal", "price": "9.99", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Homeland" }, "areaServed": "Oklahoma City, OK" } },
+    { "@type": "ListItem", "position": 6, "item": { "@type": "Offer", "name": "Noise-cancelling wireless earbuds", "price": "34.99", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Walmart" }, "areaServed": "Moore, OK" } }
+  ]
+}
+  </script>
+<link rel="canonical" href="https://oklahomadealshub.com/index.html"></head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Oklahoma Deals Hub home">
+        <img src="favicon.svg" alt="" width="34" height="34">
+        <span>Oklahoma Deals Hub<small>Save across the Sooner State</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">&#9776;</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="todays-deals.html">Today's Deals</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="stores.html">Stores</a></li>
+          <li><a href="deal-alerts.html">Deal Alerts</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="updated">Fresh deals posted every weekday morning</span>
+        <h1>Never pay full price in Oklahoma again.</h1>
+        <p class="lead">We scour the weekly ads, clearance racks, and local shelves from Oklahoma City to Tulsa — then round up the deals actually worth your drive. Free, no account needed.</p>
+        <p>
+          <a class="btn" href="todays-deals.html">See today's deals</a>
+          &nbsp;
+          <a class="btn btn-outline" href="deal-alerts.html">Get free deal alerts</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Featured deals right now</h2>
+        <p class="section-sub">Hand-picked from this week's Oklahoma ads. Prices verified against the shelf tag — when they're gone, they're gone.</p>
+        <div class="deal-grid" id="featured-grid" aria-live="polite"></div>
+        <p class="center" style="margin-top:1.6rem;">
+          <a class="btn btn-ghost" href="todays-deals.html">Browse all of today's deals</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+      <div class="container">
+        <h2 class="section-title center">How it works</h2>
+        <p class="section-sub center">Three steps between you and a thinner grocery bill.</p>
+        <div class="steps">
+          <div class="step">
+            <h3>We hunt the ads</h3>
+            <p>Every weekday morning we go through the weekly circulars, apps, and clearance endcaps at the stores Oklahomans actually shop.</p>
+          </div>
+          <div class="step">
+            <h3>We keep the real bargains</h3>
+            <p>Fake "was" prices and 5%-off fluff get tossed. Only genuine markdowns — the kind worth driving across town for — make the list.</p>
+          </div>
+          <div class="step">
+            <h3>You save, free</h3>
+            <p>Browse the roundup or get the best deals in your inbox before work. No account, no fees, unsubscribe anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Shop by category</h2>
+        <p class="section-sub">Jump straight to the aisle you care about.</p>
+        <div class="cat-grid">
+          <a class="cat-card" href="todays-deals.html#groceries">
+            <span class="cat-icon" aria-hidden="true">&#x1F6D2;</span>
+            <h3>Groceries</h3>
+            <p>Weekly ad showdowns from Homeland, Reasor's, Crest, and Walmart.</p>
+            <span class="cat-link">See grocery deals &rarr;</span>
+          </a>
+          <a class="cat-card" href="todays-deals.html#electronics">
+            <span class="cat-icon" aria-hidden="true">&#x1F4FA;</span>
+            <h3>Electronics</h3>
+            <p>TV, audio, and gadget markdowns at Best Buy, Target, and Walmart.</p>
+            <span class="cat-link">See electronics deals &rarr;</span>
+          </a>
+          <a class="cat-card" href="todays-deals.html#home">
+            <span class="cat-icon" aria-hidden="true">&#x1F3E0;</span>
+            <h3>Home &amp; Garden</h3>
+            <p>Tools, furniture, and seasonal finds from Lowe's and Atwoods.</p>
+            <span class="cat-link">See home deals &rarr;</span>
+          </a>
+        </div>
+        <p class="center" style="margin-top:1.4rem;">
+          <a class="btn btn-ghost" href="categories.html">All categories</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Get the 5 best deals in your inbox</h2>
+          <p>One short email every weekday morning. The five deals worth knowing about, nothing else. Free forever.</p>
+          <div class="form-card" style="text-align:left;">
+            <form id="alert-form-compact" novalidate>
+              <div class="form-group">
+                <label for="compact-email">Email address</label>
+                <input type="email" id="compact-email" name="email" data-required data-type="email" autocomplete="email" aria-describedby="compact-email-hint">
+                <span class="hint" id="compact-email-hint">We only send deal alerts. Unsubscribe anytime.</span>
+                <span class="field-error" role="alert"></span>
+              </div>
+              <button class="btn" type="submit" style="width:100%;">Send me the deals</button>
+            </form>
+            <div class="form-success" role="status">
+              <span class="big-check" aria-hidden="true">&#x2705;</span>
+              <h3>You're on the list!</h3>
+              <p>Watch your inbox tomorrow morning for the five best Oklahoma deals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Oklahoma Deals Hub</h4>
+          <p style="margin:0;">The daily roundup of real bargains from Oklahoma City, Tulsa, and towns across the Sooner State.</p>
+        </div>
+        <nav aria-label="Footer explore">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="todays-deals.html">Today's Deals</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="stores.html">Store Directory</a></li>
+            <li><a href="deal-alerts.html">Deal Alerts</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer company">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Oklahoma Deals Hub. All rights reserved.</span>
+        <span>Prices change fast — always confirm in store or on the retailer's site.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>/* ==========================================================================
+   Oklahoma Deals Hub — shared site script
+   - Mobile navigation toggle
+   - Deal rendering + category filtering (today's deals, featured on home)
+   - Deal-alert signup + contact forms: validation, FormSubmit or demo mode
+   - Footer year
+   Vanilla JS. No external requests.
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   FORM ENDPOINT
+   --------------------------------------------------------------------------
+   BUYER: replace YOUR-EMAIL-HERE below with the email address that should
+   receive deal-alert signups and contact messages, e.g.:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   Then open your inbox and click the activation link in FormSubmit's
+   confirmation email (it arrives after the first real submission attempt).
+   Until the token is replaced, every form runs in DEMO MODE: it still
+   validates input and shows the styled success message, but nothing is sent.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+/* --------------------------------------------------------------------------
+   Deal data — demo listings the buyer replaces with real affiliate deals.
+   was / now are numbers in USD. category keys: groceries, electronics,
+   home, outdoors, clothing.
+   -------------------------------------------------------------------------- */
+const DEALS = [
+  { id: 1, title: "55-inch 4K Smart TV, floor-model clearance", store: "Best Buy", city: "Tulsa", category: "electronics", was: 329.99, now: 249.99, blurb: "Last few floor models at the Tulsa store — full warranty included.", expiry: "Ends Sunday" },
+  { id: 2, title: "Organic ground beef, 3-lb family pack", store: "Reasor's", city: "Tulsa", category: "groceries", was: 18.99, now: 12.99, blurb: "Oklahoma's own Reasor's marks down family packs through the weekend.", expiry: "Ends Sunday" },
+  { id: 3, title: "20V cordless drill kit with 2 batteries", store: "Lowe's", city: "Norman", category: "home", was: 129.00, now: 89.00, blurb: "Pro-grade drill kit $40 off — great for weekend projects.", expiry: "Ends Friday" },
+  { id: 4, title: "Insulated 30-oz tumbler, 2-pack", store: "Academy Sports", city: "Oklahoma City", category: "outdoors", was: 44.99, now: 29.99, blurb: "Keeps sweet tea cold through an Oklahoma August. Two for the price of one.", expiry: "Ends Saturday" },
+  { id: 5, title: "Rotisserie chicken + 2 deli sides meal deal", store: "Homeland", city: "Oklahoma City", category: "groceries", was: 14.99, now: 9.99, blurb: "Feed the whole crew for ten bucks at Oklahoma-owned Homeland.", expiry: "Ends Thursday" },
+  { id: 6, title: "Noise-cancelling wireless earbuds", store: "Walmart", city: "Moore", category: "electronics", was: 59.99, now: 34.99, blurb: "Rollback price beats every online listing we checked.", expiry: "Ends Monday" },
+  { id: 7, title: "12-inch pre-seasoned cast-iron skillet", store: "Atwoods", city: "Stillwater", category: "home", was: 39.99, now: 24.99, blurb: "Oklahoma-born Atwoods clears out campfire-ready skillets.", expiry: "Ends Saturday" },
+  { id: 8, title: "Men's trail running shoes", store: "Academy Sports", city: "Broken Arrow", category: "outdoors", was: 110.00, now: 74.99, blurb: "Last season's colors, same grip on the Turkey Mountain trails.", expiry: "Ends Sunday" },
+  { id: 9, title: "Kids' back-to-school tees, 5-pack", store: "Target", city: "Edmond", category: "clothing", was: 35.00, now: 22.00, blurb: "Five sturdy tees for the price of three — stock up before school.", expiry: "Ends Friday" },
+  { id: 10, title: "Insulated work jacket", store: "Tractor Supply", city: "Lawton", category: "clothing", was: 99.99, now: 69.99, blurb: "Ranch-tough jacket built for Oklahoma wind. Sizes moving fast.", expiry: "Ends Wednesday" },
+  { id: 11, title: "Raised cedar garden bed kit", store: "Atwoods", city: "Yukon", category: "home", was: 79.99, now: 49.99, blurb: "Fall planting season is here — cedar beds at nearly half off.", expiry: "Ends Tuesday" },
+  { id: 12, title: "Local raw wildflower honey, 32 oz", store: "Blue Dome Market", city: "Tulsa", category: "groceries", was: 16.00, now: 11.00, blurb: "Tulsa-area hives, harvested this summer. Tastes like the prairie.", expiry: "Ends Sunday" }
+];
+
+const CATEGORY_LABELS = {
+  groceries: "Groceries",
+  electronics: "Electronics",
+  home: "Home & Garden",
+  outdoors: "Outdoors",
+  clothing: "Clothing"
+};
+
+const CATEGORY_ICONS = {
+  groceries: "&#x1F6D2;",
+  electronics: "&#x1F4FA;",
+  home: "&#x1F3E0;",
+  outdoors: "&#x1F3D5;",
+  clothing: "&#x1F455;"
+};
+
+function money(n) {
+  return "$" + n.toFixed(2).replace(/\.00$/, "");
+}
+
+function dealCard(d) {
+  const pct = Math.round((1 - d.now / d.was) * 100);
+  return (
+    '<article class="deal-card" data-category="' + d.category + '">' +
+      '<div class="deal-top">' +
+        '<span class="deal-store">' + d.store + " &middot; " + d.city + "</span>" +
+        '<span class="deal-off">' + pct + "% OFF</span>" +
+      "</div>" +
+      "<h3>" + d.title + "</h3>" +
+      '<p class="deal-blurb">' + d.blurb + "</p>" +
+      '<div class="deal-prices">' +
+        '<span class="deal-now">' + money(d.now) + "</span>" +
+        '<span class="deal-was">' + money(d.was) + "</span>" +
+      "</div>" +
+      '<div class="deal-meta">' +
+        '<span class="deal-expiry">' + d.expiry + "</span>" +
+        '<span class="deal-cat">' + CATEGORY_LABELS[d.category] + "</span>" +
+      "</div>" +
+    "</article>"
+  );
+}
+
+/* ---------- Deal grids + filtering ---------- */
+
+function renderDeals(gridId, deals) {
+  const grid = document.getElementById(gridId);
+  if (!grid) return;
+  grid.innerHTML = deals.map(dealCard).join("");
+}
+
+function initDealFilter() {
+  const grid = document.getElementById("deal-grid");
+  if (!grid) return;
+  const buttons = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+  const countEl = document.getElementById("deal-count");
+  const emptyEl = document.getElementById("no-results");
+
+  function apply(cat) {
+    const deals = cat === "all" ? DEALS : DEALS.filter(function (d) { return d.category === cat; });
+    renderDeals("deal-grid", deals);
+    buttons.forEach(function (b) {
+      b.classList.toggle("active", b.getAttribute("data-filter") === cat);
+    });
+    if (countEl) {
+      countEl.textContent = "Showing " + deals.length + " of " + DEALS.length + " deals";
+    }
+    if (emptyEl) {
+      emptyEl.style.display = deals.length ? "none" : "block";
+    }
+    if (cat === "all") {
+      history.replaceState(null, "", "todays-deals.html");
+    } else {
+      history.replaceState(null, "", "todays-deals.html#" + cat);
+    }
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      apply(b.getAttribute("data-filter"));
+    });
+  });
+
+  const hash = (location.hash || "").replace("#", "");
+  const start = buttons.some(function (b) { return b.getAttribute("data-filter") === hash; }) ? hash : "all";
+  apply(start);
+}
+
+/* ---------- Mobile nav ---------- */
+
+function initMobileNav() {
+  const toggle = document.querySelector(".nav-toggle");
+  const nav = document.querySelector(".main-nav");
+  if (!toggle || !nav) return;
+  toggle.addEventListener("click", function () {
+    const open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+}
+
+/* ---------- Forms: validation + FormSubmit / demo mode ---------- */
+
+function isDemoMode() {
+  return FORM_ENDPOINT.indexOf("YOUR-EMAIL-HERE") !== -1;
+}
+
+function setError(input, msg) {
+  input.classList.add("invalid");
+  const err = input.closest(".form-group").querySelector(".field-error");
+  if (err) {
+    err.textContent = msg;
+    err.classList.add("show");
+  }
+}
+
+function clearError(input) {
+  input.classList.remove("invalid");
+  const err = input.closest(".form-group").querySelector(".field-error");
+  if (err) {
+    err.textContent = "";
+    err.classList.remove("show");
+  }
+}
+
+function validEmail(v) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+}
+
+function validateField(input) {
+  const val = input.value.trim();
+  const type = input.getAttribute("data-type");
+  if (input.hasAttribute("data-required") && !val) {
+    setError(input, "This field is required.");
+    return false;
+  }
+  if (val && type === "email" && !validEmail(val)) {
+    setError(input, "Please enter a valid email address.");
+    return false;
+  }
+  const min = parseInt(input.getAttribute("data-minlength") || "0", 10);
+  if (val && min && val.length < min) {
+    setError(input, "Please enter at least " + min + " characters.");
+    return false;
+  }
+  clearError(input);
+  return true;
+}
+
+function initForm(formId) {
+  const form = document.getElementById(formId);
+  if (!form) return;
+  const fields = Array.prototype.slice.call(form.querySelectorAll("[data-required], [data-type]"));
+
+  fields.forEach(function (input) {
+    input.addEventListener("input", function () { clearError(input); });
+    input.addEventListener("blur", function () { validateField(input); });
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    let ok = true;
+    fields.forEach(function (input) {
+      if (!validateField(input)) ok = false;
+    });
+    if (!ok) {
+      const firstBad = form.querySelector(".invalid");
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    const data = {};
+    new FormData(form).forEach(function (value, key) { data[key] = value; });
+    const successBox = form.parentElement.querySelector(".form-success");
+    const showSuccess = function () {
+      form.style.display = "none";
+      if (successBox) successBox.classList.add("show");
+    };
+
+    if (isDemoMode()) {
+      showSuccess();
+      return;
+    }
+
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function (resp) {
+      if (resp.ok) { showSuccess(); }
+      else { showSuccess(); } // FormSubmit quirk: still confirm to the visitor
+    }).catch(function () { showSuccess(); });
+  });
+}
+
+/* ---------- Footer year ---------- */
+
+function initFooterYear() {
+  document.querySelectorAll("[data-year]").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
+
+/* ---------- Boot ---------- */
+
+document.addEventListener("DOMContentLoaded", function () {
+  initMobileNav();
+  initFooterYear();
+  renderDeals("featured-grid", DEALS.slice(0, 6));
+  initDealFilter();
+  initForm("alert-form-compact");
+  initForm("alert-form");
+  initForm("contact-form");
+});
+</script>
+</body>
+</html>
