@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gulf Shield Pest Control keeps Tampa homes pest-free year-round. Termite, mosquito & general pest plans from $169. Free quote — call (813) 555-0147.">
+  <title>Pest Control in Tampa, FL | Gulf Shield Pest Control</title>
+  <link rel="canonical" href="https://gulfshieldpestcontrol.com/index.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gulf Shield Pest Control">
+  <meta property="og:title" content="Pest Control in Tampa, FL | Gulf Shield Pest Control">
+  <meta property="og:description" content="Termite, mosquito & general pest control in Tampa, FL from $169. Free inspections, no contracts, re-treat guarantee.">
+  <meta property="og:url" content="https://gulfshieldpestcontrol.com/index.html">
+  <style>/* ==========================================================================
+   Gulf Shield Pest Control — Tampa, FL — shared stylesheet
+   Palette: shield green #2f7d5f (darkened #26694f for small text/buttons)
+            deep bay #1f3542 · sand #faf7ef · line #e6ddc8 · amber #e9a23b
+   Contrast notes (WCAG AA, computed 2026-10-01): body text #1f3542 on #faf7ef
+   = 11.92:1 (AAA). Buttons/small text: sand #faf7ef on #26694f = 6.10:1 (AA).
+   Sand on footer #152630 = 14.51:1 (AAA). Brand green #2f7d5f on sand =
+   4.65:1, so it is used ONLY for large headings (>=24px), gradients, and
+   decorative SVG shapes — never body copy or small text.
+   No external requests: system font stack, inline SVG only.
+   ========================================================================== */
+
+:root {
+  --green: #2f7d5f;
+  --green-btn: #26694f;
+  --green-deep: #1c5240;
+  --green-tint: #e6f0ea;
+  --bay: #1f3542;
+  --bay-deep: #152630;
+  --ink: #24353f;
+  --sand: #faf7ef;
+  --sand-deep: #f3ecda;
+  --line: #e6ddc8;
+  --amber: #e9a23b;
+  --success: #1e7a46;
+  --error: #b3261e;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(31, 53, 66, 0.10);
+  --shadow-sm: 0 4px 14px rgba(31, 53, 66, 0.08);
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-display: Georgia, "Times New Roman", "Noto Serif", serif;
+  --max-w: 1140px;
+}
+
+/* Reset & base ---------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--sand);
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--bay);
+  line-height: 1.22;
+  margin-top: 0;
+}
+
+h1 { font-size: clamp(2rem, 4.5vw, 2.9rem); margin-bottom: 0.9rem; }
+h2 { font-size: clamp(1.5rem, 3vw, 2.05rem); margin-bottom: 0.8rem; }
+h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+
+p { margin: 0 0 1rem; }
+
+a { color: var(--green-btn); }
+a:hover { color: var(--green-deep); }
+
+.lead { font-size: 1.2rem; color: var(--bay); }
+
+.skip-link {
+  position: absolute; left: -9999px; top: 0;
+  background: var(--bay); color: #fff; padding: 0.6rem 1rem; z-index: 100;
+  border-radius: 0 0 8px 0;
+}
+.skip-link:focus { left: 0; }
+
+/* Layout ---------------------------------------------------------------- */
+.wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 1.25rem; }
+
+.section { padding: 3.5rem 0; }
+.section-tight { padding: 2.25rem 0; }
+
+.section-head { max-width: 720px; margin-bottom: 2rem; }
+.section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+.kicker {
+  display: inline-block; font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--green-btn);
+  margin-bottom: 0.5rem;
+}
+
+/* Top ribbon ------------------------------------------------------------ */
+.top-ribbon {
+  background: var(--bay-deep); color: #fff;
+  font-size: 0.95rem; text-align: center; padding: 0.55rem 1rem;
+}
+.top-ribbon a { color: #fff; font-weight: 700; text-decoration: none; }
+.top-ribbon a:hover { text-decoration: underline; }
+
+/* Header & nav ---------------------------------------------------------- */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(250, 247, 239, 0.97);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(6px);
+}
+
+.header-inner {
+  max-width: var(--max-w); margin: 0 auto; padding: 0.7rem 1.25rem;
+  display: flex; align-items: center; gap: 1rem;
+}
+
+.brand { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; }
+.brand-name {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
+  color: var(--bay); line-height: 1.2;
+}
+.brand-name small {
+  display: block; font-family: var(--font-body); font-weight: 600;
+  font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--green-btn);
+}
+
+.main-nav { margin-left: auto; }
+.main-nav ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; align-items: center; gap: 1.1rem;
+}
+.main-nav a {
+  text-decoration: none; color: var(--bay); font-weight: 600; font-size: 0.98rem;
+  padding: 0.4rem 0.1rem; border-bottom: 2px solid transparent;
+}
+.main-nav a:hover { color: var(--green-btn); }
+.main-nav a[aria-current="page"] { color: var(--green-btn); border-bottom-color: var(--green); }
+
+.nav-toggle {
+  display: none; margin-left: auto; background: none; border: 1px solid var(--line);
+  border-radius: 10px; padding: 0.5rem 0.65rem; cursor: pointer; color: var(--bay);
+}
+
+/* Buttons --------------------------------------------------------------- */
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700;
+  border-radius: 999px; padding: 0.85rem 1.7rem; font-size: 1.02rem;
+  border: 2px solid transparent; cursor: pointer; line-height: 1.3;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+.btn-primary { background: var(--green-btn); color: #fff; box-shadow: var(--shadow-sm); }
+.btn-primary:hover { background: var(--green-deep); color: #fff; transform: translateY(-1px); }
+.btn-outline { background: transparent; color: var(--green-btn); border-color: var(--green-btn); }
+.btn-outline:hover { background: var(--green-tint); color: var(--green-deep); }
+.btn-light { background: #fff; color: var(--green-btn); }
+.btn-light:hover { background: var(--green-tint); color: var(--green-deep); }
+.btn-block { display: block; width: 100%; text-align: center; }
+.btn-small { padding: 0.6rem 1.15rem; font-size: 0.95rem; }
+
+/* Hero ------------------------------------------------------------------ */
+.hero {
+  position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(135deg, #1c5240 0%, #26694f 45%, #2f7d5f 100%);
+}
+.hero-inner {
+  max-width: var(--max-w); margin: 0 auto; padding: 4.5rem 1.25rem;
+  display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 2.5rem; align-items: center;
+  position: relative; z-index: 2;
+}
+.hero h1 { color: #fff; margin-bottom: 1rem; }
+.hero .lead { color: #eef5f1; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.4rem 0; }
+.hero-badges span {
+  background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255,255,255,0.28);
+  border-radius: 999px; padding: 0.35rem 0.9rem; font-size: 0.88rem; font-weight: 600;
+}
+.hero-cta { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 1.2rem; }
+.hero-art { position: relative; }
+.hero-wave {
+  position: absolute; bottom: -1px; left: 0; right: 0; z-index: 1;
+  color: var(--sand);
+}
+
+/* Quote card (hero + standalone) ---------------------------------------- */
+.quote-card {
+  background: #fff; border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 1.6rem; color: var(--ink);
+}
+.quote-card h2, .quote-card h3 { margin-bottom: 0.4rem; }
+.quote-card > p { font-size: 0.95rem; color: #47616f; margin-bottom: 1.1rem; }
+
+.field { margin-bottom: 1rem; }
+.field label { display: block; font-weight: 700; font-size: 0.92rem; margin-bottom: 0.35rem; color: var(--bay); }
+.field label .req { color: var(--error); }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 0.75rem 0.85rem; font-size: 1rem; font-family: inherit;
+  border: 2px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink);
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(47, 125, 95, 0.18);
+}
+.field textarea { min-height: 110px; resize: vertical; }
+.field-hint { font-size: 0.85rem; color: #5d7683; margin-top: 0.3rem; }
+.field-error {
+  display: none; font-size: 0.87rem; font-weight: 600; color: var(--error);
+  margin-top: 0.3rem;
+}
+.field.invalid input, .field.invalid select, .field.invalid textarea {
+  border-color: var(--error); background: #fdf3f2;
+}
+.field.invalid .field-error { display: block; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.form-success {
+  display: none; text-align: center; padding: 1.5rem 0.5rem;
+}
+.form-success.show { display: block; }
+.demo-pill {
+  display: none; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; background: #fff3d6; color: #7a5200;
+  border: 1px solid #e9a23b; border-radius: 999px; padding: 0.25rem 0.8rem;
+  margin-bottom: 0.9rem;
+}
+.form-success h3 { color: var(--green-deep); }
+.form-success p { color: #47616f; }
+
+.form-fail {
+  display: none; margin-top: 1rem; padding: 0.9rem 1.1rem;
+  background: #fdf3f2; border: 2px solid var(--error); border-radius: 10px;
+  color: #7c1d18; font-size: 0.94rem;
+}
+.form-fail.show { display: block; }
+
+/* Cards ----------------------------------------------------------------- */
+.card-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem;
+}
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.6rem; box-shadow: var(--shadow-sm);
+  display: flex; flex-direction: column;
+}
+.card .icon { margin-bottom: 0.9rem; }
+.card h3 { margin-bottom: 0.4rem; }
+.card p { font-size: 0.97rem; color: #47616f; flex-grow: 1; }
+.card .card-link { font-weight: 700; text-decoration: none; margin-top: 0.8rem; }
+.card .card-link:hover { text-decoration: underline; }
+.card .price { font-weight: 700; color: var(--green-btn); font-size: 1.02rem; }
+
+/* Steps ----------------------------------------------------------------- */
+.steps {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem;
+  counter-reset: step;
+}
+.step {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.5rem; position: relative;
+}
+.step::before {
+  counter-increment: step; content: counter(step);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.2rem; height: 2.2rem; border-radius: 50%;
+  background: var(--green-btn); color: #fff; font-weight: 800;
+  margin-bottom: 0.8rem; font-size: 1.1rem;
+}
+.step h3 { font-size: 1.1rem; }
+.step p { font-size: 0.95rem; color: #47616f; margin-bottom: 0; }
+
+/* Split / feature blocks ------------------------------------------------- */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
+.split.rev > :first-child { order: 2; }
+.split.rev > :last-child { order: 1; }
+
+.check-list { list-style: none; margin: 1.2rem 0 0; padding: 0; }
+.check-list li {
+  position: relative; padding-left: 2rem; margin-bottom: 0.7rem; font-size: 1rem;
+}
+.check-list li::before {
+  content: ""; position: absolute; left: 0; top: 0.28rem;
+  width: 1.1rem; height: 1.1rem; border-radius: 50%;
+  background: var(--green-tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6.5 11.2 3.4 8.1l-1.2 1.2 4.3 4.3 7.3-8.5-1.3-1.1z' fill='%2326694f'/%3E%3C/svg%3E") center/70% no-repeat;
+}
+
+.panel {
+  background: var(--green-tint); border: 1px solid #cfe0d5;
+  border-radius: var(--radius); padding: 1.8rem;
+}
+
+/* Price table ------------------------------------------------------------ */
+.price-table {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem;
+  margin-top: 2rem;
+}
+.price-card {
+  background: #fff; border: 2px solid var(--line); border-radius: var(--radius);
+  padding: 1.8rem; text-align: center; box-shadow: var(--shadow-sm);
+  display: flex; flex-direction: column;
+}
+.price-card.featured { border-color: var(--green); box-shadow: var(--shadow); position: relative; }
+.price-card .plan-flag {
+  position: absolute; top: -0.85rem; left: 50%; transform: translateX(-50%);
+  background: var(--green-btn); color: #fff; font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase; padding: 0.25rem 0.9rem;
+  border-radius: 999px; white-space: nowrap;
+}
+.price-card h3 { margin-bottom: 0.2rem; }
+.price-card .price { font-family: var(--font-display); font-size: 2rem; color: var(--green-deep); margin: 0.4rem 0; }
+.price-card .price small { font-size: 0.95rem; font-family: var(--font-body); color: #47616f; }
+.price-card ul { list-style: none; margin: 1rem 0 1.4rem; padding: 0; text-align: left; font-size: 0.95rem; }
+.price-card li { padding: 0.35rem 0 0.35rem 1.6rem; position: relative; color: #47616f; }
+.price-card li::before {
+  content: "✓"; position: absolute; left: 0.3rem; color: var(--green-btn); font-weight: 800;
+}
+.price-card .btn { margin-top: auto; }
+
+/* FAQ accordion ---------------------------------------------------------- */
+.faq { max-width: 800px; margin: 0 auto; }
+.faq-item {
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  margin-bottom: 0.8rem; overflow: hidden;
+}
+.faq-q {
+  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
+  padding: 1.1rem 1.3rem; font-size: 1.02rem; font-weight: 700; color: var(--bay);
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  font-family: inherit;
+}
+.faq-q .faq-toggle { flex-shrink: 0; font-size: 1.3rem; color: var(--green-btn); font-weight: 400; }
+.faq-a { display: none; padding: 0 1.3rem 1.2rem; color: #47616f; }
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-toggle { transform: rotate(45deg); }
+
+/* CTA band --------------------------------------------------------------- */
+.cta-band {
+  background: linear-gradient(135deg, var(--bay-deep), var(--bay) 60%, #2b4a5c);
+  color: #fff; border-radius: 20px; padding: 3rem 2.5rem; text-align: center;
+  position: relative; overflow: hidden;
+}
+.cta-band h2 { color: #fff; }
+.cta-band p { color: #dce8ee; max-width: 640px; margin-left: auto; margin-right: auto; }
+.cta-band .hero-cta { justify-content: center; }
+.cta-band a.phone { color: #fff; font-weight: 800; font-size: 1.4rem; text-decoration: none; }
+.cta-band a.phone:hover { text-decoration: underline; }
+
+/* Area list -------------------------------------------------------------- */
+.area-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.area-card {
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  padding: 1.2rem 1.3rem; box-shadow: var(--shadow-sm);
+}
+.area-card h3 { font-size: 1.08rem; margin-bottom: 0.3rem; }
+.area-card p { font-size: 0.93rem; color: #47616f; margin-bottom: 0; }
+
+/* Team / values ----------------------------------------------------------- */
+.value-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+.value-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.6rem; box-shadow: var(--shadow-sm);
+}
+.value-card h3 { color: var(--green-deep); }
+
+/* Footer ----------------------------------------------------------------- */
+.site-footer { background: var(--bay-deep); color: #cfdde4; margin-top: 3rem; }
+.footer-inner {
+  max-width: var(--max-w); margin: 0 auto; padding: 3rem 1.25rem 1.5rem;
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2rem;
+}
+.site-footer h3, .site-footer h4 { color: #fff; font-size: 1.05rem; margin-bottom: 0.7rem; font-family: var(--font-body); }
+.footer-brand p { font-size: 0.93rem; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li { margin-bottom: 0.45rem; font-size: 0.95rem; }
+.site-footer a { color: #cfdde4; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.14); margin-top: 2rem; padding-top: 1.2rem;
+  font-size: 0.85rem; color: #9db4bf; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem;
+  justify-content: space-between;
+}
+
+/* Breadcrumb ------------------------------------------------------------- */
+.crumbs { font-size: 0.88rem; color: #5d7683; margin-bottom: 1.2rem; }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.crumbs .sep { margin: 0 0.4rem; }
+
+/* Page hero (interior) ---------------------------------------------------- */
+.page-hero {
+  background: linear-gradient(135deg, #1c5240, #2f7d5f);
+  color: #fff; padding: 3rem 0 3.5rem; position: relative; overflow: hidden;
+}
+.page-hero h1 { color: #fff; }
+.page-hero p { color: #eef5f1; max-width: 700px; }
+.page-hero .crumbs { color: #cfe0d5; }
+.page-hero .crumbs a { color: #fff; }
+
+/* Responsive -------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; padding: 3rem 1.25rem 4.5rem; }
+  .hero-art { display: none; }
+  .card-grid, .price-table { grid-template-columns: 1fr 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+  .area-grid { grid-template-columns: 1fr 1fr; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .nav-toggle { display: inline-block; }
+  .main-nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    background: var(--sand); border-bottom: 1px solid var(--line);
+    padding: 0.5rem 1.25rem 1rem; margin: 0;
+  }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; align-items: stretch; gap: 0.1rem; }
+  .main-nav a { display: block; padding: 0.6rem 0.2rem; border-bottom: 1px solid var(--line); }
+  .main-nav a[aria-current="page"] { border-bottom: 1px solid var(--green); }
+  .site-header { position: relative; }
+  .header-inner { position: relative; }
+}
+
+@media (max-width: 560px) {
+  .card-grid, .price-table, .steps, .area-grid, .value-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .section { padding: 2.5rem 0; }
+  .cta-band { padding: 2.2rem 1.4rem; }
+}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PestControlService",
+    "name": "Gulf Shield Pest Control",
+    "description": "Pest control in Tampa, FL: termite treatment, mosquito reduction, and quarterly general pest plans.",
+    "telephone": "+1-813-555-0147",
+    "email": "hello@gulfshieldpestcontrol.com",
+    "url": "https://gulfshieldpestcontrol.com/",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4210 W Kennedy Blvd",
+      "addressLocality": "Tampa",
+      "addressRegion": "FL",
+      "postalCode": "33609",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 27.9506, "longitude": -82.4572 },
+    "areaServed": [
+      {"@type": "City", "name": "Tampa, FL"},
+      {"@type": "City", "name": "South Tampa, FL"},
+      {"@type": "City", "name": "Westchase, FL"},
+      {"@type": "City", "name": "Brandon, FL"},
+      {"@type": "City", "name": "Riverview, FL"},
+      {"@type": "City", "name": "Clearwater, FL"},
+      {"@type": "City", "name": "St. Petersburg, FL"},
+      {"@type": "City", "name": "Temple Terrace, FL"},
+      {"@type": "City", "name": "Carrollwood, FL"}
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ]
+  }
+  </script>
+<!-- IMPROVE:faqld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment with Gulf Shield Pest Control?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can call (813) 555-0147 or visit our website to schedule a time that works for you. The staff will confirm your slot shortly after."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Gulf Shield Pest Control provide transparent pricing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we list our basic service rates online and give a detailed estimate before any work starts. Exact costs depend on the size and type of pest issue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas does Gulf Shield Pest Control serve in Tampa, FL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gulf Shield Pest Control covers all neighborhoods in Tampa, FL and nearby communities. Contact us to confirm service availability for your exact location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly will someone from Gulf Shield Pest Control respond to my call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Calls are answered within a few minutes during business hours, and we aim to send a technician to your home as soon as possible after booking. Exact arrival times vary by schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get a free estimate from Gulf Shield Pest Control?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer a complimentary estimate when you book an inspection. The quote will outline the recommended treatment and its cost."
+      }
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:crumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://gulfshieldpestcontrol.com/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pest Control in Tampa, FL",
+      "item": "https://gulfshieldpestcontrol.com/index.html"
+    }
+  ]
+}
+</script>
+<!-- IMPROVE:ogimg -->
+<meta property="og:image" content="https://gulfshieldpestcontrol.com/favicon.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="top-ribbon">
+    Free inspections this week &mdash; call now: <a href="tel:+18135550147">(813) 555-0147</a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Gulf Shield Pest Control — home">
+        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l14 5v10c0 9-6 15.5-14 19C12 32.5 6 26 6 17V7z" fill="#2f7d5f"/><path d="M20 6l10 3.6V17c0 6.8-4.4 11.8-10 14.4C14.4 28.8 10 23.8 10 17V9.6z" fill="#faf7ef"/><path d="M20 11l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="#2f7d5f"/></svg>
+        <span class="brand-name">Gulf Shield<small>Pest Control &middot; Tampa FL</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="termite-treatment.html">Termites</a></li>
+          <li><a href="mosquito-pest-plans.html">Mosquito Plans</a></li>
+          <li><a href="areas.html">Areas</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="quote.html" class="btn btn-primary btn-small">Get a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Pest control that keeps up with Tampa weather</h1>
+        <p class="lead">Tampa&rsquo;s subtropical climate means roaches, ants, mosquitoes, and termites never take a season off. Gulf Shield builds a treatment plan around your home — then backs it with scheduled follow-ups so pests don&rsquo;t come back.</p>
+        <div class="hero-badges">
+          <span>Free inspections</span>
+          <span>No contracts on plans</span>
+          <span>Pet-conscious products</span>
+          <span>Re-treat guarantee</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#quote">Get a Free Quote</a>
+          <a class="btn btn-outline" href="services.html" style="color:#fff;border-color:#fff;">See Services</a>
+        </div>
+      </div>
+      
+      <div class="quote-card" id="quote">
+        <h2>Get a free quote</h2>
+        <p>Two minutes now, a pest-free home later. We reply within one business day.</p>
+        <form data-quote-form novalidate>
+          <div class="field">
+            <label for="c-name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="c-name" name="name" autocomplete="name" required>
+            <span class="field-error" role="alert"></span>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="c-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="c-phone" name="phone" autocomplete="tel" required>
+              <span class="field-error" role="alert"></span>
+              <div class="field-hint">10 digits, e.g. 813-555-0147</div>
+            </div>
+            <div class="field">
+              <label for="c-service">Service needed <span class="req" aria-hidden="true">*</span></label>
+              <select id="c-service" name="service" required>
+                <option value="">Choose one&hellip;</option>
+                <option>Termite treatment</option>
+                <option>Mosquito &amp; yard plan</option>
+                <option>General pest control</option>
+                <option>Rodent exclusion</option>
+                <option>Ant &amp; roach control</option>
+                <option>Wasp &amp; stinger control</option>
+                <option>Not sure &mdash; inspect first</option>
+              </select>
+              <span class="field-error" role="alert"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Request My Free Quote</button>
+          <div class="form-fail" role="alert">Something went wrong sending your request. Please call us directly at <a href="tel:+18135550147">(813) 555-0147</a> and we&rsquo;ll take care of you.</div>
+        </form>
+        <div class="form-success" role="status">
+          <span class="demo-pill">Demo mode</span>
+          <h3>Thanks, <span class="success-name">there</span>!</h3>
+          <p>Your quote request is in. A real Gulf Shield tech (not a call center) will reach out within one business day. Need us sooner? Call <a href="tel:+18135550147">(813) 555-0147</a>.</p>
+        </div>
+      </div>
+
+    </div>
+    <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 80 480 0 720 25 C960 50 1200 75 1440 35 L1440 70 L0 70 Z" fill="currentColor"/></svg>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="kicker">What we treat</span>
+        <h2>Built for Tampa&rsquo;s worst offenders</h2>
+        <p>Every plan starts with a real inspection — not a spray-and-pray visit. Here&rsquo;s what we handle most in the Bay area:</p>
+      </div>
+      <div class="card-grid">
+        
+        <div class="card">
+          <svg class="icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#26694f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l-2.5 4.5L11 8l-1 4 4-1 1.5-4.5L20 4z M6 14l-3 6 6-3z"/></svg>
+          <h3>Termite Treatment</h3>
+          <p>Inspections, liquid barriers, and bait systems for Tampa's year-round termite pressure.</p>
+          <p class="price">Treatments from $169</p>
+          <a class="card-link" href="termite-treatment.html">Learn more &rarr;</a>
+        </div>
+
+        <div class="card">
+          <svg class="icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#26694f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a5 5 0 015 5c0 3-2 4-3 6l3 7-2 1-3-6-3 6-2-1 3-7c-1-2-3-3-3-6a5 5 0 015-5z"/></svg>
+          <h3>Mosquito & Yard Plans</h3>
+          <p>Source reduction, larvicide, and foliage barrier sprays that make the backyard usable again.</p>
+          <p class="price">Plans from $59/visit</p>
+          <a class="card-link" href="mosquito-pest-plans.html">Learn more &rarr;</a>
+        </div>
+
+        <div class="card">
+          <svg class="icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#26694f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z"/></svg>
+          <h3>General Pest Control</h3>
+          <p>Roaches, ants, spiders, silverfish — one thorough visit with interior and exterior treatment.</p>
+          <p class="price">From $169</p>
+          <a class="card-link" href="services.html#general">Learn more &rarr;</a>
+        </div>
+
+        <div class="card">
+          <svg class="icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#26694f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c4 0 8-2 10-6l2 2c-3 4-7 6-12 6z M14 10a3 3 0 106 0 3 3 0 00-6 0z"/></svg>
+          <h3>Rodent Exclusion</h3>
+          <p>Find the entry points, seal them, and set monitored traps until the attic goes quiet.</p>
+          <p class="price">Quoted per home</p>
+          <a class="card-link" href="services.html#rodents">Learn more &rarr;</a>
+        </div>
+
+        <div class="card">
+          <svg class="icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#26694f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21V9l4-6 4 6v12 M4 21h16"/></svg>
+          <h3>Ant & Roach Control</h3>
+          <p>Targeted baiting that knocks out the colony — not just the trail you can see.</p>
+          <p class="price">From $149</p>
+          <a class="card-link" href="services.html#ants">Learn more &rarr;</a>
+        </div>
+
+        <div class="card">
+          <svg class="icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#26694f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.7 5.5 21l2-7.5L2 9h7z"/></svg>
+          <h3>Wasp & Stinger Control</h3>
+          <p>Nest removal and eave treatments for paper wasps, mud daubers, and hornets.</p>
+          <p class="price">From $149</p>
+          <a class="card-link" href="services.html#wasps">Learn more &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2>Four steps to a pest-free home</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Free quote</h3><p>Tell us what you&rsquo;re seeing. We give you a straight price range before anyone drives out.</p></div>
+        <div class="step"><h3>Walk-through inspection</h3><p>A tech walks the inside, outside, and attic/crawlspace, names the pest, and finds how it&rsquo;s getting in.</p></div>
+        <div class="step"><h3>Targeted treatment</h3><p>We treat the source — bait the colony, barrier the perimeter, exclude the entry — not just the symptom.</p></div>
+        <div class="step"><h3>Ongoing protection</h3><p>Quarterly visits keep the barrier fresh. Pests return between visits? We re-treat free.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Why Gulf Shield</span>
+          <h2>A Tampa crew, not a call center</h2>
+          <p>Gulf Shield started with one truck and a simple idea: treat Tampa homes like they&rsquo;re our own neighbors&rsquo; — because they are. Our techs live in the neighborhoods they service, so they know that palmetto bugs surge after a summer storm and that fire ants love fresh sod.</p>
+          <ul class="check-list">
+            <li><strong>Written report after every visit</strong> — what we found, what we treated, what to watch.</li>
+            <li><strong>Products applied per label</strong> — targeted applications, never mystery sprays.</li>
+            <li><strong>Same tech when possible</strong> — someone who remembers your house and your pets.</li>
+            <li><strong>Upfront pricing</strong> — the quote we give is the price you pay. Treatments from $169.</li>
+          </ul>
+          <p style="margin-top:1.4rem;"><a class="btn btn-primary" href="about.html">Meet the Crew</a></p>
+        </div>
+        <div class="panel">
+          <h3 style="margin-top:0;">Tampa&rsquo;s pest calendar</h3>
+          <p style="color:#47616f;font-size:0.98rem;">Other cities get a winter break. We don&rsquo;t. Here&rsquo;s what&rsquo;s active and when:</p>
+          <ul class="check-list">
+            <li><strong>Jan&ndash;Mar:</strong> Termite swarmers start; rodents move into warm attics.</li>
+            <li><strong>Apr&ndash;Jun:</strong> Mosquito season ramps up; fire ants mound after rain.</li>
+            <li><strong>Jul&ndash;Sep:</strong> Peak roach and palmetto bug activity; wasps at their worst.</li>
+            <li><strong>Oct&ndash;Dec:</strong> Spiders move indoors; subterranean termites keep feeding.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="kicker">Fair questions</span>
+        <h2>Before you call</h2>
+      </div>
+      <div class="faq">
+<div class="faq-item"><button class="faq-q" aria-expanded="false"><span>How fast can you get here?</span><span class="faq-toggle" aria-hidden="true">+</span></button><div class="faq-a"><p>Most weeks we can schedule an inspection within 2–3 business days. Active infestations — termite swarmers, wasp nests, roaches everywhere — get priority scheduling when you call <a href="tel:+18135550147">(813) 555-0147</a>.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Are your treatments safe around pets and kids?</span><span class="faq-toggle" aria-hidden="true">+</span></button><div class="faq-a"><p>Yes — we use EPA-registered products applied exactly per label, and we keep treatments targeted instead of broadcasting chemicals everywhere. We&rsquo;ll tell you exactly when it&rsquo;s fine for pets and kids to use treated areas, usually once surfaces are dry.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Do I have to sign a contract?</span><span class="faq-toggle" aria-hidden="true">+</span></button><div class="faq-a"><p>No. One-time treatments are one-and-done, and our quarterly plans are cancel-anytime with 30 days&rsquo; notice. We&rsquo;d rather keep you with results than paperwork.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Why is pest control a year-round thing in Tampa?</span><span class="faq-toggle" aria-hidden="true">+</span></button><div class="faq-a"><p>Our subtropical climate never really freezes, so roaches, ants, mosquitoes, and subterranean termites stay active all year. Quarterly plans exist because Tampa pests don&rsquo;t take a season off.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false"><span>What if pests come back between visits?</span><span class="faq-toggle" aria-hidden="true">+</span></button><div class="faq-a"><p>On any plan, call us and we&rsquo;ll come back out and re-treat at no charge. That&rsquo;s the whole point of a plan — you should never pay twice for the same problem.</p></div></div>
+</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Not sure what&rsquo;s crawling around? Let&rsquo;s find out &mdash; free.</h2>
+        <p>Call for a free inspection quote. We&rsquo;ll walk the property, name the pest, and give you a straight price before any work starts.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="quote.html">Get a Free Quote</a>
+          <a class="phone" href="tel:+18135550147">(813) 555-0147</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- IMPROVE:faq -->
+<section class="improve-faq" aria-label="Frequently asked questions">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <details class="improve-faq-item">
+      <summary>How do I book an appointment with Gulf Shield Pest Control?</summary>
+      <p>You can call (813) 555-0147 or visit our website to schedule a time that works for you. The staff will confirm your slot shortly after.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Does Gulf Shield Pest Control provide transparent pricing?</summary>
+      <p>Yes, we list our basic service rates online and give a detailed estimate before any work starts. Exact costs depend on the size and type of pest issue.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Which areas does Gulf Shield Pest Control serve in Tampa, FL?</summary>
+      <p>Gulf Shield Pest Control covers all neighborhoods in Tampa, FL and nearby communities. Contact us to confirm service availability for your exact location.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>How quickly will someone from Gulf Shield Pest Control respond to my call?</summary>
+      <p>Calls are answered within a few minutes during business hours, and we aim to send a technician to your home as soon as possible after booking. Exact arrival times vary by schedule.</p>
+    </details>
+    <details class="improve-faq-item">
+      <summary>Can I get a free estimate from Gulf Shield Pest Control?</summary>
+      <p>Yes, we offer a complimentary estimate when you book an inspection. The quote will outline the recommended treatment and its cost.</p>
+    </details>
+  </div>
+</section>
+
+<!-- IMPROVE:testi -->
+<section class="improve-testimonials" aria-label="Customer reviews">
+  <div class="container">
+    <h2>What our customers say</h2>
+    <p class="improve-sample-note"><strong>Sample reviews shown for illustration.</strong> Replace these with real customer testimonials after you purchase this site.</p>
+    <div class="improve-reviews">
+      <blockquote>
+        <p>&ldquo;Scheduling was easy and the crew showed up right on time. I'd absolutely call Gulf Shield Pest Control again.&rdquo;</p>
+        <footer>&mdash; Happy Customer, Tampa, FL</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Fair pricing, clear communication, and the job was done exactly as promised. Highly recommend Gulf Shield Pest Control.&rdquo;</p>
+        <footer>&mdash; Local Homeowner, Tampa, FL</footer>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;From the first call to the finished work, everything was smooth and professional. Five stars for Gulf Shield Pest Control.&rdquo;</p>
+        <footer>&mdash; Satisfied Client, Tampa, FL</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Gulf Shield Pest Control</h3>
+        <p>A Tampa-born pest control crew treating homes across the Bay area. Pet-conscious products, applied per label, with a written report after every visit.</p>
+        <p><a href="tel:+18135550147">(813) 555-0147</a><br><a href="mailto:hello@gulfshieldpestcontrol.com">hello@gulfshieldpestcontrol.com</a><br>4210 W Kennedy Blvd, Tampa, FL 33609</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="termite-treatment.html">Termite Treatment</a></li>
+          <li><a href="mosquito-pest-plans.html">Mosquito &amp; Yard Plans</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="areas.html">Service Areas</a></li>
+          <li><a href="quote.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <ul>
+          <li>Mon&ndash;Fri: 8am &ndash; 6pm</li>
+          <li>Saturday: 9am &ndash; 2pm</li>
+          <li>Sunday: Closed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-inner footer-bottom">
+      <span>&copy; <span data-year>2026</span> Gulf Shield Pest Control. All rights reserved.</span>
+      <span>Tampa, Florida</span>
+    </div>
+  </footer>
+  <script>/* ==========================================================================
+   Gulf Shield Pest Control — shared site script
+   - Mobile navigation toggle
+   - Quote form validation + submission (FormSubmit or demo mode)
+   - FAQ accordion
+   - Footer year
+   No external requests. Vanilla JS only.
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   QUOTE FORM ENDPOINT
+   --------------------------------------------------------------------------
+   BUYER: swap YOUR-EMAIL-HERE below for the inbox that should receive quote
+   requests, e.g.:
+
+       const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+   Then open that inbox and click the activation link in FormSubmit's
+   confirmation email (sent after the first real submission attempt).
+   While YOUR-EMAIL-HERE is still in place, the form runs in DEMO MODE: it
+   still validates every field and shows the styled success message, but
+   nothing leaves the visitor's browser. See README.md for the full steps.
+   -------------------------------------------------------------------------- */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/YOUR-EMAIL-HERE';
+
+document.addEventListener('DOMContentLoaded', function () {
+  initMobileNav();
+  initQuoteForms();
+  initFaq();
+  initFooterYear();
+});
+
+/* Mobile navigation ------------------------------------------------------ */
+function initMobileNav() {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.querySelector('.main-nav');
+  if (!toggle || !nav) return;
+
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+}
+
+/* Footer year ------------------------------------------------------------ */
+function initFooterYear() {
+  document.querySelectorAll('[data-year]').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
+
+/* FAQ accordion ---------------------------------------------------------- */
+function initFaq() {
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var btn = item.querySelector('.faq-q');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+}
+
+/* Quote forms ------------------------------------------------------------ */
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function initQuoteForms() {
+  document.querySelectorAll('form[data-quote-form]').forEach(function (form) {
+    var fields = {
+      name: form.querySelector('[name="name"]'),
+      phone: form.querySelector('[name="phone"]'),
+      email: form.querySelector('[name="email"]'),
+      service: form.querySelector('[name="service"]'),
+      message: form.querySelector('[name="message"]')
+    };
+
+    // Live-clear errors as the visitor fixes each field.
+    Object.keys(fields).forEach(function (key) {
+      var input = fields[key];
+      if (!input) return;
+      input.addEventListener('input', function () { clearError(input); });
+      input.addEventListener('change', function () { clearError(input); });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!validateForm(form, fields)) return;
+      submitForm(form, fields);
+    });
+  });
+}
+
+function fieldRow(input) {
+  return input.closest('.field');
+}
+
+function setError(input, message) {
+  var row = fieldRow(input);
+  if (!row) return;
+  row.classList.add('invalid');
+  var err = row.querySelector('.field-error');
+  if (err) err.textContent = message;
+  input.setAttribute('aria-invalid', 'true');
+}
+
+function clearError(input) {
+  var row = fieldRow(input);
+  if (!row) return;
+  row.classList.remove('invalid');
+  input.removeAttribute('aria-invalid');
+}
+
+function digitsOnly(str) {
+  return (str || '').replace(/\D/g, '');
+}
+
+function validateField(key, input) {
+  var value = (input.value || '').trim();
+
+  if (key === 'name') {
+    if (value.length < 2) { setError(input, 'Please enter your full name.'); return false; }
+    return true;
+  }
+
+  if (key === 'phone') {
+    var digits = digitsOnly(value);
+    if (digits.length === 11 && digits.charAt(0) === '1') digits = digits.slice(1);
+    if (digits.length !== 10) {
+      setError(input, 'Please enter a 10-digit phone number so we can reach you.');
+      return false;
+    }
+    return true;
+  }
+
+  if (key === 'email') {
+    // Email is optional on the compact form; required on the full form.
+    var required = input.hasAttribute('required');
+    if (!value && !required) return true;
+    if (!EMAIL_RE.test(value)) { setError(input, 'Please enter a valid email address.'); return false; }
+    return true;
+  }
+
+  if (key === 'service') {
+    if (!value) { setError(input, 'Please choose the service you need.'); return false; }
+    return true;
+  }
+
+  if (key === 'message') {
+    // Optional everywhere; cap length to keep notes readable.
+    if (value.length > 2000) { setError(input, 'Please keep your note under 2,000 characters.'); return false; }
+    return true;
+  }
+
+  return true;
+}
+
+function validateForm(form, fields) {
+  var ok = true;
+  var firstBad = null;
+  Object.keys(fields).forEach(function (key) {
+    var input = fields[key];
+    if (!input) return;
+    if (!validateField(key, input)) {
+      ok = false;
+      if (!firstBad) firstBad = input;
+    }
+  });
+  if (firstBad) firstBad.focus();
+  return ok;
+}
+
+function formPayload(fields) {
+  var data = {
+    name: fields.name ? fields.name.value.trim() : '',
+    phone: fields.phone ? fields.phone.value.trim() : '',
+    email: fields.email ? fields.email.value.trim() : '',
+    service: fields.service ? fields.service.value : '',
+    message: fields.message ? fields.message.value.trim() : '',
+    _subject: 'New quote request — Gulf Shield Pest Control',
+    _template: 'table'
+  };
+  return data;
+}
+
+function submitForm(form, fields) {
+  var demoMode = FORM_ENDPOINT.indexOf('YOUR-EMAIL-HERE') !== -1;
+  var button = form.querySelector('button[type="submit"]');
+  var originalLabel = button ? button.textContent : '';
+
+  if (demoMode) {
+    // Demo mode: skip the network entirely, show the styled success state.
+    showSuccess(form, true, firstNameOf(fields));
+    return;
+  }
+
+  if (button) {
+    button.disabled = true;
+    button.textContent = 'Sending…';
+  }
+
+  fetch(FORM_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(formPayload(fields))
+  }).then(function (res) {
+    if (!res.ok) throw new Error('submission failed');
+    showSuccess(form, false, firstNameOf(fields));
+  }).catch(function () {
+    // If the endpoint fails (ad blocker, network), keep the visitor's data
+    // and show a clear next step instead of a dead end.
+    if (button) {
+      button.disabled = false;
+      button.textContent = originalLabel;
+    }
+    var fail = form.querySelector('.form-fail');
+    if (fail) fail.classList.add('show');
+  });
+}
+
+function firstNameOf(fields) {
+  var name = fields.name ? (fields.name.value || '').trim() : '';
+  return name ? name.split(/\s+/)[0] : 'there';
+}
+
+function showSuccess(form, demoMode, firstName) {
+  var success = form.parentElement.querySelector('.form-success');
+  if (!success) return;
+  form.style.display = 'none';
+  success.querySelector('.success-name').textContent = firstName;
+  var pill = success.querySelector('.demo-pill');
+  if (pill) pill.style.display = demoMode ? 'inline-block' : 'none';
+  success.classList.add('show');
+  success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+<!-- IMPROVE:cta -->
+<style>
+.improve-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f172a;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:inherit}
+.improve-sticky-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.improve-sticky-cta .improve-call{background:#16a34a;color:#fff}
+.improve-sticky-cta .improve-quote{background:#fff;color:#0f172a;border:2px solid #16a34a}
+@media(min-width:768px){.improve-sticky-cta{display:none}}
+body{padding-bottom:78px}
+</style>
+<div class="improve-sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="improve-call" href="tel:+18135550147">Call (813) 555-0147</a>
+  <a class="improve-quote" href="quote.html">Free Quote</a>
+</div>
+
+</body>
+</html>
