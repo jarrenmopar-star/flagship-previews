@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Ops Playbook — Franco Ops</title><style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:920px;margin:0 auto;padding:40px 20px}h1{font-size:30px}h2{color:#38bdf8;margin-top:32px}
+p,li{color:#cbd5e1;line-height:1.65}code{background:#1e293b;padding:2px 6px;border-radius:4px;color:#7dd3fc;word-break:break-all}
+a{color:#38bdf8}.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:18px;margin:12px 0}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #334155;padding:6px 8px;text-align:left;font-size:14px}
+input[type=search]{width:100%;padding:12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:16px}
+.stats{display:flex;gap:12px;flex-wrap:wrap}.stat{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:14px 18px}
+.stat b{font-size:24px;display:block;color:#38bdf8}.muted{color:#94a3b8;font-size:13px}
+button{background:#164e63;color:#a5f3fc;border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+@media print{body{background:#fff;color:#000}a{color:#0369a1}input,button{display:none}}</style></head><body><main><nav class="muted"><a href="../">Hub</a> · <a href="../ops-playbook/">Ops Playbook</a> · <a href="../portfolio-index/">Portfolio</a> · <a href="../fulfillment-desk/">Fulfillment</a> · <a href="../money-channels/">Money</a> · <a href="../build-factory/">Build Factory</a></nav>
+<h1>Ops Playbook</h1>
+<p>How we run things. Check here before improvising.</p>
+<h2>Hard rules</h2><ul>
+<li>Money counts on <b>posted payouts only</b>.</li>
+<li>Never risk main accounts. Businesses only, never personal contacts.</li>
+<li>Never guess on money/legal/eligibility forms.</li>
+<li>Fulfillment before charging; pull buy button first if it breaks.</li>
+<li>Verification codes never Dustin's job — Gmail jarrenmopar first.</li>
+<li>End-to-end route first. "If you can do it, DO IT."</li>
+<li>Stress-test every build: ≥5 failures, changed conditions, patch, scored verdict.</li></ul>
+<h2>SideProjectors route (verified Dec 8, 2026)</h2><ul>
+<li>DustinBoyd / jarrenmopar. Saved password invalid — emailed link clicked in Gmail web, same browser.</li>
+<li>Submissions cap ~10/day (silent block). Edits uncapped. Free Sell-at-a-price only; decline all upsells.</li>
+<li>No checkout — Contact Owner only. Reply speed is the sale.</li>
+<li>Stuck queue → support contact form (unstuck 15 same day, Dec 8).</li>
+<li>Dedupe before every batch; card titles may differ from site brands; map by ID.</li>
+<li>Delete duplicates via project-page owner panel (10-min deferred). Title &lt;50 chars.</li></ul>
+<h2>Deploy route</h2><p>Cloudflare Pages direct-upload zip, dashboard signed in as jarrenmopar, $0. Projects: site-previews, franco-ops.</p>
+<h2>Machinery</h2><ul>
+<li><code>sideprojectors-daily-submissions</code> daily ~10:56 AM CT: submit 10, dedupe/approval/inquiry gates, rebuild + redeploy this hub.</li>
+<li><code>sideprojectors-inquiry-watch</code> q6h: buyer-mail alerts, silent otherwise.</li>
+<li>Generator: <code>_batch6/build_ops_hub.py</code></li></ul>
+<h2>Failure modes hit</h2><ul>
+<li>Magic link via protected channel fails — click in Gmail web.</li>
+<li>SSO won't link to existing email account. Identical cover filenames rejected.</li></ul><p class="muted">Auto-generated 2026-12-23 17:29 CT from live plan data. Internal reference, no secrets.</p></main></body></html>

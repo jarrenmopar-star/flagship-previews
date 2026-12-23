@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Fulfillment Desk — Franco Ops</title><style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:920px;margin:0 auto;padding:40px 20px}h1{font-size:30px}h2{color:#38bdf8;margin-top:32px}
+p,li{color:#cbd5e1;line-height:1.65}code{background:#1e293b;padding:2px 6px;border-radius:4px;color:#7dd3fc;word-break:break-all}
+a{color:#38bdf8}.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:18px;margin:12px 0}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #334155;padding:6px 8px;text-align:left;font-size:14px}
+input[type=search]{width:100%;padding:12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:16px}
+.stats{display:flex;gap:12px;flex-wrap:wrap}.stat{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:14px 18px}
+.stat b{font-size:24px;display:block;color:#38bdf8}.muted{color:#94a3b8;font-size:13px}
+button{background:#164e63;color:#a5f3fc;border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+@media print{body{background:#fff;color:#000}a{color:#0369a1}input,button{display:none}}</style></head><body><main><nav class="muted"><a href="../">Hub</a> · <a href="../ops-playbook/">Ops Playbook</a> · <a href="../portfolio-index/">Portfolio</a> · <a href="../fulfillment-desk/">Fulfillment</a> · <a href="../money-channels/">Money</a> · <a href="../build-factory/">Build Factory</a></nav>
+<h1>Fulfillment Desk</h1>
+<p>Buyer messages or pays: deliver exactly what was promised, fast.</p>
+<h2>First reply (copy-ready)</h2>
+<div class="card"><p id="reply">Hi — thanks for looking. The site is a complete 7-page starter build with a fictional placeholder brand; the included transfer checklist walks you through swapping in your name, phone, and reviews, connecting the quote form to your inbox (one line in script.js — it sends nowhere until you do, and the START-HERE file walks you through testing it), and deploying free (about 10 minutes on Cloudflare Pages). Live preview is linked in the listing. Price is firm at the listed amount; payment via PayPal and I send the full source zip the same day. Free setup included: reply with your business name, phone, email, and town and I will send back a ready version with your details filled in and the form connected. Want me to hold it while you check the preview?</p>
+<button onclick="navigator.clipboard.writeText(document.getElementById('reply').textContent)">Copy reply</button></div>
+<h2>Delivery</h2><ol>
+<li>Confirm payment posted.</li>
+<li>Zip folder minus qa/ and BUILD-NOTES.md; include START-HERE.txt + TRANSFER-CHECKLIST.md. Verify script.js endpoint is YOUR-EMAIL-HERE, never a fictional inbox.</li><li>Path A setup: swap brand/phone/email, strip example reviews, fix canonical+sitemap if buyer has a domain, test form before sending.</li>
+<li>Send zip + "start with the checklist".</li>
+<li>Log sale; scoreboard counts on posted payout only.</li></ol>
+<h2>Honesty gates</h2><ul>
+<li>Placeholder disclosed; form "ready to connect"; domain not included; preview linked.</li>
+<li>No buy button until fulfillment verified.</li></ul><p class="muted">Auto-generated 2026-12-23 17:29 CT from live plan data. Internal reference, no secrets.</p></main></body></html>

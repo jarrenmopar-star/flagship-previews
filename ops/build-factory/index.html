@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Build Factory — Franco Ops</title><style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:920px;margin:0 auto;padding:40px 20px}h1{font-size:30px}h2{color:#38bdf8;margin-top:32px}
+p,li{color:#cbd5e1;line-height:1.65}code{background:#1e293b;padding:2px 6px;border-radius:4px;color:#7dd3fc;word-break:break-all}
+a{color:#38bdf8}.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:18px;margin:12px 0}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #334155;padding:6px 8px;text-align:left;font-size:14px}
+input[type=search]{width:100%;padding:12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:16px}
+.stats{display:flex;gap:12px;flex-wrap:wrap}.stat{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:14px 18px}
+.stat b{font-size:24px;display:block;color:#38bdf8}.muted{color:#94a3b8;font-size:13px}
+button{background:#164e63;color:#a5f3fc;border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+@media print{body{background:#fff;color:#000}a{color:#0369a1}input,button{display:none}}</style></head><body><main><nav class="muted"><a href="../">Hub</a> · <a href="../ops-playbook/">Ops Playbook</a> · <a href="../portfolio-index/">Portfolio</a> · <a href="../fulfillment-desk/">Fulfillment</a> · <a href="../money-channels/">Money</a> · <a href="../build-factory/">Build Factory</a></nav>
+<h1>Build Factory</h1>
+<p>Recipes that work. Reuse before reinventing.</p>
+<h2>Lead-gen site</h2><ul><li>7 pages, static, zero external requests, JSON-LD, demo form, sitemap, robots, checklist in folder.</li></ul>
+<h2>Agent-ready tool</h2><ul>
+<li><code>_batch6/generate.py</code> + <code>specs.py</code> engines; llms.txt/api.json/openapi.json/ToolAPI layer.</li>
+<li>Blurbs via cheap offload, sequential only.</li></ul>
+<h2>QA</h2><ul><li><code>site_qa.py</code> PASS; unique cover filenames; verify artifact in hand.</li><li>Every delivery: START-HERE.txt + checklist in zip; form endpoint must be YOUR-EMAIL-HERE, never a fictional inbox (smoke test Dec 13).</li></ul>
+<h2>Listing formula (Jev: varied-specific 60%, generic 5%)</h2><ul>
+<li>Niche + city, varied outcome phrasing, &lt;50 chars, disclosure + preview + checklist.</li>
+<li>Free route, 10/day cap, dedupe first.</li></ul>
+<h2>This hub</h2><p>Regenerate: <code>python3 _batch6/build_ops_hub.py</code>, redeploy zip to franco-ops Pages project. Daily cron does both after each batch.</p><p class="muted">Auto-generated 2026-12-23 17:29 CT from live plan data. Internal reference, no secrets.</p></main></body></html>
