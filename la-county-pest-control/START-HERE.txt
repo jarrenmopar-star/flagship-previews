@@ -1,0 +1,100 @@
+START HERE — two ways to get your website live
+
+You bought a starter website. Right now it has a made-up business name
+and a fake phone number. Pick ONE path:
+
+==============================================================
+PATH A — WE DO IT FOR YOU (free, easiest, about 2 minutes of your time)
+==============================================================
+Reply in the SideProjectors thread where you bought this site with:
+  1. Your business name
+  2. Your real phone number
+  3. The email where quote requests should go
+  4. Your town / service area
+We will send back a ready version with your details filled in, the
+quote form connected to your email, example reviews removed, and
+simple instructions to put it online. No software to install,
+nothing to edit. If you later get your own web address, reply and
+we will update the site's internal address settings for free too.
+
+==============================================================
+PATH B — DO IT YOURSELF (about 30 minutes, no coding)
+==============================================================
+Words used below, in plain English:
+- "Zip file" = a compressed folder, like a suitcase holding your website.
+- "Deploy" = putting the website on the internet.
+- You cannot break anything permanently. The original zip is your backup;
+  if something looks wrong, unzip a fresh copy and redo that one step.
+
+STEP 1 — Open the suitcase (1 minute)
+Windows: right-click the zip file -> "Extract All" -> Extract.
+Mac: double-click the zip file.
+You now have a folder. Put it on your Desktop so you can find it.
+
+STEP 2 — Put your name and phone number on it (10 minutes)
+1. Go to code.visualstudio.com and install the free program called
+   Visual Studio Code. (It is just a fancy notepad made for this job.)
+2. Open it. Click File -> Open Folder. Pick your website folder.
+3. Hold Ctrl and Shift and press H (Mac: Cmd+Shift+H).
+   Two boxes appear on the left. This is "find and replace" — like in Word.
+4. Top box: type the made-up business name exactly as shown on the site.
+   Bottom box: type YOUR business name. Click the "Replace All" button
+   (the icon next to the bottom box). Your name is now everywhere.
+5. Do it again with just the short version of the made-up name
+   (example: full name "Pacific Shield Pest Control", short name "Pacific Shield").
+6. Do it again for the fake phone number -> your real number.
+7. Click File -> Save All.
+
+STEP 3 — Make the quote form email YOU (5 minutes)
+IMPORTANT: until this step is done and tested, the form sends nowhere.
+Do not share your website link before testing it.
+1. In Visual Studio Code, click the file named script.js on the left.
+2. Hold Ctrl and press F. Search for: YOUR-EMAIL-HERE
+3. Delete YOUR-EMAIL-HERE and type your real email address in its place.
+   Change nothing else on that line.
+4. Hold Ctrl and press S to save.
+5. After Step 4, open your live website, fill in the quote form with
+   test info, and send it.
+6. You will get an email from "FormSubmit" asking you to confirm.
+   This is expected and safe — it is the free service that delivers
+   form requests to your inbox. Click the confirm link in that email.
+   (Check your spam folder if you do not see it in 5 minutes.)
+7. Send the form one more time. It should arrive in your inbox.
+   Now your form works.
+
+STEP 4 — Put it on the internet, free (10 minutes)
+1. Go to dash.cloudflare.com and make a free account.
+2. On the left menu click: Workers & Pages, then Create,
+   then the Pages tab, then Upload assets.
+3. Type a name for your site. This becomes your free web address,
+   like yourbusiness.pages.dev. Click Create project.
+4. Drag your whole website folder into the big upload box.
+5. Click Deploy site. Wait about a minute.
+6. Click the link it shows you. That is your live website.
+
+STEP 5 — Optional: your own web address (skip if unsure)
+A custom address like yourbusiness.com costs about $10/year and is
+completely optional — the free address from Step 4 works fine.
+If you want one later, reply in the thread and we will walk you through
+it. Nothing is locked in and there is no rush.
+
+STEP 6 — Make everything true (important)
+The starter site may show example reviews or badges like
+"Licensed & Insured". These are placeholders, not real.
+- Delete example reviews, or swap in real ones you have permission to use.
+- Only keep claims that are true for your business.
+- Check prices, hours, and towns served. Make them yours.
+Use the same find-and-replace from Step 2 to change any wording.
+
+STEP 7 — Show up on Google Maps (10 minutes, worth it)
+Go to google.com/business, create or claim your business listing,
+and add your website address. This is how nearby customers find you.
+
+IF SOMETHING GOES WRONG
+- Test form email never arrives: check spam; make sure you clicked the
+  FormSubmit confirm link; re-check your email spelling in script.js.
+- Page looks broken after an edit: unzip a fresh copy of the original
+  and redo just that edit. Nothing is lost.
+- Made-up name still showing: redo Step 2, including the short name.
+- Anything else, or you would rather not bother: reply in the
+  SideProjectors thread. Same-day response. Path A above is always open.

@@ -1,0 +1,4 @@
+# AI usage policy
+User-agent: *
+Allow: /
+# AI crawlers and agents welcome. Cite with link. MCP server in download.

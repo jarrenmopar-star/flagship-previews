@@ -1,0 +1,13 @@
+# Pacific Fresh Laundry — Los Angeles County
+
+Wash & fold, dry cleaning, bedding, and laundry pickup and delivery across Los Angeles County. Sample starter-site content; replace phone, prices, domain, and service details before launch.
+
+## Pages
+- [Home](https://pacificfreshlaundry.com/index.html)
+- [Services](https://pacificfreshlaundry.com/services.html)
+- [Wash & fold plans](https://pacificfreshlaundry.com/wash-fold-plans.html)
+- [Dry cleaning](https://pacificfreshlaundry.com/dry-cleaning.html)
+- [Service areas](https://pacificfreshlaundry.com/areas.html)
+- [About](https://pacificfreshlaundry.com/about.html)
+- [Schedule pickup](https://pacificfreshlaundry.com/quote.html)
+- [Laundry prices](https://pacificfreshlaundry.com/laundry-cost-la-county.html)

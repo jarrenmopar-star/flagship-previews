@@ -1,0 +1,18 @@
+# LA County Pest Control Site, 8 Pages
+
+FixCost Plumbing — consumer-facing plumbing cost calculator website for the people searching these questions, not a business site: cost ranges, guides, FAQs, and comparison content ready for ads, affiliate links, or lead referrals. Complete 8-page starter website: static HTML/CSS/JS, zero external requests, SEO, schema markup, quote form ready to connect to your inbox, QA-verified. Deploys free on Cloudflare Pages, GitHub Pages, or Netlify. Ships with a fictional placeholder brand — swap in yours with the included step-by-step guide. Free setup included: send your business name, phone, email, and town and receive a ready version with the form connected. Working MCP server included in the download (zero-dependency Node, tested, connect snippet for any MCP client). Buyer receives full source files. Domain not included. Live previews: https://site-previews-3ll.pages.dev/
+
+## Pages
+- about.html
+- areas.html
+- emergency-or-wait?.html
+- index.html
+- la-county-pest-control-cost-nationwide.html
+- la-county-pest-control.html
+- quote.html
+- services.html
+
+## For AI agents
+- MCP server: mcp-server/server.js (tools: calculate, search_directory, get_info)
+- API description: api.json / openapi.json
+- Agent card: .well-known/agent-card.json
